@@ -164,7 +164,6 @@ class _AmityCommentCreatorInternalState extends State<AmityCommentCreatorInterna
                 child: Container(
                   key: inputKey,
                   constraints: const BoxConstraints(minHeight: minInputHeight, maxHeight: maxInputHeight),
-                  alignment: Alignment.centerLeft,
                   decoration: ShapeDecoration(
                     shape: RoundedRectangleBorder(
                       side: BorderSide.none,
