@@ -49,6 +49,7 @@ class PostItemBloc extends Bloc<PostItemEvent, PostItemState> {
       }
 
       emit(state.copyWith(post: post, isReacting: false));
+      event.action?.onPostUpdated(post);
     });
 
     on<RemoveReactionToPost>((event, emit) async {
@@ -75,6 +76,7 @@ class PostItemBloc extends Bloc<PostItemEvent, PostItemState> {
       }
 
       emit(state.copyWith(post: post, isReacting: false));
+      event.action?.onPostUpdated(post);
     });
 
     on<PostItemFlag>((event, emit) async {

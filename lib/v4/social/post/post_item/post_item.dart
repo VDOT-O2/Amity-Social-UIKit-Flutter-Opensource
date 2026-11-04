@@ -54,7 +54,9 @@ class PostItem extends NewBaseComponent {
           }
 
           onPostUpdated(post) {
-            context.read<PostItemBloc>().add(PostItemLoaded(post: post));
+            if (!context.mounted) return;
+            final bloc = context.read<PostItemBloc>();
+            if (!bloc.isClosed) bloc.add(PostItemLoaded(post: post));
           }
 
           var postAction = (action != null)
