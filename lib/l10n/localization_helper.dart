@@ -3,5 +3,6 @@ import 'generated/app_localizations.dart';
 
 // Extension for easier access to localized strings
 extension BuildContextLocalizationsExtension on BuildContext {
-  AppLocalizations get l10n => AppLocalizations.of(this)!;
+  AppLocalizations get l10n =>
+      AppLocalizations.of(this) ?? lookupAppLocalizations(const Locale('en'));
 }
