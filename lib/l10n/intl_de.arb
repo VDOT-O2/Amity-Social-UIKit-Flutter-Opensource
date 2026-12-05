@@ -1,0 +1,2230 @@
+{
+  "@@locale": "de",
+  "community_title": "Community",
+  "@community_title": {
+    "description": "Title for the homepage"
+  },
+  "tab_newsfeed": "Feed",
+  "@tab_newsfeed": {
+    "description": "Label for the newsfeed tab in the main navigation"
+  },
+  "tab_explore": "Entdecken",
+  "@tab_explore": {
+    "description": "Label for the explore tab in the main navigation"
+  },
+  "tab_my_communities": "Meine Gruppen",
+  "@tab_my_communities": {
+    "description": "Label for the my communities tab in the main navigation"
+  },
+  "global_search_hint": "Gruppen und Personen suchen",
+  "@global_search_hint": {
+    "description": "Hint text for the search communities and users field on the homepage"
+  },
+  "search_my_community_hint": "In meinen Gruppen suchen",
+  "@search_my_community_hint": {
+    "description": "Hint text for searching my communities"
+  },
+  "search_no_results": "Keine Ergebnisse gefunden",
+  "@search_no_results": {
+    "description": "Message displayed when no search results are found"
+  },
+  "title_communities": "Gruppen",
+  "@title_communities": {
+    "description": "Title for the communities section"
+  },
+  "title_users": "Personen",
+  "@title_users": {
+    "description": "Title for the users section"
+  },
+  "general_cancel": "Abbrechen",
+  "@general_cancel": {
+    "description": "Label for the cancel button"
+  },
+  "general_ok": "OK",
+  "@general_ok": {
+    "description": "Label for the OK button"
+  },
+  "general_confirm": "Bestätigen",
+  "@general_confirm": {
+    "description": "Label for the confirm button"
+  },
+  "general_featured": "Hervorgehoben",
+  "@general_featured": {
+    "description": "Label for the featured posts"
+  },
+  "profile_followers": "Follower",
+  "@profile_followers": {
+    "description": "Label for followers count"
+  },
+  "profile_following": "Gefolgt",
+  "@profile_following": {
+    "description": "Label for following count"
+  },
+  "profile_posts": "Beiträge",
+  "@profile_posts": {
+    "description": "Label for user posts"
+  },
+  "post_create": "Beitrag erstellen",
+  "@post_create": {
+    "description": "Label for create post button"
+  },
+  "post_edit": "Beitrag bearbeiten",
+  "@post_edit": {
+    "description": "Label for edit post button"
+  },
+  "post_create_hint": "Was gibt’s Neues?",
+  "@post_create_hint": {
+    "description": "Hint text for post creation input field"
+  },
+  "post_delete": "Beitrag löschen",
+  "@post_delete": {
+    "description": "Label for delete post button"
+  },
+  "post_delete_description": "Dieser Beitrag wird endgültig gelöscht.",
+  "@post_delete_description": {
+    "description": "Confirmation message for deleting a post"
+  },
+  "post_delete_confirmation": "Beitrag löschen?",
+  "@post_delete_confirmation": {
+    "description": "Confirmation title for deleting a post"
+  },
+  "post_delete_confirmation_description": "Möchtest du deinen Beitrag löschen?",
+  "@post_delete_confirmation_description": {
+    "description": "Confirmation description for deleting a post"
+  },
+  "post_report": "Beitrag melden",
+  "@post_report": {
+    "description": "Label for report post button"
+  },
+  "post_unreport": "Meldung zurückziehen",
+  "@post_unreport": {
+    "description": "Label for unreport post button"
+  },
+  "post_like": "Gefällt mir",
+  "@post_like": {
+    "description": "Label for like action"
+  },
+  "post_comment": "Kommentar",
+  "@post_comment": {
+    "description": "Label for comment action"
+  },
+  "post_share": "Teilen",
+  "@post_share": {
+    "description": "Label for share action"
+  },
+  "post_discard": "Beitrag verwerfen?",
+  "@post_discard": {
+    "description": "Label for discard button"
+  },
+  "post_discard_description": "Der Beitrag wird endgültig gelöscht. Das lässt sich nicht rückgängig machen.",
+  "@post_discard_description": {
+    "description": "Description for discard button"
+  },
+  "post_write_comment": "Kommentar schreiben …",
+  "@post_write_comment": {
+    "description": "Placeholder for comment input"
+  },
+  "poll_duration": "Laufzeit der Umfrage",
+  "@poll_duration": {
+    "description": "Label for poll duration"
+  },
+  "poll_duration_hint": "Du kannst die Umfrage jederzeit vor Ablauf der Laufzeit beenden.",
+  "@poll_duration_hint": {
+    "description": "Hint text for poll duration select field"
+  },
+  "poll_custom_edn_date": "Eigenes Enddatum",
+  "@poll_custom_edn_date": {
+    "description": "Label for custom end date"
+  },
+  "poll_close": "Umfrage beenden",
+  "@poll_close": {
+    "description": "Label for close poll button"
+  },
+  "poll_close_description": "Diese Umfrage ist beendet. Du kannst nicht mehr abstimmen.",
+  "@poll_close_description": {
+    "description": "Description for closed poll"
+  },
+  "poll_vote": "Abstimmen",
+  "@poll_vote": {
+    "description": "Label for vote button"
+  },
+  "poll_results": "Ergebnisse anzeigen",
+  "@poll_results": {
+    "description": "Label for poll results"
+  },
+  "poll_back_to_vote": "Zurück zur Abstimmung",
+  "@poll_back_to_vote": {
+    "description": "Label for back to vote button"
+  },
+  "poll_vote_count": "{count, plural, one{1 Stimme} other{{count} Stimmen}}",
+  "@poll_vote_count": {
+    "description": "Plural form for poll vote count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_total_votes": "{count, plural, =0{Keine Stimmen} one{Abgestimmt hat 1 Person} other{Abgestimmt haben {count}{plusSign} Personen}}",
+  "@poll_total_votes": {
+    "description": "Plural form for poll total votes",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "plusSign": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_see_more_options": "{count, plural, one{1 weitere Option anzeigen} other{{count} weitere Optionen anzeigen}}",
+  "@poll_see_more_options": {
+    "description": "Plural form for poll see more options",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_see_full_results": "Alle Ergebnisse anzeigen",
+  "@poll_see_full_results": {
+    "description": "Label for see full results button"
+  },
+  "poll_voted": "Du hast abgestimmt",
+  "@poll_voted": {
+    "description": "Label for voted poll"
+  },
+  "poll_and_you": " und du",
+  "@poll_and_you": {
+    "description": "Suffix for voted poll and you"
+  },
+  "poll_remaining_time": "übrig",
+  "@poll_remaining_time": {
+    "description": "Label for remaining time in poll"
+  },
+  "poll_vote_error": "Deine Stimme konnte nicht abgegeben werden. Bitte versuche es erneut.",
+  "@poll_vote_error": {
+    "description": "Error message when voting fails"
+  },
+  "poll_ended": "Beendet",
+  "@poll_ended": {
+    "description": "Label for ended poll"
+  },
+  "poll_single_choice": "Wähle eine Option",
+  "@poll_single_choice": {
+    "description": "Label for single choice poll"
+  },
+  "poll_multiple_choice": "Wähle eine oder mehrere Optionen",
+  "@poll_multiple_choice": {
+    "description": "Label for multiple choice poll"
+  },
+  "poll_options_description": "Eine Umfrage braucht mindestens {minOptions} Optionen.",
+  "@poll_options_description": {
+    "description": "Description for poll options",
+    "placeholders": {
+      "minOptions": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_question": "Frage",
+  "@poll_question": {
+    "description": "Label for poll question"
+  },
+  "poll_question_hint": "Was möchtest du fragen?",
+  "@poll_question_hint": {
+    "description": "Hint text for poll question input"
+  },
+  "comment_create_hint": "Kommentar schreiben …",
+  "@comment_create_hint": {
+    "description": "Hint text for comment input"
+  },
+  "comment_reply": "Antworten",
+  "@comment_reply": {
+    "description": "Label for reply button"
+  },
+  "comment_reply_to": "Antwort an ",
+  "@comment_reply_to": {
+    "description": "Label for reply to comment"
+  },
+  "comment_view_reply_count": "{count, plural, one{1 Antwort anzeigen} other{{count} Antworten anzeigen}}",
+  "@comment_view_reply_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "comment_report": "Kommentar melden",
+  "@comment_report": {
+    "description": "Label for report comment button"
+  },
+  "comment_unreport": "Meldung zurückziehen",
+  "@comment_unreport": {
+    "description": "Label for unreport comment button"
+  },
+  "comment_reply_report": "Antwort melden",
+  "@comment_reply_report": {
+    "description": "Label for report reply button"
+  },
+  "comment_reply_unreport": "Meldung zurückziehen",
+  "@comment_reply_unreport": {
+    "description": "Label for unreport reply button"
+  },
+  "comment_edit": "Kommentar bearbeiten",
+  "@comment_edit": {
+    "description": "Label for edit comment button"
+  },
+  "comment_reply_edit": "Antwort bearbeiten",
+  "@comment_reply_edit": {
+    "description": "Label for edit reply button"
+  },
+  "comment_delete": "Kommentar löschen",
+  "@comment_delete": {
+    "description": "Label for delete comment button"
+  },
+  "comment_reply_delete": "Antwort löschen",
+  "@comment_reply_delete": {
+    "description": "Label for delete reply button"
+  },
+  "comment_delete_description": "Dieser Inhalt ({content}) wird endgültig gelöscht.",
+  "@comment_delete_description": {
+    "description": "Confirmation message for deleting a comment",
+    "placeholders": {
+      "content": {
+        "type": "String"
+      }
+    }
+  },
+  "comment_create_error_ban_word": "Dein Kommentar enthält ein unzulässiges Wort. Bitte prüfe ihn und entferne das Wort.",
+  "@comment_create_error_ban_word": {
+    "description": "Toast message for comment creation with banned word"
+  },
+  "comment_create_error_story_deleted": "Diese Story ist nicht mehr verfügbar",
+  "@comment_create_error_story_deleted": {
+    "description": "Toast message for comment creation"
+  },
+  "community_create_success_message": "Gruppe erstellt.",
+  "@community_create_success_message": {
+    "description": "Toast message for group creation success"
+  },
+  "community_create_error_message": "Die Gruppe konnte nicht erstellt werden. Bitte versuche es erneut.",
+  "@community_create_error_message": {
+    "description": "Toast message for group creation failure"
+  },
+  "community_update_success_message": "Gruppe aktualisiert.",
+  "@community_update_success_message": {
+    "description": "Toast message for group update success"
+  },
+  "community_update_error_message": "Das Gruppenprofil konnte nicht gespeichert werden. Bitte versuche es erneut.",
+  "@community_update_error_message": {
+    "description": "Toast message for group update failure"
+  },
+  "community_leave_success_message": "Du hast die Gruppe verlassen.",
+  "@community_leave_success_message": {
+    "description": "Toast message for group leave success"
+  },
+  "community_leave_error_message": "Du konntest die Gruppe nicht verlassen.",
+  "@community_leave_error_message": {
+    "description": "Toast message for group leave error"
+  },
+  "community_close_success_message": "Gruppe gelöscht.",
+  "@community_close_success_message": {
+    "description": "Toast message for group close success"
+  },
+  "community_close_error_message": "Die Gruppe konnte nicht gelöscht werden.",
+  "@community_close_error_message": {
+    "description": "Toast message for group close error"
+  },
+  "community_close": "Gruppe löschen?",
+  "@community_close": {
+    "description": "Label for close button"
+  },
+  "community_close_description": "Wenn du die Gruppe löschst, wird die gesamte Seite mit allen Inhalten und Kommentaren entfernt.",
+  "@community_close_description": {
+    "description": "Confirmation message for closing a group"
+  },
+  "community_join": "Beitreten",
+  "@community_join": {
+    "description": "Label for join group button"
+  },
+  "community_joined": "Beigetreten",
+  "@community_joined": {
+    "description": "Label for joined group status"
+  },
+  "community_recommended_for_you": "Für dich empfohlen",
+  "@community_recommended_for_you": {
+    "description": "Section title for recommended communities"
+  },
+  "community_trending_now": "Gerade angesagt",
+  "@community_trending_now": {
+    "description": "Section title for trending communities"
+  },
+  "community_placeholder_members": "1,2 Tsd. Mitglieder",
+  "@community_placeholder_members": {
+    "description": "Placeholder text for community members count in recommended communities"
+  },
+  "community_leave": "Gruppe verlassen",
+  "@community_leave": {
+    "description": "Label for leave group button"
+  },
+  "community_leave_description": "Wenn du die Gruppe verlässt, kannst du dort nicht mehr posten und mitdiskutieren.",
+  "@community_leave_description": {
+    "description": "Confirmation message for leaving a community"
+  },
+  "community_create": "Gruppe erstellen",
+  "@community_create": {
+    "description": "Label for create community button"
+  },
+  "community_name": "Gruppenname",
+  "@community_name": {
+    "description": "Label for community name"
+  },
+  "community_name_hint": "Gib deiner Gruppe einen Namen",
+  "@community_name_hint": {
+    "description": "Hint text for community name input"
+  },
+  "community_description_hint": "Beschreibung eingeben",
+  "@community_description_hint": {
+    "description": "Hint text for community description input"
+  },
+  "community_edit": "Gruppe bearbeiten",
+  "@community_edit": {
+    "description": "Label for edit community button"
+  },
+  "community_members": "Mitglieder",
+  "@community_members": {
+    "description": "Label for community members"
+  },
+  "community_private": "Privat",
+  "@community_private": {
+    "description": "Label for private community type"
+  },
+  "community_public": "Öffentlich",
+  "@community_public": {
+    "description": "Label for public community type"
+  },
+  "community_public_description": "Alle können der Gruppe beitreten und ihre Beiträge sehen und durchsuchen.",
+  "@community_public_description": {
+    "description": "Description for public community type"
+  },
+  "community_private_description": "Nur Mitglieder, die von Gruppentrainern eingeladen wurden, können der Gruppe beitreten und ihre Beiträge sehen und durchsuchen.",
+  "@community_private_description": {
+    "description": "Description for private community type"
+  },
+  "community_about": "Info",
+  "@community_about": {
+    "description": "Label for community about section"
+  },
+  "categories_title": "Kategorien",
+  "@categories_title": {
+    "description": "Title for categories section"
+  },
+  "category_hint": "Kategorie auswählen",
+  "@category_hint": {
+    "description": "Hint text for category select field"
+  },
+  "category_select_title": "Kategorie auswählen",
+  "@category_select_title": {
+    "description": "Title for category selection page"
+  },
+  "category_add": "Kategorie hinzufügen",
+  "@category_add": {
+    "description": "Label for add category button"
+  },
+  "community_pending_posts": "Ausstehende Beiträge",
+  "@community_pending_posts": {
+    "description": "Label for pending posts section"
+  },
+  "commnuity_pending_post_reviewing": "Deine Beiträge warten auf Freigabe",
+  "@commnuity_pending_post_reviewing": {
+    "description": "Label for reviewing pending post"
+  },
+  "commnuity_pending_post_count": "{count, plural, one{{count} Beitrag muss freigegeben werden} other{{count} Beiträge müssen freigegeben werden}}",
+  "@commnuity_pending_post_count": {
+    "description": "Plural form for pending post count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_title": "{count, plural, one{Ausstehende Anfrage} other{Ausstehende Anfragen}}",
+  "@community_pending_request_title": {
+    "description": "Title for pending request/requests",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_message": "{displayCount} {count, plural, one{Beitrag muss} other{Beiträge müssen}} freigegeben werden",
+  "@community_pending_request_message": {
+    "description": "Message for pending request showing count and plural forms",
+    "placeholders": {
+      "displayCount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_basic_info": "Allgemeine Infos",
+  "@community_basic_info": {
+    "description": "Label for basic info section"
+  },
+  "community_discard_confirmation": "Ohne Speichern verlassen?",
+  "@community_discard_confirmation": {
+    "description": "Label for discard changes confirmation"
+  },
+  "community_discard_description": "Dein Fortschritt wird nicht gespeichert und deine Gruppe wird nicht erstellt.",
+  "@community_discard_description": {
+    "description": "Description for discard changes confirmation"
+  },
+  "message_send": "Senden",
+  "@message_send": {
+    "description": "Label for send message button"
+  },
+  "message_typing": "schreibt …",
+  "@message_typing": {
+    "description": "Label for typing indicator"
+  },
+  "message_placeholder": "Nachricht schreiben …",
+  "@message_placeholder": {
+    "description": "Placeholder for message input"
+  },
+  "message_deleted": "Diese Nachricht wurde gelöscht",
+  "@message_deleted": {
+    "description": "Text shown for deleted messages"
+  },
+  "message_failed_to_send": "Die Nachricht konnte nicht gesendet werden.",
+  "@message_failed_to_send": {
+    "description": "Error message when message fails to send"
+  },
+  "message_reply_you_to_yourself": "Du hast dir selbst geantwortet",
+  "@message_reply_you_to_yourself": {
+    "description": "Reply text when user replies to their own message"
+  },
+  "message_reply_to_you": "Hat dir geantwortet",
+  "@message_reply_to_you": {
+    "description": "Reply text when someone replies to your message"
+  },
+  "message_reply_you": "Du hast geantwortet",
+  "@message_reply_you": {
+    "description": "Reply text when you reply to someone else"
+  },
+  "message_reply_to_themself": "Hat sich selbst geantwortet",
+  "@message_reply_to_themself": {
+    "description": "Reply text when someone replies to their own message"
+  },
+  "message_reply_you_to_deleted": "Du hast auf eine gelöschte Nachricht geantwortet",
+  "@message_reply_you_to_deleted": {
+    "description": "Reply text when you replied to a now-deleted message"
+  },
+  "message_reply_to_deleted": "Hat auf eine gelöschte Nachricht geantwortet",
+  "@message_reply_to_deleted": {
+    "description": "Reply text when someone replied to a deleted message"
+  },
+  "message_unknown_user": "Ohne Namen",
+  "@message_unknown_user": {
+    "description": "Fallback text for unknown user display name"
+  },
+  "settings_title": "Einstellungen",
+  "@settings_title": {
+    "description": "Title for settings screen"
+  },
+  "settings_notifications": "Benachrichtigungen",
+  "@settings_notifications": {
+    "description": "Label for notifications settings"
+  },
+  "settings_new_posts": "Neue Beiträge",
+  "@settings_new_posts": {
+    "description": "Label for new posts settings"
+  },
+  "settings_new_posts_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe einen neuen Beitrag erstellt.",
+  "@settings_new_posts_description": {
+    "description": "Description for new posts settings"
+  },
+  "settings_react_posts": "Reaktionen auf Beiträge",
+  "@settings_react_posts": {
+    "description": "Label for react to posts settings"
+  },
+  "settings_react_posts_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe auf deine Beiträge reagiert.",
+  "@settings_react_posts_description": {
+    "description": "Description for react to posts settings"
+  },
+  "settings_react_comments": "Reaktionen auf Kommentare",
+  "@settings_react_comments": {
+    "description": "Label for react to comments settings"
+  },
+  "settings_react_comments_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe deinen Kommentar mit „Gefällt mir“ markiert.",
+  "@settings_react_comments_description": {
+    "description": "Description for react to comments settings"
+  },
+  "settings_new_comments": "Neue Kommentare",
+  "@settings_new_comments": {
+    "description": "Label for new comments settings"
+  },
+  "settings_new_comments_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe deinen Beitrag kommentiert.",
+  "@settings_new_comments_description": {
+    "description": "Description for new comments settings"
+  },
+  "settings_new_replies": "Antworten",
+  "@settings_new_replies": {
+    "description": "Label for new replies settings"
+  },
+  "settings_new_replies_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe auf deine Kommentare antwortet.",
+  "@settings_new_replies_description": {
+    "description": "Description for new replies settings"
+  },
+  "settings_allow_stories_comments": "Kommentare zu Storys der Gruppe erlauben",
+  "@settings_allow_stories_comments": {
+    "description": "Label for allow comments on stories settings"
+  },
+  "settings_allow_stories_comments_description": "Kommentare zu Storys in dieser Gruppe zulassen.",
+  "@settings_allow_stories_comments_description": {
+    "description": "Description for allow comments on stories settings"
+  },
+  "settings_new_stories": "Neue Storys",
+  "@settings_new_stories": {
+    "description": "Label for new stories settings"
+  },
+  "settings_new_stories_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe eine neue Story erstellt.",
+  "@settings_new_stories_description": {
+    "description": "Description for new stories settings"
+  },
+  "settings_story_reactions": "Reaktionen auf Storys",
+  "@settings_story_reactions": {
+    "description": "Label for story reactions settings"
+  },
+  "settings_story_reactions_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe auf deine Story reagiert.",
+  "@settings_story_reactions_description": {
+    "description": "Description for story reactions settings"
+  },
+  "settings_story_comments": "Kommentare zu Storys",
+  "@settings_story_comments": {
+    "description": "Label for story comments settings"
+  },
+  "settings_story_comments_description": "Benachrichtigungen erhalten, wenn jemand in dieser Gruppe deine Story kommentiert.",
+  "@settings_story_comments_description": {
+    "description": "Description for story comments settings"
+  },
+  "settings_everyone": "Alle – Beiträge sofort sichtbar",
+  "@settings_everyone": {
+    "description": "Label for everyone permission option"
+  },
+  "settings_only_moderators": "Nur Gruppentrainer",
+  "@settings_only_moderators": {
+    "description": "Label for moderators-only permission option"
+  },
+  "settings_only_admins": "Nur Admins",
+  "@settings_only_admins": {
+    "description": "Label for only admins can post setting"
+  },
+  "settings_privacy": "Sichtbarkeit",
+  "@settings_privacy": {
+    "description": "Label for privacy settings"
+  },
+  "settings_permissions": "Berechtigungen in der Gruppe",
+  "@settings_permissions": {
+    "description": "Label for permissions settings"
+  },
+  "settings_language": "Sprache",
+  "@settings_language": {
+    "description": "Label for language settings"
+  },
+  "settings_leave_confirmation": "Ohne Speichern verlassen?",
+  "@settings_leave_confirmation": {
+    "description": "Label for confirmation settings"
+  },
+  "settings_leave_description": "Deine Änderungen werden möglicherweise nicht gespeichert.",
+  "@settings_leave_description": {
+    "description": "Description for confirmation settings"
+  },
+  "settings_privacy_confirmation": "Sichtbarkeit der Gruppe ändern?",
+  "@settings_privacy_confirmation": {
+    "description": "Label for privacy confirmation settings"
+  },
+  "settings_privacy_description": "Diese Gruppe hat global hervorgehobene Beiträge. Wenn du die Gruppe von öffentlich auf privat umstellst, werden diese Beiträge nicht mehr global hervorgehoben.",
+  "@settings_privacy_description": {
+    "description": "Description for privacy confirmation settings"
+  },
+  "general_add": "Hinzufügen",
+  "@general_add": {
+    "description": "Label for add button"
+  },
+  "general_loading": "Wird geladen …",
+  "@general_loading": {
+    "description": "Label for loading states"
+  },
+  "general_leave": "Verlassen",
+  "@general_leave": {
+    "description": "Label for leave button"
+  },
+  "general_error": "Hoppla, da ist etwas schiefgelaufen",
+  "@general_error": {
+    "description": "Generic error message"
+  },
+  "general_edited": "Bearbeitet",
+  "@general_edited": {
+    "description": "Label for edited content"
+  },
+  "general_edited_suffix": " (bearbeitet)",
+  "@general_edited_suffix": {
+    "description": "Suffix for edited post"
+  },
+  "general_keep_editing": "Weiter bearbeiten",
+  "@general_keep_editing": {
+    "description": "Label for keep editing button"
+  },
+  "general_discard": "Verwerfen",
+  "@general_discard": {
+    "description": "Label for discard button"
+  },
+  "general_moderator": "Trainer",
+  "@general_moderator": {
+    "description": "Label for moderator role"
+  },
+  "general_save": "Speichern",
+  "@general_save": {
+    "description": "Button text to save changes"
+  },
+  "general_delete": "Löschen",
+  "@general_delete": {
+    "description": "Label for delete button"
+  },
+  "general_edit": "Bearbeiten",
+  "@general_edit": {
+    "description": "Label for edit button"
+  },
+  "general_close": "Schließen",
+  "@general_close": {
+    "description": "Label for close button"
+  },
+  "general_done": "Fertig",
+  "@general_done": {
+    "description": "Label for done button"
+  },
+  "general_post": "Posten",
+  "@general_post": {
+    "description": "Label for post button"
+  },
+  "general_comments": "Kommentare",
+  "@general_comments": {
+    "description": "Label for comments button"
+  },
+  "general_story": "Story",
+  "@general_story": {
+    "description": "Label for story button"
+  },
+  "general_stories": "Storys",
+  "@general_stories": {
+    "description": "Label for stories button"
+  },
+  "general_poll": "Umfrage",
+  "@general_poll": {
+    "description": "Label for poll button"
+  },
+  "general_optional": "Optional",
+  "@general_optional": {
+    "description": "Label for optional fields"
+  },
+  "general_on": "Ein",
+  "@general_on": {
+    "description": "Label indicating a setting is enabled"
+  },
+  "general_off": "Aus",
+  "@general_off": {
+    "description": "Label indicating a setting is disabled"
+  },
+  "settings_allow_notification": "Benachrichtigungen erlauben",
+  "@settings_allow_notification": {
+    "description": "Label for allow notification toggle"
+  },
+  "settings_allow_notification_description": "Push-Benachrichtigungen aus dieser Gruppe erhalten.",
+  "@settings_allow_notification_description": {
+    "description": "Description for allow notification setting"
+  },
+  "general_reported": "gemeldet",
+  "@general_reported": {
+    "description": "Label for reported content"
+  },
+  "general_unreported": "– Meldung zurückgezogen",
+  "@general_unreported": {
+    "description": "Label for unreported content"
+  },
+  "general_see_more": "...Mehr anzeigen",
+  "@general_see_more": {
+    "description": "Label for see more button"
+  },
+  "general_camera": "Kamera",
+  "@general_camera": {
+    "description": "Label for camera option in media picker"
+  },
+  "general_photo": "Foto",
+  "@general_photo": {
+    "description": "Label for photo/gallery option in media picker"
+  },
+  "general_video": "Video",
+  "@general_video": {
+    "description": "Label for video button"
+  },
+  "general_posting": "Wird gepostet …",
+  "@general_posting": {
+    "description": "Label for posting states"
+  },
+  "general_my_timeline": "Meine Timeline",
+  "@general_my_timeline": {
+    "description": "Label for my timeline button"
+  },
+  "general_options": "Optionen",
+  "@general_options": {
+    "description": "Label for options button"
+  },
+  "general_go_back": "Zurück",
+  "@general_go_back": {
+    "description": "Label for go back button"
+  },
+  "post_unavailable_title": "Etwas ist schiefgelaufen",
+  "@post_unavailable_title": {
+    "description": "Title for post unavailable error page"
+  },
+  "post_unavailable_description": "Der gesuchte Inhalt ist nicht verfügbar.",
+  "@post_unavailable_description": {
+    "description": "Description for post unavailable error page"
+  },
+  "comment_deleted_message": "Dieser Kommentar wurde gelöscht",
+  "@comment_deleted_message": {
+    "description": "Message shown for deleted comments"
+  },
+  "comment_reply_deleted_message": "Diese Antwort wurde gelöscht",
+  "@comment_reply_deleted_message": {
+    "description": "Message shown for deleted reply comments"
+  },
+  "post_edit_globally_featured": "Global hervorgehobenen Beitrag bearbeiten?",
+  "@post_edit_globally_featured": {
+    "description": "Title for globally featured post"
+  },
+  "post_edit_globally_featured_description": "Der Beitrag, den du bearbeitest, ist global hervorgehoben. Wenn du ihn bearbeitest, muss er erneut freigegeben werden und ist nicht mehr global hervorgehoben.",
+  "@post_edit_globally_featured_description": {
+    "description": "Description for globally featured post"
+  },
+  "post_like_count": "{count, plural, one{Gefällt 1 Mal} other{Gefällt {count} Mal}}",
+  "@post_like_count": {
+    "description": "Plural form for post like count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_comment_count": "{count, plural, one{1 Kommentar} other{{count} Kommentare}}",
+  "@post_comment_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_reported": "Beitrag gemeldet.",
+  "@post_reported": {
+    "description": "Label for reported post"
+  },
+  "post_unreported": "Meldung des Beitrags zurückgezogen.",
+  "@post_unreported": {
+    "description": "Label for unreported post"
+  },
+  "profile_followers_count": "{count, plural, =0{Keine Follower} one{1 Follower} other{{count} Follower}}",
+  "@profile_followers_count": {
+    "description": "Plural form for profile followers count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_members_count": "{count, plural, =0{Keine Mitglieder} one{1 Mitglied} other{{count} Mitglieder}}",
+  "@community_members_count": {
+    "description": "Plural form for community members count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_posts_count": "{count, plural, one{Beitrag} other{Beiträge}}",
+  "@profile_posts_count": {
+    "description": "Plural form for user posts count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_members_count": "{count, plural, one{Mitglied} other{Mitglieder}}",
+  "@profile_members_count": {
+    "description": "Plural form for member count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "user_block": "Person blockieren",
+  "@user_block": {
+    "description": "Community story comments setting option"
+  },
+  "user_unblock": "Blockierung aufheben",
+  "@user_unblock": {
+    "description": "Label for unblock user button"
+  },
+  "error_delete_post": "Der Beitrag konnte nicht gelöscht werden. Bitte versuche es erneut.",
+  "@error_delete_post": {
+    "description": "Error message when deleting a post fails"
+  },
+  "error_leave_community": "Gruppe kann nicht verlassen werden",
+  "@error_leave_community": {
+    "description": "Error message title when leaving a community fails"
+  },
+  "error_leave_community_description": "Außer dir gibt es in dieser Gruppe keinen Gruppentrainer. Ernenne ein anderes Mitglied zum Gruppentrainer, um die Gruppe verlassen zu können.",
+  "@error_leave_community_description": {
+    "description": "Error message description when leaving a community fails"
+  },
+  "error_close_community": "Gruppe kann nicht gelöscht werden",
+  "@error_close_community": {
+    "description": "Error message title when closing a community fails"
+  },
+  "error_close_community_description": "Etwas ist schiefgelaufen. Bitte versuche es später erneut.",
+  "@error_close_community_description": {
+    "description": "Error message description when closing a community fails"
+  },
+  "error_max_upload_reached": "Upload-Limit erreicht",
+  "@error_max_upload_reached": {
+    "description": "Error message when maximum upload limit is reached"
+  },
+  "error_max_upload_image_reached_description": "Du hast das Limit von {maxUploads} Bildern erreicht. Weitere Bilder werden nicht gespeichert.",
+  "@error_max_upload_image_reached_description": {
+    "description": "Error message description when maximum upload images limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_upload_videos_reached_description": "Du hast das Limit von {maxUploads} Videos erreicht. Weitere Videos werden nicht gespeichert.",
+  "@error_max_upload_videos_reached_description": {
+    "description": "Error message description when maximum upload videos limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_edit_post": "Der Beitrag konnte nicht bearbeitet werden. Bitte versuche es erneut.",
+  "@error_edit_post": {
+    "description": "Error message when editing a post fails"
+  },
+  "error_create_post": "Der Beitrag konnte nicht erstellt werden. Bitte versuche es erneut.",
+  "@error_create_post": {
+    "description": "Error message when creating a post fails"
+  },
+  "error_post_ban_word_found": "Dein Beitrag wurde nicht gepostet, weil er ein gesperrtes Wort enthält.",
+  "@error_post_ban_word_found": {
+    "description": "Error message when post contains a banned word"
+  },
+  "error_post_link_not_allowed": "Dein Beitrag wurde nicht gepostet, weil er einen unzulässigen Link enthält.",
+  "@error_post_link_not_allowed": {
+    "description": "Error message when post contains a disallowed link"
+  },
+  "error_max_poll_characters": "Die Frage darf höchstens {maxQuestionLength} Zeichen lang sein.",
+  "@error_max_poll_characters": {
+    "description": "Error message when poll question exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_poll_option_characters": "Eine Option darf höchstens {maxQuestionLength} Zeichen lang sein.",
+  "@error_max_poll_option_characters": {
+    "description": "Error message when poll option exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_create_poll": "Die Umfrage konnte nicht erstellt werden. Bitte versuche es erneut.",
+  "@error_create_poll": {
+    "description": "Error message when creating a poll fails"
+  },
+  "error_poll_end_time_must_be_future": "Das Ende der Umfrage muss in der Zukunft liegen. Wähle bitte ein gültiges Datum und eine gültige Uhrzeit.",
+  "@error_poll_end_time_must_be_future": {
+    "description": "Error message when user selects a poll end time that is in the past or current moment"
+  },
+  "error_message_too_long_title": "Nachricht kann nicht gesendet werden",
+  "@error_message_too_long_title": {
+    "description": "Title for error dialog when message exceeds character limit"
+  },
+  "error_message_too_long_description": "Deine Nachricht ist zu lang. Kürze sie bitte und versuche es erneut.",
+  "@error_message_too_long_description": {
+    "description": "Description for error dialog when message exceeds character limit"
+  },
+  "user_profile_unknown_name": "Ohne Namen",
+  "@user_profile_unknown_name": {
+    "description": "Fallback display name for users with no display name"
+  },
+  "user_profile_deleted_name": "Gelöschtes Konto",
+  "@user_profile_deleted_name": {
+    "description": "Display name for deleted users"
+  },
+  "community_all_members": "Alle Mitglieder",
+  "@community_all_members": {
+    "description": "Tab label for all members in community membership page"
+  },
+  "community_moderators": "Gruppentrainer",
+  "@community_moderators": {
+    "description": "Tab label for moderators in community membership page"
+  },
+  "community_search_member_hint": "Mitglied suchen",
+  "@community_search_member_hint": {
+    "description": "Hint text for member search field"
+  },
+  "community_promote_moderator": "Zum Gruppentrainer ernennen",
+  "@community_promote_moderator": {
+    "description": "Action to promote a member to moderator role"
+  },
+  "community_demote_member": "Gruppentrainer-Rolle entziehen",
+  "@community_demote_member": {
+    "description": "Action to demote a moderator to member role"
+  },
+  "community_remove_member": "Aus der Gruppe entfernen",
+  "@community_remove_member": {
+    "description": "Action to remove a member from the community"
+  },
+  "user_report": "Person melden",
+  "@user_report": {
+    "description": "Action to report a user"
+  },
+  "user_unreport": "Meldung zurückziehen",
+  "@user_unreport": {
+    "description": "Action to unreport a user"
+  },
+  "feed_no_videos": "Noch keine Videos",
+  "@feed_no_videos": {
+    "description": "Empty state message when there are no videos in the feed"
+  },
+  "feed_no_photos": "Noch keine Fotos",
+  "@feed_no_photos": {
+    "description": "Empty state message when there are no photos in the feed"
+  },
+  "feed_no_pinned_posts": "Noch keine angepinnten Beiträge",
+  "@feed_no_pinned_posts": {
+    "description": "Empty state message when there are no pinned posts in the community"
+  },
+  "feed_no_posts": "Noch keine Beiträge",
+  "@feed_no_posts": {
+    "description": "Empty state message when there are no posts in the community feed"
+  },
+  "member_add": "Mitglied hinzufügen",
+  "@member_add": {
+    "description": "Button text and title for adding members"
+  },
+  "search_user_hint": "Person suchen",
+  "@search_user_hint": {
+    "description": "Hint text for searching users"
+  },
+  "profile_edit": "Profil bearbeiten",
+  "@profile_edit": {
+    "description": "Button text for editing user profile"
+  },
+  "profile_update_success": "Dein Profil wurde aktualisiert.",
+  "@profile_update_success": {
+    "description": "Success message when profile is updated"
+  },
+  "profile_update_failed": "Dein Profil konnte nicht gespeichert werden. Bitte versuche es erneut.",
+  "@profile_update_failed": {
+    "description": "Error message when profile update fails"
+  },
+  "community_post_permission": "Beitragsrechte",
+  "@community_post_permission": {
+    "description": "Community post permissions setting option"
+  },
+  "community_story_comments": "Kommentare zu Storys",
+  "community_setting_close_label": "Gruppe löschen",
+  "@community_setting_close_label": {
+    "description": "Label for close community setting"
+  },
+  "community_setting_close_description": "Wenn du die Gruppe löschst, werden ihre Seite und alle Inhalte und Kommentare entfernt.",
+  "@community_setting_close_description": {
+    "description": "Description for close community setting"
+  },
+  "community_post_permission_title_label": "Wer in dieser Gruppe posten darf",
+  "@community_post_permission_title_label": {
+    "description": "label for post permissions page title"
+  },
+  "community_post_permission_description_label": "Lege fest, wer Beiträge einreichen darf und ob sie vor der Veröffentlichung freigegeben werden müssen.",
+  "@community_post_permission_description_label": {
+    "description": "label for post permissions page description"
+  },
+  "post_item_bottom_nonmember_label": "Tritt der Gruppe bei, um Beiträge zu kommentieren und auf sie zu reagieren",
+  "@post_item_bottom_nonmember_label": {
+    "description": "label for post item bottom text for non members"
+  },
+  "notification_turn_on_success": "Benachrichtigungen eingeschaltet",
+  "@notification_turn_on_success": {
+    "description": "success toast message for turning on notification"
+  },
+  "notification_turn_on_error": "Die Benachrichtigungen konnten nicht eingeschaltet werden. Bitte versuche es erneut.",
+  "@notification_turn_on_error": {
+    "description": "error toast message for turning on notification"
+  },
+  "notification_turn_off_success": "Benachrichtigungen ausgeschaltet",
+  "@notification_turn_off_success": {
+    "description": "success toast message for turning off notification"
+  },
+  "notification_turn_off_error": "Die Benachrichtigungen konnten nicht ausgeschaltet werden. Bitte versuche es erneut.",
+  "@notification_turn_off_error": {
+    "description": "error toast message for turning off notification"
+  },
+  "user_report_success": "Person gemeldet.",
+  "@user_report_success": {
+    "description": "success toast message for reporting user"
+  },
+  "user_report_error": "Die Person konnte nicht gemeldet werden. Bitte versuche es erneut.",
+  "@user_report_error": {
+    "description": "error toast message for reporting user"
+  },
+  "user_unreport_success": "Meldung zurückgezogen.",
+  "@user_unreport_success": {
+    "description": "success toast message for unreporting user"
+  },
+  "user_unreport_error": "Die Meldung konnte nicht zurückgezogen werden. Bitte versuche es erneut.",
+  "@user_unreport_error": {
+    "description": "error toast message for unreporting user"
+  },
+  "user_block_success": "Person blockiert.",
+  "@user_block_success": {
+    "description": "success toast message for blocking user"
+  },
+  "user_block_error": "Die Person konnte nicht blockiert werden. Bitte versuche es erneut.",
+  "@user_block_error": {
+    "description": "error toast message for blocking user"
+  },
+  "user_unblock_success": "Blockierung aufgehoben.",
+  "@user_unblock_success": {
+    "description": "success toast message for unblocking user"
+  },
+  "user_unblock_error": "Die Blockierung konnte nicht aufgehoben werden. Bitte versuche es erneut.",
+  "@user_unblock_error": {
+    "description": "error toast message for unblocking user"
+  },
+  "search_no_members_found": "Keine Mitglieder gefunden",
+  "@search_no_members_found": {
+    "description": "Message displayed when no members are found in search"
+  },
+  "moderator_promotion_title": "Zum Gruppentrainer ernennen",
+  "@moderator_promotion_title": {
+    "description": "Title for moderator promotion confirmation dialog"
+  },
+  "moderator_promotion_description": "Möchtest du dieses Mitglied wirklich zum Gruppentrainer ernennen? Die Person erhält Zugriff auf alle Funktionen für Gruppentrainer.",
+  "@moderator_promotion_description": {
+    "description": "Description for moderator promotion confirmation dialog"
+  },
+  "moderator_promote_button": "Ernennen",
+  "@moderator_promote_button": {
+    "description": "Button text for promoting to moderator"
+  },
+  "moderator_demotion_title": "Gruppentrainer-Rolle entziehen",
+  "@moderator_demotion_title": {
+    "description": "Title for moderator demotion confirmation dialog"
+  },
+  "moderator_demotion_description": "Möchtest du diesem Gruppentrainer die Rolle wirklich entziehen? Die Person verliert den Zugriff auf alle Funktionen für Gruppentrainer.",
+  "@moderator_demotion_description": {
+    "description": "Description for moderator demotion confirmation dialog"
+  },
+  "moderator_demote_button": "Entziehen",
+  "@moderator_demote_button": {
+    "description": "Button text for demoting moderator"
+  },
+  "member_removal_confirm_title": "Entfernen bestätigen",
+  "@member_removal_confirm_title": {
+    "description": "Title for member removal confirmation dialog"
+  },
+  "member_removal_confirm_description": "Möchtest du dieses Mitglied wirklich aus der Gruppe entfernen? Die Person wird darüber informiert.",
+  "@member_removal_confirm_description": {
+    "description": "Description for member removal confirmation dialog"
+  },
+  "member_remove_button": "Entfernen",
+  "@member_remove_button": {
+    "description": "Button text for removing member"
+  },
+  "user_ban_confirm_title": "Sperre bestätigen",
+  "@user_ban_confirm_title": {
+    "description": "Title for user ban confirmation dialog"
+  },
+  "user_ban_confirm_description": "Möchtest du diese Person wirklich sperren? Sie wird aus der Gruppe entfernt und kann die Gruppe weder finden noch ihr erneut beitreten, solange die Sperre besteht.",
+  "@user_ban_confirm_description": {
+    "description": "Description for user ban confirmation dialog"
+  },
+  "user_ban_button": "Sperren",
+  "@user_ban_button": {
+    "description": "Button text for banning user"
+  },
+  "member_add_success": "Mitglied zur Gruppe hinzugefügt.",
+  "@member_add_success": {
+    "description": "Success message when adding member to community"
+  },
+  "member_add_error": "Das Mitglied konnte nicht hinzugefügt werden. Bitte versuche es erneut.",
+  "@member_add_error": {
+    "description": "Error message when adding member fails"
+  },
+  "moderator_promote_success": "Zum Gruppentrainer ernannt.",
+  "@moderator_promote_success": {
+    "description": "Success message when promoting member to moderator"
+  },
+  "moderator_promote_error": "Die Ernennung ist fehlgeschlagen. Bitte versuche es erneut.",
+  "@moderator_promote_error": {
+    "description": "Error message when promoting member fails"
+  },
+  "moderator_demote_success": "Gruppentrainer-Rolle entzogen.",
+  "@moderator_demote_success": {
+    "description": "Success message when demoting moderator to member"
+  },
+  "moderator_demote_error": "Die Rolle konnte nicht entzogen werden. Bitte versuche es erneut.",
+  "@moderator_demote_error": {
+    "description": "Error message when demoting moderator fails"
+  },
+  "member_remove_success": "Mitglied aus der Gruppe entfernt.",
+  "@member_remove_success": {
+    "description": "Success message when removing member from community"
+  },
+  "member_remove_error": "Das Mitglied konnte nicht entfernt werden. Bitte versuche es erneut.",
+  "@member_remove_error": {
+    "description": "Error message when removing member fails"
+  },
+  "user_follow_success": "Du folgst dieser Person jetzt.",
+  "@user_follow_success": {
+    "description": "Success message when following user"
+  },
+  "user_follow_error": "Hoppla, da ist etwas schiefgelaufen.",
+  "@user_follow_error": {
+    "description": "Error message when following user fails"
+  },
+  "user_unfollow_success": "Du folgst dieser Person nicht mehr.",
+  "@user_unfollow_success": {
+    "description": "Success message when unfollowing user"
+  },
+  "user_unfollow_error": "Hoppla, da ist etwas schiefgelaufen.",
+  "@user_unfollow_error": {
+    "description": "Error message when unfollowing user fails"
+  },
+  "post_target_selection_title": "Posten in",
+  "@post_target_selection_title": {
+    "description": "Title for post target selection page"
+  },
+  "user_feed_blocked_title": "Du hast diese Person blockiert",
+  "@user_feed_blocked_title": {
+    "description": "Title for blocked user feed empty state"
+  },
+  "user_feed_blocked_description": "Heb die Blockierung auf, um die Beiträge der Person zu sehen.",
+  "@user_feed_blocked_description": {
+    "description": "Description for blocked user feed empty state"
+  },
+  "user_feed_private_title": "Dieses Konto ist privat",
+  "@user_feed_private_title": {
+    "description": "Title for private user feed empty state"
+  },
+  "user_feed_private_description": "Folge dieser Person, um ihre Beiträge zu sehen.",
+  "@user_feed_private_description": {
+    "description": "Description for private user feed empty state"
+  },
+  "timestamp_just_now": "Gerade eben",
+  "@timestamp_just_now": {
+    "description": "Timestamp text for content posted just now in social feeds"
+  },
+  "timestamp_now": "jetzt",
+  "@timestamp_now": {
+    "description": "Timestamp text for content posted just now in chat"
+  },
+  "chat_notification_turn_on": "Benachrichtigungen einschalten",
+  "@chat_notification_turn_on": {
+    "description": "Text for turning on chat notifications"
+  },
+  "chat_notification_turn_off": "Benachrichtigungen ausschalten",
+  "@chat_notification_turn_off": {
+    "description": "Text for turning off chat notifications"
+  },
+  "chat_block_user_title": "Person blockieren?",
+  "@chat_block_user_title": {
+    "description": "Title for blocking user confirmation dialog in chat"
+  },
+  "chat_block_user_description": "{displayName} kann dir dann keine Nachrichten mehr senden. Die Person erfährt nicht, dass du sie blockiert hast.",
+  "@chat_block_user_description": {
+    "description": "Description for blocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_unblock_user_title": "Blockierung aufheben?",
+  "@chat_unblock_user_title": {
+    "description": "Title for unblocking user confirmation dialog in chat"
+  },
+  "chat_unblock_user_description": "{displayName} kann dir dann wieder Nachrichten senden. Die Person erfährt nicht, dass du die Blockierung aufgehoben hast.",
+  "@chat_unblock_user_description": {
+    "description": "Description for unblocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_message_photo": "Foto senden",
+  "@chat_message_photo": {
+    "description": "Text shown for photo messages in chat notifications"
+  },
+  "chat_message_video": "Video senden",
+  "@chat_message_video": {
+    "description": "Text shown for video messages in chat notifications"
+  },
+  "user_follow_request_new": "Neue Follower-Anfragen",
+  "@user_follow_request_new": {
+    "description": "Text for new follow requests notification"
+  },
+  "user_follow_request_approval": "Anfragen zur Bestätigung: {count}",
+  "@user_follow_request_approval": {
+    "description": "Text showing number of requests needing approval",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unfollow": "Nicht mehr folgen",
+  "@user_unfollow": {
+    "description": "Button text for unfollowing a user"
+  },
+  "user_follow_unable_title": "Folgen nicht möglich",
+  "@user_follow_unable_title": {
+    "description": "Title for dialog when unable to follow user"
+  },
+  "user_follow_unable_description": "Hoppla, da ist etwas schiefgelaufen. Bitte versuche es später erneut.",
+  "@user_follow_unable_description": {
+    "description": "Description for dialog when unable to follow user"
+  },
+  "user_follow": "Folgen",
+  "@user_follow": {
+    "description": "Button text for following a user"
+  },
+  "user_follow_cancel": "Anfrage zurückziehen",
+  "@user_follow_cancel": {
+    "description": "Button text for canceling follow request"
+  },
+  "user_following": "Gefolgt",
+  "@user_following": {
+    "description": "Button text showing user is being followed"
+  },
+  "user_block_confirm_title": "Person blockieren?",
+  "@user_block_confirm_title": {
+    "description": "Title for blocking user confirmation dialog"
+  },
+  "user_block_confirm_description": "{displayName} kann deine Beiträge und Kommentare dann nicht mehr sehen. Die Person erfährt nicht, dass du sie blockiert hast.",
+  "@user_block_confirm_description": {
+    "description": "Description for blocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_block_confirm_button": "Blockieren",
+  "@user_block_confirm_button": {
+    "description": "Button text for confirming block action"
+  },
+  "user_unblock_confirm_title": "Blockierung aufheben?",
+  "@user_unblock_confirm_title": {
+    "description": "Title for unblocking user confirmation dialog"
+  },
+  "user_unblock_confirm_description": "{displayName} kann deine Beiträge und Kommentare dann wieder sehen. Die Person erfährt nicht, dass du die Blockierung aufgehoben hast.",
+  "@user_unblock_confirm_description": {
+    "description": "Description for unblocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unblock_confirm_button": "Aufheben",
+  "@user_unblock_confirm_button": {
+    "description": "Button text for confirming unblock action"
+  },
+  "user_unfollow_confirm_title": "Dieser Person nicht mehr folgen?",
+  "@user_unfollow_confirm_title": {
+    "description": "Title for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_description": "Wenn du es dir anders überlegst, musst du erneut anfragen, um ihr zu folgen.",
+  "@user_unfollow_confirm_description": {
+    "description": "Description for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_button": "Nicht mehr folgen",
+  "@user_unfollow_confirm_button": {
+    "description": "Button text for confirming unfollow action"
+  },
+  "category_default_title": "Kategorie",
+  "@category_default_title": {
+    "description": "Default title for category page when category name is not available"
+  },
+  "community_empty_state": "Noch keine Gruppen",
+  "@community_empty_state": {
+    "description": "Empty state message when there are no communities in the category"
+  },
+  "community_pending_requests_title": "Ausstehende Anfragen",
+  "@community_pending_requests_title": {
+    "description": "Title for the pending requests page"
+  },
+  "community_pending_requests_empty_title": "Keine ausstehenden Anfragen",
+  "@community_pending_requests_empty_title": {
+    "description": "Title for empty state when no pending requests are available"
+  },
+  "community_pending_requests_empty_description": "Aktiviere in den Gruppeneinstellungen die Freigabe von Beiträgen oder Beitrittsanfragen, um Anfragen zu verwalten.",
+  "@community_pending_requests_empty_description": {
+    "description": "Description for empty state when no pending requests are available"
+  },
+  "community_join_requests_coming_soon": "Beitrittsanfragen folgen bald",
+  "@community_join_requests_coming_soon": {
+    "description": "Placeholder text for join requests feature that is not yet implemented"
+  },
+  "community_pending_posts_warning": "Wenn du einen ausstehenden Beitrag ablehnst, wird er endgültig aus der Gruppe gelöscht.",
+  "@community_pending_posts_warning": {
+    "description": "Warning message for moderators about declining pending posts"
+  },
+  "community_pending_posts_empty": "Keine ausstehenden Beiträge",
+  "@community_pending_posts_empty": {
+    "description": "Empty state message when there are no pending posts"
+  },
+  "community_pending_post_accept": "Freigeben",
+  "@community_pending_post_accept": {
+    "description": "Button text for accepting a pending post"
+  },
+  "community_pending_post_decline": "Ablehnen",
+  "@community_pending_post_decline": {
+    "description": "Button text for declining a pending post"
+  },
+  "community_pending_post_delete_success": "Beitrag gelöscht.",
+  "@community_pending_post_delete_success": {
+    "description": "Success message when pending post is deleted"
+  },
+  "community_pending_post_delete_error": "Der Beitrag konnte nicht gelöscht werden. Bitte versuche es erneut.",
+  "@community_pending_post_delete_error": {
+    "description": "Error message when deleting pending post fails"
+  },
+  "community_pending_post_approve_success": "Beitrag freigegeben.",
+  "@community_pending_post_approve_success": {
+    "description": "Success message when pending post is approved"
+  },
+  "community_pending_post_approve_error": "Der Beitrag konnte nicht freigegeben werden. Ein anderer Gruppentrainer hat ihn bereits geprüft.",
+  "@community_pending_post_approve_error": {
+    "description": "Error message when approving pending post fails"
+  },
+  "community_pending_post_decline_success": "Beitrag abgelehnt.",
+  "@community_pending_post_decline_success": {
+    "description": "Success message when pending post is declined"
+  },
+  "community_pending_post_decline_error": "Der Beitrag konnte nicht abgelehnt werden. Ein anderer Gruppentrainer hat ihn bereits geprüft.",
+  "@community_pending_post_decline_error": {
+    "description": "Error message when declining pending post fails"
+  },
+  "poll_option_hint": "Option {optionNumber}",
+  "@poll_option_hint": {
+    "description": "Hint text for poll option input field",
+    "placeholders": {
+      "optionNumber": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_add_option": "Option hinzufügen",
+  "@poll_add_option": {
+    "description": "Button text for adding a new poll option"
+  },
+  "poll_multiple_selection_title": "Mehrfachauswahl",
+  "@poll_multiple_selection_title": {
+    "description": "Title for multiple selection toggle"
+  },
+  "poll_multiple_selection_description": "Teilnehmer können für mehr als eine Option stimmen.",
+  "@poll_multiple_selection_description": {
+    "description": "Description for multiple selection toggle"
+  },
+  "poll_ends_on": "Endet am {endDate}",
+  "@poll_ends_on": {
+    "description": "Text showing when poll ends with formatted date",
+    "placeholders": {
+      "endDate": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_ends_on_label": "Endet am",
+  "@poll_ends_on_label": {
+    "description": "Label for poll end date"
+  },
+  "poll_select_date": "Datum auswählen",
+  "@poll_select_date": {
+    "description": "Placeholder text for date picker"
+  },
+  "poll_select_time": "Uhrzeit auswählen",
+  "@poll_select_time": {
+    "description": "Placeholder text for time picker"
+  },
+  "poll_duration_days": "{days, plural, one{1 Tag} other{{days} Tage}}",
+  "@poll_duration_days": {
+    "description": "Poll duration options with proper pluralization",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_time_hour": "Stunde",
+  "@poll_time_hour": {
+    "description": "Label for hour in time picker"
+  },
+  "poll_time_minute": "Minute",
+  "@poll_time_minute": {
+    "description": "Label for minute in time picker"
+  },
+  "profile_edit_display_name": "Anzeigename",
+  "@profile_edit_display_name": {
+    "description": "Label for display name field in edit profile"
+  },
+  "profile_edit_about": "Über mich",
+  "@profile_edit_about": {
+    "description": "Label for about field in edit profile"
+  },
+  "profile_edit_unsupported_image_title": "Bildformat nicht unterstützt",
+  "@profile_edit_unsupported_image_title": {
+    "description": "Title for unsupported image type dialog"
+  },
+  "profile_edit_unsupported_image_description": "Lade bitte ein PNG- oder JPG-Bild hoch.",
+  "@profile_edit_unsupported_image_description": {
+    "description": "Description for unsupported image type dialog"
+  },
+  "profile_edit_inappropriate_image_title": "Unangemessenes Bild",
+  "@profile_edit_inappropriate_image_title": {
+    "description": "Title for inappropriate image dialog"
+  },
+  "profile_edit_inappropriate_image_description": "Wähle bitte ein anderes Bild zum Hochladen.",
+  "@profile_edit_inappropriate_image_description": {
+    "description": "Description for inappropriate image dialog"
+  },
+  "profile_edit_unsaved_changes_title": "Nicht gespeicherte Änderungen",
+  "@profile_edit_unsaved_changes_title": {
+    "description": "Title for unsaved changes confirmation dialog"
+  },
+  "profile_edit_unsaved_changes_description": "Möchtest du die Änderungen wirklich verwerfen? Sie gehen verloren, wenn du diese Seite verlässt.",
+  "@profile_edit_unsaved_changes_description": {
+    "description": "Description for unsaved changes confirmation dialog"
+  },
+  "chat_title": "Chat",
+  "@chat_title": {
+    "description": "Title for chat home page"
+  },
+  "chat_tab_all": "Alle",
+  "@chat_tab_all": {
+    "description": "Tab label for all chats"
+  },
+  "chat_tab_direct": "Direkt",
+  "@chat_tab_direct": {
+    "description": "Tab label for direct chats"
+  },
+  "chat_tab_groups": "Gruppen",
+  "@chat_tab_groups": {
+    "description": "Tab label for group chats"
+  },
+  "chat_waiting_for_network": "Warte auf Netzwerk …",
+  "@chat_waiting_for_network": {
+    "description": "Message shown when waiting for network connection"
+  },
+  "chat_direct_chat": "Direktchat",
+  "@chat_direct_chat": {
+    "description": "Menu option for creating direct chat"
+  },
+  "chat_group_chat": "Gruppenchat",
+  "@chat_group_chat": {
+    "description": "Menu option for creating group chat"
+  },
+  "chat_archived": "Archiviert",
+  "@chat_archived": {
+    "description": "Menu option for archived chats"
+  },
+  "message_editing_message": "Nachricht bearbeiten",
+  "@message_editing_message": {
+    "description": "Text shown when editing a message"
+  },
+  "message_replying_yourself": "dich selbst",
+  "@message_replying_yourself": {
+    "description": "Text shown when replying to your own message"
+  },
+  "message_replied_message": "Zitierte Nachricht",
+  "@message_replied_message": {
+    "description": "Title for replied message display"
+  },
+  "message_replying_to": "Antwort an {displayName}",
+  "@message_replying_to": {
+    "description": "Text shown when replying to a message",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "message_media": "Medien",
+  "@message_media": {
+    "description": "Label for media button in message composer"
+  },
+  "chat_loading": "Chat wird geladen …",
+  "@chat_loading": {
+    "description": "Loading message shown when chat is being initialized"
+  },
+  "chat_blocked_message": "Du kannst dieser Person keine Nachrichten senden.",
+  "@chat_blocked_message": {
+    "description": "Message shown when user is blocked and cannot send messages"
+  },
+  "chat_notifications_disabled": "Du hast die Benachrichtigungen für diesen Chat ausgeschaltet",
+  "@chat_notifications_disabled": {
+    "description": "Message shown when chat notifications are disabled"
+  },
+  "chat_archive": "Archivieren",
+  "@chat_archive": {
+    "description": "Action text for archiving a chat"
+  },
+  "chat_unarchive": "Aus dem Archiv holen",
+  "@chat_unarchive": {
+    "description": "Action text for unarchiving a chat"
+  },
+  "chat_message_deleted": "Diese Nachricht wurde gelöscht",
+  "@chat_message_deleted": {
+    "description": "Preview text for deleted messages"
+  },
+  "chat_message_no_preview": "Für diesen Nachrichtentyp ist keine Vorschau verfügbar",
+  "@chat_message_no_preview": {
+    "description": "Preview text for unsupported message types"
+  },
+  "chat_no_message_yet": "Noch keine Nachrichten",
+  "@chat_no_message_yet": {
+    "description": "Preview text when there are no messages in the chat"
+  },
+  "general_search_hint": "Suchen",
+  "@general_search_hint": {
+    "description": "Hint text for search input fields"
+  },
+  "chat_archived_empty_title": "Keine archivierten Chats",
+  "@chat_archived_empty_title": {
+    "description": "Empty state title for archived chats list"
+  },
+  "chat_archived_title": "Archivierte Chats",
+  "@chat_archived_title": {
+    "description": "Title for archived chats page"
+  },
+  "toast_chat_archived": "Chat archiviert.",
+  "@toast_chat_archived": {
+    "description": "Toast message when chat is archived successfully"
+  },
+  "toast_chat_unarchived": "Chat aus dem Archiv geholt.",
+  "@toast_chat_unarchived": {
+    "description": "Toast message when chat is unarchived successfully"
+  },
+  "toast_chat_archive_error": "Der Chat konnte nicht archiviert werden. Bitte versuche es erneut.",
+  "@toast_chat_archive_error": {
+    "description": "Toast message when chat archive fails"
+  },
+  "toast_chat_unarchive_error": "Der Chat konnte nicht aus dem Archiv geholt werden. Bitte versuche es erneut.",
+  "@toast_chat_unarchive_error": {
+    "description": "Toast message when chat unarchive fails"
+  },
+  "chat_archive_limit_title": "Zu viele archivierte Chats",
+  "@chat_archive_limit_title": {
+    "description": "Dialog title when archive limit is reached"
+  },
+  "chat_archive_limit_message": "Du kannst höchstens 100 Chats archivieren.",
+  "@chat_archive_limit_message": {
+    "description": "Dialog message when archive limit is reached"
+  },
+  "chat_empty_title": "Noch keine Unterhaltungen",
+  "@chat_empty_title": {
+    "description": "Empty state title for chat list"
+  },
+  "chat_empty_description": "Erstelle einen Chat, um loszulegen.",
+  "@chat_empty_description": {
+    "description": "Empty state description for chat list"
+  },
+  "chat_create_new": "Neuen Chat erstellen",
+  "@chat_create_new": {
+    "description": "Button text to create a new chat"
+  },
+  "chat_group_profile_title": "Gruppenprofil",
+  "@chat_group_profile_title": {
+    "description": "Title for group profile page"
+  },
+  "chat_group_profile_error": "Das Profil konnte nicht geladen werden",
+  "@chat_group_profile_error": {
+    "description": "Error message when group profile fails to load"
+  },
+  "chat_group_name_hint": "Gruppenname eingeben",
+  "@chat_group_name_hint": {
+    "description": "Hint text for group name input field"
+  },
+  "chat_group_name_placeholder": "Gib deiner Gruppe einen Namen",
+  "@chat_group_name_placeholder": {
+    "description": "Placeholder text for group name input"
+  },
+  "chat_member_permissions_title": "Rechte der Mitglieder",
+  "@chat_member_permissions_title": {
+    "description": "Title for member permissions page"
+  },
+  "chat_member_label": "Mitglied",
+  "@chat_member_label": {
+    "description": "Label for member section"
+  },
+  "chat_select_member_error": "Wähle bitte mindestens eine Person aus",
+  "@chat_select_member_error": {
+    "description": "Error message when no user is selected"
+  },
+  "message_report_details_hint": "Beschreibe das Problem genauer",
+  "@message_report_details_hint": {
+    "description": "Hint text for message report details input"
+  },
+  "chat_search_tab_chats": "Chats",
+  "@chat_search_tab_chats": {
+    "description": "Tab title for chats in search page"
+  },
+  "chat_search_tab_messages": "Nachrichten",
+  "@chat_search_tab_messages": {
+    "description": "Tab title for messages in search page"
+  },
+  "search_minimum_chars": "Gib zum Suchen mindestens\n3 Buchstaben ein",
+  "@search_minimum_chars": {
+    "description": "Hint text shown when search query is too short"
+  },
+  "permission_camera_title": "Zugriff auf deine Kamera erlauben",
+  "@permission_camera_title": {
+    "description": "Title for camera permission dialog"
+  },
+  "permission_camera_detail": "So kann die App mit der Kamera deines Geräts Fotos und Videos aufnehmen.",
+  "@permission_camera_detail": {
+    "description": "Detail text for camera permission dialog"
+  },
+  "permission_microphone_title": "Zugriff auf dein Mikrofon erlauben",
+  "@permission_microphone_title": {
+    "description": "Title for microphone permission dialog"
+  },
+  "permission_microphone_detail": "So kann die App mit dem Mikrofon deines Geräts Ton für Videos aufnehmen.",
+  "@permission_microphone_detail": {
+    "description": "Detail text for microphone permission dialog"
+  },
+  "permission_open_settings": "Einstellungen öffnen",
+  "@permission_open_settings": {
+    "description": "Button text to open app settings"
+  },
+  "general_copy": "Kopieren",
+  "@general_copy": {
+    "description": "Label for copy action in menus"
+  },
+  "message_report": "Melden",
+  "@message_report": {
+    "description": "Label for report message button"
+  },
+  "message_unreport": "Meldung zurückziehen",
+  "@message_unreport": {
+    "description": "Label for unreport message button"
+  },
+  "toast_message_copied": "Kopiert.",
+  "@toast_message_copied": {
+    "description": "Toast message when message text is copied"
+  },
+  "toast_message_reported": "Nachricht gemeldet.",
+  "@toast_message_reported": {
+    "description": "Toast message when message is successfully reported"
+  },
+  "toast_message_unreported": "Meldung der Nachricht zurückgezogen.",
+  "@toast_message_unreported": {
+    "description": "Toast message when message is successfully unreported"
+  },
+  "toast_message_report_error": "Die Nachricht konnte nicht gemeldet werden. Bitte versuche es erneut.",
+  "@toast_message_report_error": {
+    "description": "Toast message when reporting message fails"
+  },
+  "toast_message_unreport_error": "Die Meldung konnte nicht zurückgezogen werden. Bitte versuche es erneut.",
+  "@toast_message_unreport_error": {
+    "description": "Toast message when unreporting message fails"
+  },
+  "toast_message_delete_error": "Die Nachricht konnte nicht gelöscht werden.",
+  "@toast_message_delete_error": {
+    "description": "Toast message when deleting message fails"
+  },
+  "toast_permission_denied": "Zugriff verweigert.",
+  "@toast_permission_denied": {
+    "description": "Toast message when permission is denied"
+  },
+  "toast_photo_saved": "Foto gespeichert.",
+  "@toast_photo_saved": {
+    "description": "Toast message when photo is successfully saved"
+  },
+  "toast_photo_save_error": "Das Bild konnte nicht gespeichert werden.",
+  "@toast_photo_save_error": {
+    "description": "Toast message when saving image fails"
+  },
+  "toast_video_saved": "Video gespeichert.",
+  "@toast_video_saved": {
+    "description": "Toast message when video is successfully saved"
+  },
+  "toast_video_save_error": "Das Video konnte nicht gespeichert werden.",
+  "@toast_video_save_error": {
+    "description": "Toast message when saving video fails"
+  },
+  "message_delete_title": "Diese Nachricht löschen?",
+  "@message_delete_title": {
+    "description": "Title for delete message confirmation dialog"
+  },
+  "message_delete_description": "Die Nachricht wird auch auf den Geräten der anderen entfernt.",
+  "@message_delete_description": {
+    "description": "Description for delete message confirmation dialog"
+  },
+  "chat_create_success": "Gruppenchat erstellt.",
+  "@chat_create_success": {
+    "description": "Toast message when group chat is created successfully"
+  },
+  "chat_create_error": "Die Gruppe konnte nicht erstellt werden",
+  "@chat_create_error": {
+    "description": "Error message when group creation fails"
+  },
+  "chat_create_error_retry": "Der Gruppenchat konnte nicht erstellt werden. Bitte versuche es erneut.",
+  "@chat_create_error_retry": {
+    "description": "Toast error message prompting user to retry group creation"
+  },
+  "chat_create_title": "Neuer Gruppenchat",
+  "@chat_create_title": {
+    "description": "AppBar title for create group page"
+  },
+  "chat_create_button": "Erstellen",
+  "@chat_create_button": {
+    "description": "Button text to create a new group chat"
+  },
+  "chat_group_name_label": "Name des Gruppenchats",
+  "@chat_group_name_label": {
+    "description": "Label for group name input field"
+  },
+  "chat_group_name_optional": "(optional)",
+  "@chat_group_name_optional": {
+    "description": "Text indicating group name is optional"
+  },
+  "chat_group_name_required": "(erforderlich)",
+  "@chat_group_name_required": {
+    "description": "Text indicating group name is required"
+  },
+  "chat_privacy_public": "Öffentlich",
+  "@chat_privacy_public": {
+    "description": "Label for public privacy option"
+  },
+  "chat_privacy_public_desc": "Alle können die Gruppe über die Suche finden und der Unterhaltung beitreten.",
+  "@chat_privacy_public_desc": {
+    "description": "Description for public group privacy setting"
+  },
+  "chat_privacy_private": "Privat",
+  "@chat_privacy_private": {
+    "description": "Label for private privacy option"
+  },
+  "chat_privacy_private_desc": "Der Gruppenchat ist in der Suche nicht sichtbar und nur auf Einladung von Gruppentrainern zugänglich.",
+  "@chat_privacy_private_desc": {
+    "description": "Description for private group privacy setting"
+  },
+  "chat_privacy_warning": "Wähle die richtige Sichtbarkeit für deine Gruppe, denn sie lässt sich später nicht mehr ändern.",
+  "@chat_privacy_warning": {
+    "description": "Warning message about privacy setting being permanent"
+  },
+  "chat_select_member_title": "Neuer Gruppenchat",
+  "@chat_select_member_title": {
+    "description": "AppBar title for select member page when creating group"
+  },
+  "general_next": "Weiter",
+  "@general_next": {
+    "description": "Button text to proceed to next step"
+  },
+  "settings_group_settings": "Gruppeneinstellungen",
+  "@settings_group_settings": {
+    "description": "AppBar title fallback for group settings page"
+  },
+  "settings_group_settings_section": "Gruppeneinstellungen",
+  "@settings_group_settings_section": {
+    "description": "Section title for group settings"
+  },
+  "settings_group_profile": "Gruppenprofil",
+  "@settings_group_profile": {
+    "description": "Menu item for group profile settings"
+  },
+  "settings_group_notifications": "Gruppenbenachrichtigungen",
+  "@settings_group_notifications": {
+    "description": "Menu item for group notification settings"
+  },
+  "settings_member_permissions": "Rechte der Mitglieder",
+  "@settings_member_permissions": {
+    "description": "Menu item for member permission settings"
+  },
+  "settings_all_members": "Alle Mitglieder",
+  "@settings_all_members": {
+    "description": "Menu item for viewing all members"
+  },
+  "settings_banned_users": "Gesperrte Personen",
+  "@settings_banned_users": {
+    "description": "Menu item for viewing banned users"
+  },
+  "banned_users_empty_state": "Hier gibt es noch nichts zu sehen",
+  "@banned_users_empty_state": {
+    "description": "Empty state message when no users are banned"
+  },
+  "user_unban_confirm_title": "Sperre aufheben",
+  "@user_unban_confirm_title": {
+    "description": "Title for unban user confirmation dialog"
+  },
+  "user_unban_confirm_description": "Möchtest du die Sperre dieser Person wirklich aufheben? Sie kann der Gruppe dann wieder beitreten.",
+  "@user_unban_confirm_description": {
+    "description": "Description for unban user confirmation dialog"
+  },
+  "user_unban_button": "Aufheben",
+  "@user_unban_button": {
+    "description": "Button text for unban action"
+  },
+  "toast_user_unbanned": "Sperre aufgehoben.",
+  "@toast_user_unbanned": {
+    "description": "Toast message shown when a user is successfully unbanned"
+  },
+  "toast_user_unban_error": "Die Sperre konnte nicht aufgehoben werden. Bitte versuche es erneut.",
+  "@toast_user_unban_error": {
+    "description": "Toast message shown when unbanning a user fails"
+  },
+  "settings_your_preferences": "Deine Einstellungen",
+  "@settings_your_preferences": {
+    "description": "Section title for user's personal preferences"
+  },
+  "general_notifications_lowercase": "Benachrichtigungen",
+  "@general_notifications_lowercase": {
+    "description": "Lowercase notifications label"
+  },
+  "chat_leave_group": "Gruppe verlassen",
+  "@chat_leave_group": {
+    "description": "Button text to leave a group"
+  },
+  "chat_leave_group_title": "Gruppe verlassen",
+  "@chat_leave_group_title": {
+    "description": "Dialog title for leaving a group"
+  },
+  "chat_leave_group_confirm": "Wenn du die Gruppe verlässt, siehst du keine neuen Aktivitäten mehr und kannst nicht mehr mitreden.",
+  "@chat_leave_group_confirm": {
+    "description": "Confirmation message for leaving a group"
+  },
+  "chat_leave_group_last_mod_title": "Kein anderer Gruppentrainer",
+  "@chat_leave_group_last_mod_title": {
+    "description": "Dialog title when user is the last moderator"
+  },
+  "chat_leave_group_last_mod_message": "Ernenne ein anderes Mitglied zum Gruppentrainer, bevor du die Gruppe verlässt.",
+  "@chat_leave_group_last_mod_message": {
+    "description": "Message explaining moderator promotion requirement"
+  },
+  "chat_promote_member": "Zum Gruppentrainer ernennen",
+  "@chat_promote_member": {
+    "description": "Button text to promote a member to moderator"
+  },
+  "notification_default_mode": "Standardmodus",
+  "@notification_default_mode": {
+    "description": "Label for default notification mode"
+  },
+  "notification_default_mode_desc": "Mitglieder dieser Gruppe erhalten standardmäßig Benachrichtigungen, können sie aber ausschalten.",
+  "@notification_default_mode_desc": {
+    "description": "Description for default notification mode"
+  },
+  "notification_silent_mode": "Stummmodus",
+  "@notification_silent_mode": {
+    "description": "Label for silent notification mode"
+  },
+  "notification_silent_mode_desc": "Niemand in diesem Chat erhält Benachrichtigungen. Mitglieder können sie nicht einschalten.",
+  "@notification_silent_mode_desc": {
+    "description": "Description for silent notification mode"
+  },
+  "notification_subscribe_mode": "Abo-Modus",
+  "@notification_subscribe_mode": {
+    "description": "Label for subscribe notification mode"
+  },
+  "notification_subscribe_mode_desc": "Alle Mitglieder können Benachrichtigungen erhalten, müssen sie aber selbst einschalten. Standardmäßig sind sie für alle Mitglieder ausgeschaltet.",
+  "@notification_subscribe_mode_desc": {
+    "description": "Description for subscribe notification mode"
+  },
+  "notification_preference_title": "Benachrichtigungseinstellungen",
+  "@notification_preference_title": {
+    "description": "Title for notification preference page"
+  },
+  "notification_allow_notifications": "Benachrichtigungen erlauben",
+  "@notification_allow_notifications": {
+    "description": "Label for allow notifications toggle"
+  },
+  "notification_allow_notifications_desc": "Push-Benachrichtigungen aus dieser Gruppe erhalten.",
+  "@notification_allow_notifications_desc": {
+    "description": "Description for allow notifications toggle"
+  },
+  "notification_disabled_by_moderator": "Ein Gruppentrainer hat die Gruppenbenachrichtigungen ausgeschaltet.",
+  "@notification_disabled_by_moderator": {
+    "description": "Message shown when notifications are disabled by moderator"
+  },
+  "notification_enabled_toast": "Benachrichtigungen eingeschaltet",
+  "@notification_enabled_toast": {
+    "description": "Toast message when notifications are enabled"
+  },
+  "notification_disabled_toast": "Benachrichtigungen ausgeschaltet",
+  "@notification_disabled_toast": {
+    "description": "Toast message when notifications are disabled"
+  },
+  "settings_messaging": "Nachrichten",
+  "@settings_messaging": {
+    "description": "Section title for messaging permissions"
+  },
+  "settings_everyone_desc": "Jedes Mitglied kann ohne Freigabe posten. Gruppentrainer können Beiträge löschen.",
+  "@settings_everyone_desc": {
+    "description": "Description for everyone messaging permission"
+  },
+  "settings_everyone_with_approval": "Alle – Beiträge mit Freigabe",
+  "@settings_everyone_with_approval": {
+    "description": "Label for everyone  with approval permission option"
+  },
+  "settings_everyone_with_approval_desc": "Jedes Mitglied kann Beiträge einreichen, ein Gruppentrainer gibt sie frei.",
+  "@settings_everyone_with_approval_desc": {
+    "description": "Description for everyone with approval messaging permission"
+  },
+  "settings_only_moderators_desc": "Nur Gruppentrainer können Beiträge erstellen. Athleten können kommentieren und reagieren.",
+  "@settings_only_moderators_desc": {
+    "description": "Description for moderators-only messaging permission"
+  },
+  "toast_group_chat_left": "Gruppenchat verlassen.",
+  "@toast_group_chat_left": {
+    "description": "Success toast when leaving a group"
+  },
+  "toast_group_chat_left_error": "Du konntest den Gruppenchat nicht verlassen. Bitte versuche es erneut.",
+  "@toast_group_chat_left_error": {
+    "description": "Error toast when failing to leave a group"
+  },
+  "toast_group_profile_updated": "Gruppenprofil aktualisiert.",
+  "@toast_group_profile_updated": {
+    "description": "Success toast when group profile is updated"
+  },
+  "toast_group_profile_error": "Das Gruppenprofil konnte nicht aktualisiert werden. Bitte versuche es erneut.",
+  "@toast_group_profile_error": {
+    "description": "Error toast when failing to update group profile"
+  },
+  "toast_group_notification_updated": "Gruppenbenachrichtigungen aktualisiert.",
+  "@toast_group_notification_updated": {
+    "description": "Success toast when group notifications are updated"
+  },
+  "toast_group_notification_error": "Die Gruppenbenachrichtigungen konnten nicht aktualisiert werden. Bitte versuche es erneut.",
+  "@toast_group_notification_error": {
+    "description": "Error toast when failing to update group notifications"
+  },
+  "toast_member_permissions_updated": "Rechte der Mitglieder aktualisiert.",
+  "@toast_member_permissions_updated": {
+    "description": "Success toast when member permissions are updated"
+  },
+  "toast_member_permissions_error": "Die Rechte der Mitglieder konnten nicht aktualisiert werden. Bitte versuche es erneut.",
+  "@toast_member_permissions_error": {
+    "description": "Error toast when failing to update member permissions"
+  },
+  "toast_member_list_updated": "Mitgliederliste aktualisiert.",
+  "@toast_member_list_updated": {
+    "description": "Success toast when member list is updated"
+  },
+  "toast_member_list_error": "Die Mitgliederliste konnte nicht aktualisiert werden. Bitte versuche es erneut.",
+  "@toast_member_list_error": {
+    "description": "Error toast when failing to update member list"
+  },
+  "toast_banned_users_updated": "Gesperrte Personen aktualisiert.",
+  "@toast_banned_users_updated": {
+    "description": "Success toast when banned users list is updated"
+  },
+  "toast_banned_users_error": "Die gesperrten Personen konnten nicht aktualisiert werden. Bitte versuche es erneut.",
+  "@toast_banned_users_error": {
+    "description": "Error toast when failing to update banned users"
+  },
+  "toast_members_added": "Mitglieder hinzugefügt",
+  "@toast_members_added": {
+    "description": "Success toast when multiple members are added"
+  },
+  "toast_member_added": "Mitglied hinzugefügt.",
+  "@toast_member_added": {
+    "description": "Success toast when a single member is added"
+  },
+  "toast_members_add_error": "Die Mitglieder konnten nicht hinzugefügt werden. Bitte versuche es erneut.",
+  "@toast_members_add_error": {
+    "description": "Error toast when failing to add multiple members"
+  },
+  "toast_member_add_error": "Das Mitglied konnte nicht hinzugefügt werden. Bitte versuche es erneut.",
+  "@toast_member_add_error": {
+    "description": "Error toast when failing to add a single member"
+  },
+  "toast_member_removed": "Mitglied entfernt.",
+  "@toast_member_removed": {
+    "description": "Success toast when a member is removed"
+  },
+  "toast_member_remove_error": "Das Mitglied konnte nicht entfernt werden. Bitte versuche es erneut.",
+  "@toast_member_remove_error": {
+    "description": "Error toast when failing to remove a member"
+  },
+  "toast_member_promoted": "Zum Gruppentrainer ernannt.",
+  "@toast_member_promoted": {
+    "description": "Success toast when a member is promoted to moderator"
+  },
+  "toast_member_promote_error": "Die Ernennung ist fehlgeschlagen. Bitte versuche es erneut.",
+  "@toast_member_promote_error": {
+    "description": "Error toast when failing to promote a member"
+  },
+  "toast_member_demoted": "Gruppentrainer-Rolle entzogen.",
+  "@toast_member_demoted": {
+    "description": "Success toast when a moderator is demoted"
+  },
+  "toast_member_demote_error": "Die Rolle konnte nicht entzogen werden. Bitte versuche es erneut.",
+  "@toast_member_demote_error": {
+    "description": "Error toast when failing to demote a member"
+  },
+  "toast_user_banned": "Person gesperrt.",
+  "@toast_user_banned": {
+    "description": "Success toast when a user is banned"
+  },
+  "toast_user_ban_error": "Die Person konnte nicht gesperrt werden. Bitte versuche es erneut.",
+  "@toast_user_ban_error": {
+    "description": "Error toast when failing to ban a user"
+  },
+  "toast_user_reported": "Person gemeldet.",
+  "@toast_user_reported": {
+    "description": "Success toast when a user is reported"
+  },
+  "toast_user_unreported": "Meldung zurückgezogen.",
+  "@toast_user_unreported": {
+    "description": "Success toast when a user report is removed"
+  },
+  "toast_user_report_error": "Die Meldung konnte nicht geändert werden. Bitte versuche es erneut.",
+  "@toast_user_report_error": {
+    "description": "Error toast when failing to report or unreport a user"
+  },
+  "toast_user_muted": "Person stummgeschaltet.",
+  "@toast_user_muted": {
+    "description": "Success toast when a user is muted"
+  },
+  "toast_user_mute_error": "Die Person konnte nicht stummgeschaltet werden. Bitte versuche es erneut.",
+  "@toast_user_mute_error": {
+    "description": "Error toast when failing to mute a user"
+  },
+  "toast_user_unmuted": "Stummschaltung aufgehoben.",
+  "@toast_user_unmuted": {
+    "description": "Success toast when a user is unmuted"
+  },
+  "toast_user_unmute_error": "Die Stummschaltung konnte nicht aufgehoben werden. Bitte versuche es erneut.",
+  "@toast_user_unmute_error": {
+    "description": "Error toast when failing to unmute a user"
+  },
+  "user_list_add": "Hinzufügen",
+  "@user_list_add": {
+    "description": "Label for add user button in user list"
+  },
+  "user_list_you": "Du",
+  "@user_list_you": {
+    "description": "Label indicating current user in user list"
+  },
+  "user_list_you_suffix": " (du)",
+  "@user_list_you_suffix": {
+    "description": "Suffix appended to display name for current user"
+  },
+  "chat_new_conversation": "Neue Unterhaltung",
+  "@chat_new_conversation": {
+    "description": "Title for creating a new conversation"
+  },
+  "search_minimum_characters": "Gib zum Suchen mindestens\n3 Buchstaben ein",
+  "@search_minimum_characters": {
+    "description": "Message displayed when user needs to type more characters to search"
+  },
+  "message_sending": "Wird gesendet …",
+  "@message_sending": {
+    "description": "Status text shown when a message is being sent"
+  },
+  "message_not_sent": "Deine Nachricht wurde nicht gesendet",
+  "@message_not_sent": {
+    "description": "Error message shown when a message failed to send"
+  },
+  "message_resend": "Erneut senden",
+  "@message_resend": {
+    "description": "Action to resend a failed message"
+  },
+  "general_error_title": "Fehler",
+  "@general_error_title": {
+    "description": "Generic error title"
+  },
+  "general_error_message": "Ein Fehler ist aufgetreten",
+  "@general_error_message": {
+    "description": "Generic error message"
+  },
+  "chat_message_video_sent": "Hat ein Video gesendet",
+  "@chat_message_video_sent": {
+    "description": "Preview text for video message"
+  },
+  "chat_message_photo_sent": "Hat ein Foto gesendet",
+  "@chat_message_photo_sent": {
+    "description": "Preview text for photo message"
+  },
+  "chat_message_no_content": "Kein Nachrichteninhalt",
+  "@chat_message_no_content": {
+    "description": "Message when there is no content"
+  },
+  "chat_archived_label": "Archiviert",
+  "@chat_archived_label": {
+    "description": "Label for archived chat badge"
+  },
+  "chat_add_member": "Mitglied hinzufügen",
+  "@chat_add_member": {
+    "description": "Title and button text for adding members to a group chat"
+  },
+  "chat_promote_moderator": "Zum Gruppentrainer ernennen",
+  "@chat_promote_moderator": {
+    "description": "Action to promote a group chat member to moderator"
+  },
+  "chat_demote_moderator": "Gruppentrainer-Rolle entziehen",
+  "@chat_demote_moderator": {
+    "description": "Action to demote a moderator from moderator role"
+  },
+  "chat_mute_user": "Person stummschalten",
+  "@chat_mute_user": {
+    "description": "Action to mute a user in group chat"
+  },
+  "chat_unmute_user": "Stummschaltung aufheben",
+  "@chat_unmute_user": {
+    "description": "Action to unmute a user in group chat"
+  },
+  "chat_ban_user": "Person sperren",
+  "@chat_ban_user": {
+    "description": "Action to ban a user from group chat"
+  },
+  "chat_unban_user": "Sperre aufheben",
+  "@chat_unban_user": {
+    "description": "Action to unban a user from group chat"
+  },
+  "chat_remove_member": "Aus der Gruppe entfernen",
+  "@chat_remove_member": {
+    "description": "Action to remove a member from group chat"
+  },
+  "reaction_tap_to_remove": "Tippe, um die Reaktion zu entfernen",
+  "@reaction_tap_to_remove": {
+    "description": "Hint text shown to user on their own reaction to indicate they can tap to remove it"
+  },
+  "image_load_error": "Das Bild konnte nicht geladen werden. Bitte versuche es erneut.",
+  "@image_load_error": {
+    "description": "Error message shown when an image fails to load"
+  }
+}
