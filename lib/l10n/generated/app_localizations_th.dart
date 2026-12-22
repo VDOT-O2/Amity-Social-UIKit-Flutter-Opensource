@@ -945,14 +945,14 @@ class AppLocalizationsTh extends AppLocalizations {
   String get moderator_promote_button => 'แต่งตั้ง';
 
   @override
-  String get moderator_demotion_title => 'ถอดถอนโค้ชของกลุ่ม';
+  String get moderator_demotion_title => 'ปลดโค้ชของกลุ่ม';
 
   @override
   String get moderator_demotion_description =>
-      'ถอดถอนโค้ชของกลุ่มคนนี้ไหม? ผู้ใช้นี้จะใช้ฟีเจอร์ของโค้ชของกลุ่มไม่ได้อีก';
+      'ปลดโค้ชของกลุ่มคนนี้ไหม? ผู้ใช้นี้จะใช้ฟีเจอร์ของโค้ชของกลุ่มไม่ได้อีก';
 
   @override
-  String get moderator_demote_button => 'ถอดถอน';
+  String get moderator_demote_button => 'ปลด';
 
   @override
   String get member_removal_confirm_title => 'ยืนยันการนำออก';
@@ -1789,7 +1789,7 @@ class AppLocalizationsTh extends AppLocalizations {
   String get chat_promote_moderator => 'แต่งตั้งเป็นโค้ชของกลุ่ม';
 
   @override
-  String get chat_demote_moderator => 'ถอดออกจากโค้ชของกลุ่ม';
+  String get chat_demote_moderator => 'ปลดจากโค้ชของกลุ่ม';
 
   @override
   String get chat_mute_user => 'ปิดเสียงผู้ใช้';

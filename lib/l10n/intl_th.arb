@@ -1138,15 +1138,15 @@
   "@moderator_promote_button": {
     "description": "Button text for promoting to moderator"
   },
-  "moderator_demotion_title": "ถอดถอนโค้ชของกลุ่ม",
+  "moderator_demotion_title": "ปลดโค้ชของกลุ่ม",
   "@moderator_demotion_title": {
     "description": "Title for moderator demotion confirmation dialog"
   },
-  "moderator_demotion_description": "ถอดถอนโค้ชของกลุ่มคนนี้ไหม? ผู้ใช้นี้จะใช้ฟีเจอร์ของโค้ชของกลุ่มไม่ได้อีก",
+  "moderator_demotion_description": "ปลดโค้ชของกลุ่มคนนี้ไหม? ผู้ใช้นี้จะใช้ฟีเจอร์ของโค้ชของกลุ่มไม่ได้อีก",
   "@moderator_demotion_description": {
     "description": "Description for moderator demotion confirmation dialog"
   },
-  "moderator_demote_button": "ถอดถอน",
+  "moderator_demote_button": "ปลด",
   "@moderator_demote_button": {
     "description": "Button text for demoting moderator"
   },
@@ -2195,7 +2195,7 @@
   "@chat_promote_moderator": {
     "description": "Action to promote a group chat member to moderator"
   },
-  "chat_demote_moderator": "ถอดออกจากโค้ชของกลุ่ม",
+  "chat_demote_moderator": "ปลดจากโค้ชของกลุ่ม",
   "@chat_demote_moderator": {
     "description": "Action to demote a moderator from moderator role"
   },
