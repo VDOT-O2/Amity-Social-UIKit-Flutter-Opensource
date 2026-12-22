@@ -12,6 +12,7 @@ import 'app_localizations_fr.dart';
 import 'app_localizations_ja.dart';
 import 'app_localizations_pl.dart';
 import 'app_localizations_pt.dart';
+import 'app_localizations_th.dart';
 
 // ignore_for_file: type=lint
 
@@ -110,7 +111,8 @@ abstract class AppLocalizations {
     Locale('ja'),
     Locale('pl'),
     Locale('pt'),
-    Locale('pt', 'BR')
+    Locale('pt', 'BR'),
+    Locale('th')
   ];
 
   /// Title for the homepage
@@ -3257,7 +3259,8 @@ class _AppLocalizationsDelegate
         'fr',
         'ja',
         'pl',
-        'pt'
+        'pt',
+        'th'
       ].contains(locale.languageCode);
 
   @override
@@ -3307,6 +3310,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsPl();
     case 'pt':
       return AppLocalizationsPt();
+    case 'th':
+      return AppLocalizationsTh();
   }
 
   throw FlutterError(
