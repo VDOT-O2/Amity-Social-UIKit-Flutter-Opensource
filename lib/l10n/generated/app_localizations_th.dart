@@ -278,11 +278,11 @@ class AppLocalizationsTh extends AppLocalizations {
   String get community_close_error_message => 'ปิดกลุ่มไม่สำเร็จ';
 
   @override
-  String get community_close => 'ลบกลุ่มไหม?';
+  String get community_close => 'ปิดกลุ่มไหม?';
 
   @override
   String get community_close_description =>
-      'การลบกลุ่มนี้จะลบทั้งหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด';
+      'การปิดกลุ่มนี้จะลบทั้งหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด';
 
   @override
   String get community_join => 'เข้าร่วม';
@@ -753,7 +753,7 @@ class AppLocalizationsTh extends AppLocalizations {
       'คุณเป็นโค้ชของกลุ่มเพียงคนเดียวในกลุ่มนี้ หากต้องการออกจากกลุ่ม ให้แต่งตั้งสมาชิกคนอื่นเป็นโค้ชของกลุ่มก่อน';
 
   @override
-  String get error_close_community => 'ลบกลุ่มไม่ได้';
+  String get error_close_community => 'ปิดกลุ่มไม่ได้';
 
   @override
   String get error_close_community_description =>
@@ -874,11 +874,11 @@ class AppLocalizationsTh extends AppLocalizations {
   String get community_story_comments => 'ความคิดเห็นในสตอรี่';
 
   @override
-  String get community_setting_close_label => 'ลบกลุ่ม';
+  String get community_setting_close_label => 'ปิดกลุ่ม';
 
   @override
   String get community_setting_close_description =>
-      'การลบกลุ่มนี้จะลบหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด';
+      'การปิดกลุ่มนี้จะลบหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด';
 
   @override
   String get community_post_permission_title_label =>

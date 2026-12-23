@@ -337,11 +337,11 @@
   "@community_close_error_message": {
     "description": "Toast message for group close error"
   },
-  "community_close": "ลบกลุ่มไหม?",
+  "community_close": "ปิดกลุ่มไหม?",
   "@community_close": {
     "description": "Label for close button"
   },
-  "community_close_description": "การลบกลุ่มนี้จะลบทั้งหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด",
+  "community_close_description": "การปิดกลุ่มนี้จะลบทั้งหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด",
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
@@ -893,7 +893,7 @@
   "@error_leave_community_description": {
     "description": "Error message description when leaving a community fails"
   },
-  "error_close_community": "ลบกลุ่มไม่ได้",
+  "error_close_community": "ปิดกลุ่มไม่ได้",
   "@error_close_community": {
     "description": "Error message title when closing a community fails"
   },
@@ -1054,11 +1054,11 @@
     "description": "Community post permissions setting option"
   },
   "community_story_comments": "ความคิดเห็นในสตอรี่",
-  "community_setting_close_label": "ลบกลุ่ม",
+  "community_setting_close_label": "ปิดกลุ่ม",
   "@community_setting_close_label": {
     "description": "Label for close community setting"
   },
-  "community_setting_close_description": "การลบกลุ่มนี้จะลบหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด",
+  "community_setting_close_description": "การปิดกลุ่มนี้จะลบหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด",
   "@community_setting_close_description": {
     "description": "Description for close community setting"
   },
