@@ -297,6 +297,13 @@ class AppLocalizationsEs extends AppLocalizations {
       'Todos los miembros serán removidos de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -2144,6 +2151,13 @@ class AppLocalizationsEsCl extends AppLocalizationsEs {
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -3972,6 +3986,13 @@ class AppLocalizationsEsCo extends AppLocalizationsEs {
   @override
   String get community_close_description =>
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
+
+  @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
 
   @override
   String get community_join => 'Unirse';
@@ -5804,6 +5825,13 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -7632,6 +7660,13 @@ class AppLocalizationsEsPe extends AppLocalizationsEs {
   @override
   String get community_close_description =>
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
+
+  @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
 
   @override
   String get community_join => 'Unirse';
