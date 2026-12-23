@@ -329,11 +329,11 @@
   "@community_leave_error_message": {
     "description": "Toast message for group leave error"
   },
-  "community_close_success_message": "ลบกลุ่มแล้ว",
+  "community_close_success_message": "ปิดกลุ่มแล้ว",
   "@community_close_success_message": {
     "description": "Toast message for group close success"
   },
-  "community_close_error_message": "ลบกลุ่มไม่สำเร็จ",
+  "community_close_error_message": "ปิดกลุ่มไม่สำเร็จ",
   "@community_close_error_message": {
     "description": "Toast message for group close error"
   },

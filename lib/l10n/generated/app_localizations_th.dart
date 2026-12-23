@@ -272,10 +272,10 @@ class AppLocalizationsTh extends AppLocalizations {
   String get community_leave_error_message => 'ออกจากกลุ่มไม่สำเร็จ';
 
   @override
-  String get community_close_success_message => 'ลบกลุ่มแล้ว';
+  String get community_close_success_message => 'ปิดกลุ่มแล้ว';
 
   @override
-  String get community_close_error_message => 'ลบกลุ่มไม่สำเร็จ';
+  String get community_close_error_message => 'ปิดกลุ่มไม่สำเร็จ';
 
   @override
   String get community_close => 'ลบกลุ่มไหม?';
