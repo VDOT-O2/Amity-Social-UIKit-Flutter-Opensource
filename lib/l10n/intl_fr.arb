@@ -345,6 +345,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
+  "community_close_confirm_title": "Fermer le groupe ?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "Tous les membres seront retirés du groupe. Toutes les publications, tous les messages, réactions et médias partagés dans le groupe seront supprimés. Cette action est irréversible.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_join": "Rejoindre",
   "@community_join": {
     "description": "Label for join group button"

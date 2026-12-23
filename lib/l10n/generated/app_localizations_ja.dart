@@ -283,6 +283,13 @@ class AppLocalizationsJa extends AppLocalizations {
       'グループを削除すると、すべての投稿とコメントを含め、ページ全体が削除されます。';
 
   @override
+  String get community_close_confirm_title => 'グループを閉じますか？';
+
+  @override
+  String get community_close_confirm_description =>
+      'すべてのメンバーがグループから削除されます。グループで共有された投稿、メッセージ、リアクション、メディアはすべて削除されます。元に戻すことはできません。';
+
+  @override
   String get community_join => '参加';
 
   @override

@@ -285,6 +285,13 @@ class AppLocalizationsTh extends AppLocalizations {
       'การปิดกลุ่มนี้จะลบทั้งหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด';
 
   @override
+  String get community_close_confirm_title => 'ปิดกลุ่มไหม?';
+
+  @override
+  String get community_close_confirm_description =>
+      'สมาชิกทุกคนจะถูกนำออกจากกลุ่ม โพสต์ ข้อความ การแสดงความรู้สึก และสื่อทั้งหมดที่แชร์ในกลุ่มจะถูกลบ และย้อนกลับไม่ได้';
+
+  @override
   String get community_join => 'เข้าร่วม';
 
   @override

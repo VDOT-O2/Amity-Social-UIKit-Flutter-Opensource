@@ -583,6 +583,18 @@ abstract class AppLocalizations {
   /// **'Deleting this group will remove the entire page, including all of its content and comments.'**
   String get community_close_description;
 
+  /// Title of the confirmation dialog for closing a group (older settings page)
+  ///
+  /// In en, this message translates to:
+  /// **'Close community?'**
+  String get community_close_confirm_title;
+
+  /// Message of the confirmation dialog for closing a group (older settings page)
+  ///
+  /// In en, this message translates to:
+  /// **'All members will be removed from the community. All posts, messages, reactions, and media shared in community will be deleted. This cannot be undone.'**
+  String get community_close_confirm_description;
+
   /// Label for join group button
   ///
   /// In en, this message translates to:

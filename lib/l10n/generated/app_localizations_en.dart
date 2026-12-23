@@ -292,6 +292,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'Deleting this group will remove the entire page, including all of its content and comments.';
 
   @override
+  String get community_close_confirm_title => 'Close community?';
+
+  @override
+  String get community_close_confirm_description =>
+      'All members will be removed from the community. All posts, messages, reactions, and media shared in community will be deleted. This cannot be undone.';
+
+  @override
   String get community_join => 'Join';
 
   @override

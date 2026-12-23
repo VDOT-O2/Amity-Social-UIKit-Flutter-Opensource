@@ -294,6 +294,13 @@ class AppLocalizationsDe extends AppLocalizations {
       'Wenn du die Gruppe löschst, wird die gesamte Seite mit allen Inhalten und Kommentaren entfernt.';
 
   @override
+  String get community_close_confirm_title => 'Gruppe schließen?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Alle Mitglieder werden aus der Gruppe entfernt. Alle Beiträge, Nachrichten, Reaktionen und Medien der Gruppe werden gelöscht. Das lässt sich nicht rückgängig machen.';
+
+  @override
   String get community_join => 'Beitreten';
 
   @override

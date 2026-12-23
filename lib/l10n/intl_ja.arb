@@ -345,6 +345,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
+  "community_close_confirm_title": "グループを閉じますか？",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "すべてのメンバーがグループから削除されます。グループで共有された投稿、メッセージ、リアクション、メディアはすべて削除されます。元に戻すことはできません。",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_join": "参加",
   "@community_join": {
     "description": "Label for join group button"

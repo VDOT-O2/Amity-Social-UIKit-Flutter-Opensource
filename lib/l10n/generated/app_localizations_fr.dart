@@ -292,6 +292,13 @@ class AppLocalizationsFr extends AppLocalizations {
       'Si tu supprimes ce groupe, toute sa page sera supprimée, avec son contenu et ses commentaires.';
 
   @override
+  String get community_close_confirm_title => 'Fermer le groupe ?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Tous les membres seront retirés du groupe. Toutes les publications, tous les messages, réactions et médias partagés dans le groupe seront supprimés. Cette action est irréversible.';
+
+  @override
   String get community_join => 'Rejoindre';
 
   @override
