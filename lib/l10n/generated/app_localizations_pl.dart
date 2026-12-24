@@ -298,6 +298,13 @@ class AppLocalizationsPl extends AppLocalizations {
       'Usunięcie grupy usunie całą jej stronę wraz z zawartością i komentarzami.';
 
   @override
+  String get community_close_confirm_title => 'Zamknąć grupę?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Wszyscy członkowie zostaną usunięci z grupy. Wszystkie posty, wiadomości, reakcje i multimedia udostępnione w grupie zostaną usunięte. Nie można tego cofnąć.';
+
+  @override
   String get community_join => 'Dołącz';
 
   @override

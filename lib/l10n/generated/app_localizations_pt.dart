@@ -296,6 +296,13 @@ class AppLocalizationsPt extends AppLocalizations {
       'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Isso não pode ser desfeito.';
 
   @override
+  String get community_close_confirm_title => 'Fechar comunidade?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Não pode ser desfeito.';
+
+  @override
   String get community_join => 'Entrar';
 
   @override
@@ -2141,6 +2148,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get community_close_description =>
       'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Isso não pode ser desfeito.';
+
+  @override
+  String get community_close_confirm_title => 'Fechar comunidade?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Não pode ser desfeito.';
 
   @override
   String get community_join => 'Entrar';

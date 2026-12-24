@@ -345,6 +345,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
+  "community_close_confirm_title": "Gruppe schließen?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "Alle Mitglieder werden aus der Gruppe entfernt. Alle Beiträge, Nachrichten, Reaktionen und Medien der Gruppe werden gelöscht. Das lässt sich nicht rückgängig machen.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_join": "Beitreten",
   "@community_join": {
     "description": "Label for join group button"

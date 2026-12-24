@@ -1,0 +1,2238 @@
+{
+  "@@locale": "th",
+  "community_title": "ชุมชน",
+  "@community_title": {
+    "description": "Title for the homepage"
+  },
+  "tab_newsfeed": "ฟีด",
+  "@tab_newsfeed": {
+    "description": "Label for the newsfeed tab in the main navigation"
+  },
+  "tab_explore": "สำรวจ",
+  "@tab_explore": {
+    "description": "Label for the explore tab in the main navigation"
+  },
+  "tab_my_communities": "กลุ่มของฉัน",
+  "@tab_my_communities": {
+    "description": "Label for the my communities tab in the main navigation"
+  },
+  "global_search_hint": "ค้นหากลุ่มและผู้ใช้",
+  "@global_search_hint": {
+    "description": "Hint text for the search communities and users field on the homepage"
+  },
+  "search_my_community_hint": "ค้นหาในกลุ่มของฉัน",
+  "@search_my_community_hint": {
+    "description": "Hint text for searching my communities"
+  },
+  "search_no_results": "ไม่พบผลลัพธ์",
+  "@search_no_results": {
+    "description": "Message displayed when no search results are found"
+  },
+  "title_communities": "กลุ่ม",
+  "@title_communities": {
+    "description": "Title for the communities section"
+  },
+  "title_users": "ผู้ใช้",
+  "@title_users": {
+    "description": "Title for the users section"
+  },
+  "general_cancel": "ยกเลิก",
+  "@general_cancel": {
+    "description": "Label for the cancel button"
+  },
+  "general_ok": "ตกลง",
+  "@general_ok": {
+    "description": "Label for the OK button"
+  },
+  "general_confirm": "ยืนยัน",
+  "@general_confirm": {
+    "description": "Label for the confirm button"
+  },
+  "general_featured": "แนะนำ",
+  "@general_featured": {
+    "description": "Label for the featured posts"
+  },
+  "profile_followers": "ผู้ติดตาม",
+  "@profile_followers": {
+    "description": "Label for followers count"
+  },
+  "profile_following": "กำลังติดตาม",
+  "@profile_following": {
+    "description": "Label for following count"
+  },
+  "profile_posts": "โพสต์",
+  "@profile_posts": {
+    "description": "Label for user posts"
+  },
+  "post_create": "สร้างโพสต์",
+  "@post_create": {
+    "description": "Label for create post button"
+  },
+  "post_edit": "แก้ไขโพสต์",
+  "@post_edit": {
+    "description": "Label for edit post button"
+  },
+  "post_create_hint": "มีอะไรใหม่บ้าง…",
+  "@post_create_hint": {
+    "description": "Hint text for post creation input field"
+  },
+  "post_delete": "ลบโพสต์",
+  "@post_delete": {
+    "description": "Label for delete post button"
+  },
+  "post_delete_description": "โพสต์นี้จะถูกลบอย่างถาวร",
+  "@post_delete_description": {
+    "description": "Confirmation message for deleting a post"
+  },
+  "post_delete_confirmation": "ลบโพสต์ไหม?",
+  "@post_delete_confirmation": {
+    "description": "Confirmation title for deleting a post"
+  },
+  "post_delete_confirmation_description": "ลบโพสต์ของคุณไหม?",
+  "@post_delete_confirmation_description": {
+    "description": "Confirmation description for deleting a post"
+  },
+  "post_report": "รายงานโพสต์",
+  "@post_report": {
+    "description": "Label for report post button"
+  },
+  "post_unreport": "ยกเลิกการรายงาน",
+  "@post_unreport": {
+    "description": "Label for unreport post button"
+  },
+  "post_like": "ถูกใจ",
+  "@post_like": {
+    "description": "Label for like action"
+  },
+  "post_comment": "ความคิดเห็น",
+  "@post_comment": {
+    "description": "Label for comment action"
+  },
+  "post_share": "แชร์",
+  "@post_share": {
+    "description": "Label for share action"
+  },
+  "post_discard": "ละทิ้งโพสต์นี้ไหม?",
+  "@post_discard": {
+    "description": "Label for discard button"
+  },
+  "post_discard_description": "โพสต์จะถูกลบอย่างถาวร และย้อนกลับไม่ได้",
+  "@post_discard_description": {
+    "description": "Description for discard button"
+  },
+  "post_write_comment": "เขียนความคิดเห็น…",
+  "@post_write_comment": {
+    "description": "Placeholder for comment input"
+  },
+  "poll_duration": "ระยะเวลาของโพล",
+  "@poll_duration": {
+    "description": "Label for poll duration"
+  },
+  "poll_duration_hint": "ปิดโพลก่อนครบระยะเวลาที่ตั้งไว้ได้เสมอ",
+  "@poll_duration_hint": {
+    "description": "Hint text for poll duration select field"
+  },
+  "poll_custom_edn_date": "กำหนดวันสิ้นสุดเอง",
+  "@poll_custom_edn_date": {
+    "description": "Label for custom end date"
+  },
+  "poll_close": "ปิดโพล",
+  "@poll_close": {
+    "description": "Label for close poll button"
+  },
+  "poll_close_description": "โพลนี้ปิดแล้ว โหวตไม่ได้อีก",
+  "@poll_close_description": {
+    "description": "Description for closed poll"
+  },
+  "poll_vote": "โหวต",
+  "@poll_vote": {
+    "description": "Label for vote button"
+  },
+  "poll_results": "ดูผลลัพธ์",
+  "@poll_results": {
+    "description": "Label for poll results"
+  },
+  "poll_back_to_vote": "กลับไปโหวต",
+  "@poll_back_to_vote": {
+    "description": "Label for back to vote button"
+  },
+  "poll_vote_count": "{count, plural, =1{1 โหวต} other{{count} โหวต}}",
+  "@poll_vote_count": {
+    "description": "Plural form for poll vote count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_total_votes": "{count, plural, =0{ยังไม่มีผู้โหวต} =1{ผู้โหวต 1 คน} other{ผู้โหวต {count}{plusSign} คน}}",
+  "@poll_total_votes": {
+    "description": "Plural form for poll total votes",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "plusSign": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_see_more_options": "{count, plural, =1{ดูอีก 1 ตัวเลือก} other{ดูอีก {count} ตัวเลือก}}",
+  "@poll_see_more_options": {
+    "description": "Plural form for poll see more options",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_see_full_results": "ดูผลลัพธ์ทั้งหมด",
+  "@poll_see_full_results": {
+    "description": "Label for see full results button"
+  },
+  "poll_voted": "คุณโหวตแล้ว",
+  "@poll_voted": {
+    "description": "Label for voted poll"
+  },
+  "poll_and_you": " และคุณ",
+  "@poll_and_you": {
+    "description": "Suffix for voted poll and you"
+  },
+  "poll_remaining_time": "ก่อนปิดโพล",
+  "@poll_remaining_time": {
+    "description": "Label for remaining time in poll"
+  },
+  "poll_vote_error": "โหวตไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@poll_vote_error": {
+    "description": "Error message when voting fails"
+  },
+  "poll_ended": "สิ้นสุดแล้ว",
+  "@poll_ended": {
+    "description": "Label for ended poll"
+  },
+  "poll_single_choice": "เลือก 1 ตัวเลือก",
+  "@poll_single_choice": {
+    "description": "Label for single choice poll"
+  },
+  "poll_multiple_choice": "เลือกอย่างน้อย 1 ตัวเลือก",
+  "@poll_multiple_choice": {
+    "description": "Label for multiple choice poll"
+  },
+  "poll_options_description": "โพลต้องมีอย่างน้อย {minOptions} ตัวเลือก",
+  "@poll_options_description": {
+    "description": "Description for poll options",
+    "placeholders": {
+      "minOptions": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_question": "คำถามของโพล",
+  "@poll_question": {
+    "description": "Label for poll question"
+  },
+  "poll_question_hint": "ถามอะไรในโพลนี้?",
+  "@poll_question_hint": {
+    "description": "Hint text for poll question input"
+  },
+  "comment_create_hint": "เขียนความคิดเห็น…",
+  "@comment_create_hint": {
+    "description": "Hint text for comment input"
+  },
+  "comment_reply": "ตอบกลับ",
+  "@comment_reply": {
+    "description": "Label for reply button"
+  },
+  "comment_reply_to": "ตอบกลับ ",
+  "@comment_reply_to": {
+    "description": "Label for reply to comment"
+  },
+  "comment_view_reply_count": "{count, plural, =1{ดูการตอบกลับ 1 รายการ} other{ดูการตอบกลับ {count} รายการ}}",
+  "@comment_view_reply_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "comment_report": "รายงานความคิดเห็น",
+  "@comment_report": {
+    "description": "Label for report comment button"
+  },
+  "comment_unreport": "ยกเลิกการรายงาน",
+  "@comment_unreport": {
+    "description": "Label for unreport comment button"
+  },
+  "comment_reply_report": "รายงานการตอบกลับ",
+  "@comment_reply_report": {
+    "description": "Label for report reply button"
+  },
+  "comment_reply_unreport": "ยกเลิกการรายงาน",
+  "@comment_reply_unreport": {
+    "description": "Label for unreport reply button"
+  },
+  "comment_edit": "แก้ไขความคิดเห็น",
+  "@comment_edit": {
+    "description": "Label for edit comment button"
+  },
+  "comment_reply_edit": "แก้ไขการตอบกลับ",
+  "@comment_reply_edit": {
+    "description": "Label for edit reply button"
+  },
+  "comment_delete": "ลบความคิดเห็น",
+  "@comment_delete": {
+    "description": "Label for delete comment button"
+  },
+  "comment_reply_delete": "ลบการตอบกลับ",
+  "@comment_reply_delete": {
+    "description": "Label for delete reply button"
+  },
+  "comment_delete_description": "{content} นี้จะถูกลบอย่างถาวร",
+  "@comment_delete_description": {
+    "description": "Confirmation message for deleting a comment",
+    "placeholders": {
+      "content": {
+        "type": "String"
+      }
+    }
+  },
+  "comment_create_error_ban_word": "ความคิดเห็นนี้มีคำที่ไม่เหมาะสม กรุณาตรวจสอบและลบคำนั้น",
+  "@comment_create_error_ban_word": {
+    "description": "Toast message for comment creation with banned word"
+  },
+  "comment_create_error_story_deleted": "สตอรี่นี้ไม่มีให้ดูแล้ว",
+  "@comment_create_error_story_deleted": {
+    "description": "Toast message for comment creation"
+  },
+  "community_create_success_message": "สร้างกลุ่มแล้ว",
+  "@community_create_success_message": {
+    "description": "Toast message for group creation success"
+  },
+  "community_create_error_message": "สร้างกลุ่มไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@community_create_error_message": {
+    "description": "Toast message for group creation failure"
+  },
+  "community_update_success_message": "อัปเดตกลุ่มแล้ว",
+  "@community_update_success_message": {
+    "description": "Toast message for group update success"
+  },
+  "community_update_error_message": "บันทึกโปรไฟล์กลุ่มไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@community_update_error_message": {
+    "description": "Toast message for group update failure"
+  },
+  "community_leave_success_message": "ออกจากกลุ่มแล้ว",
+  "@community_leave_success_message": {
+    "description": "Toast message for group leave success"
+  },
+  "community_leave_error_message": "ออกจากกลุ่มไม่สำเร็จ",
+  "@community_leave_error_message": {
+    "description": "Toast message for group leave error"
+  },
+  "community_close_success_message": "ปิดกลุ่มแล้ว",
+  "@community_close_success_message": {
+    "description": "Toast message for group close success"
+  },
+  "community_close_error_message": "ปิดกลุ่มไม่สำเร็จ",
+  "@community_close_error_message": {
+    "description": "Toast message for group close error"
+  },
+  "community_close": "ปิดกลุ่มไหม?",
+  "@community_close": {
+    "description": "Label for close button"
+  },
+  "community_close_description": "การปิดกลุ่มนี้จะลบทั้งหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด",
+  "@community_close_description": {
+    "description": "Confirmation message for closing a group"
+  },
+  "community_close_confirm_title": "ปิดกลุ่มไหม?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "สมาชิกทุกคนจะถูกนำออกจากกลุ่ม โพสต์ ข้อความ การแสดงความรู้สึก และสื่อทั้งหมดที่แชร์ในกลุ่มจะถูกลบ และย้อนกลับไม่ได้",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_join": "เข้าร่วม",
+  "@community_join": {
+    "description": "Label for join group button"
+  },
+  "community_joined": "เข้าร่วมแล้ว",
+  "@community_joined": {
+    "description": "Label for joined group status"
+  },
+  "community_recommended_for_you": "แนะนำสำหรับคุณ",
+  "@community_recommended_for_you": {
+    "description": "Section title for recommended communities"
+  },
+  "community_trending_now": "กำลังมาแรง",
+  "@community_trending_now": {
+    "description": "Section title for trending communities"
+  },
+  "community_placeholder_members": "สมาชิก 1.2K คน",
+  "@community_placeholder_members": {
+    "description": "Placeholder text for community members count in recommended communities"
+  },
+  "community_leave": "ออกจากกลุ่ม",
+  "@community_leave": {
+    "description": "Label for leave group button"
+  },
+  "community_leave_description": "หากออกจากกลุ่ม จะโพสต์และโต้ตอบในกลุ่มนี้ไม่ได้อีก",
+  "@community_leave_description": {
+    "description": "Confirmation message for leaving a community"
+  },
+  "community_create": "สร้างกลุ่ม",
+  "@community_create": {
+    "description": "Label for create community button"
+  },
+  "community_name": "ชื่อกลุ่ม",
+  "@community_name": {
+    "description": "Label for community name"
+  },
+  "community_name_hint": "ตั้งชื่อกลุ่ม",
+  "@community_name_hint": {
+    "description": "Hint text for community name input"
+  },
+  "community_description_hint": "ป้อนคำอธิบาย",
+  "@community_description_hint": {
+    "description": "Hint text for community description input"
+  },
+  "community_edit": "แก้ไขกลุ่ม",
+  "@community_edit": {
+    "description": "Label for edit community button"
+  },
+  "community_members": "สมาชิก",
+  "@community_members": {
+    "description": "Label for community members"
+  },
+  "community_private": "ส่วนตัว",
+  "@community_private": {
+    "description": "Label for private community type"
+  },
+  "community_public": "สาธารณะ",
+  "@community_public": {
+    "description": "Label for public community type"
+  },
+  "community_public_description": "ทุกคนเข้าร่วม ดู และค้นหาโพสต์ในกลุ่มนี้ได้",
+  "@community_public_description": {
+    "description": "Description for public community type"
+  },
+  "community_private_description": "เฉพาะสมาชิกที่โค้ชของกลุ่มเชิญเท่านั้นที่เข้าร่วม ดู และค้นหาโพสต์ในกลุ่มนี้ได้",
+  "@community_private_description": {
+    "description": "Description for private community type"
+  },
+  "community_about": "เกี่ยวกับ",
+  "@community_about": {
+    "description": "Label for community about section"
+  },
+  "categories_title": "หมวดหมู่",
+  "@categories_title": {
+    "description": "Title for categories section"
+  },
+  "category_hint": "เลือกหมวดหมู่",
+  "@category_hint": {
+    "description": "Hint text for category select field"
+  },
+  "category_select_title": "เลือกหมวดหมู่",
+  "@category_select_title": {
+    "description": "Title for category selection page"
+  },
+  "category_add": "เพิ่มหมวดหมู่",
+  "@category_add": {
+    "description": "Label for add category button"
+  },
+  "community_pending_posts": "โพสต์ที่รออนุมัติ",
+  "@community_pending_posts": {
+    "description": "Label for pending posts section"
+  },
+  "commnuity_pending_post_reviewing": "โพสต์ของคุณกำลังรอการอนุมัติ",
+  "@commnuity_pending_post_reviewing": {
+    "description": "Label for reviewing pending post"
+  },
+  "commnuity_pending_post_count": "{count, plural, =1{{count} โพสต์รอการอนุมัติ} other{{count} โพสต์รอการอนุมัติ}}",
+  "@commnuity_pending_post_count": {
+    "description": "Plural form for pending post count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_title": "{count, plural, =1{คำขอที่รอดำเนินการ} other{คำขอที่รอดำเนินการ}}",
+  "@community_pending_request_title": {
+    "description": "Title for pending request/requests",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_message": "{count, plural, =1{{displayCount} โพสต์รอการอนุมัติ} other{{displayCount} โพสต์รอการอนุมัติ}}",
+  "@community_pending_request_message": {
+    "description": "Message for pending request showing count and plural forms",
+    "placeholders": {
+      "displayCount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_basic_info": "ข้อมูลพื้นฐาน",
+  "@community_basic_info": {
+    "description": "Label for basic info section"
+  },
+  "community_discard_confirmation": "ออกโดยไม่ทำให้เสร็จไหม?",
+  "@community_discard_confirmation": {
+    "description": "Label for discard changes confirmation"
+  },
+  "community_discard_description": "ความคืบหน้าจะไม่ถูกบันทึก และจะไม่มีการสร้างกลุ่ม",
+  "@community_discard_description": {
+    "description": "Description for discard changes confirmation"
+  },
+  "message_send": "ส่ง",
+  "@message_send": {
+    "description": "Label for send message button"
+  },
+  "message_typing": "กำลังพิมพ์…",
+  "@message_typing": {
+    "description": "Label for typing indicator"
+  },
+  "message_placeholder": "พิมพ์ข้อความ…",
+  "@message_placeholder": {
+    "description": "Placeholder for message input"
+  },
+  "message_deleted": "ข้อความนี้ถูกลบแล้ว",
+  "@message_deleted": {
+    "description": "Text shown for deleted messages"
+  },
+  "message_failed_to_send": "ส่งข้อความไม่สำเร็จ",
+  "@message_failed_to_send": {
+    "description": "Error message when message fails to send"
+  },
+  "message_reply_you_to_yourself": "คุณตอบกลับตัวเอง",
+  "@message_reply_you_to_yourself": {
+    "description": "Reply text when user replies to their own message"
+  },
+  "message_reply_to_you": "ตอบกลับคุณ",
+  "@message_reply_to_you": {
+    "description": "Reply text when someone replies to your message"
+  },
+  "message_reply_you": "คุณตอบกลับ",
+  "@message_reply_you": {
+    "description": "Reply text when you reply to someone else"
+  },
+  "message_reply_to_themself": "ตอบกลับตัวเอง",
+  "@message_reply_to_themself": {
+    "description": "Reply text when someone replies to their own message"
+  },
+  "message_reply_you_to_deleted": "คุณตอบกลับข้อความที่ถูกลบ",
+  "@message_reply_you_to_deleted": {
+    "description": "Reply text when you replied to a now-deleted message"
+  },
+  "message_reply_to_deleted": "ตอบกลับข้อความที่ถูกลบ",
+  "@message_reply_to_deleted": {
+    "description": "Reply text when someone replied to a deleted message"
+  },
+  "message_unknown_user": "ไม่ระบุชื่อ",
+  "@message_unknown_user": {
+    "description": "Fallback text for unknown user display name"
+  },
+  "settings_title": "การตั้งค่า",
+  "@settings_title": {
+    "description": "Title for settings screen"
+  },
+  "settings_notifications": "การแจ้งเตือน",
+  "@settings_notifications": {
+    "description": "Label for notifications settings"
+  },
+  "settings_new_posts": "โพสต์ใหม่",
+  "@settings_new_posts": {
+    "description": "Label for new posts settings"
+  },
+  "settings_new_posts_description": "รับการแจ้งเตือนเมื่อมีคนสร้างโพสต์ใหม่ในกลุ่มนี้",
+  "@settings_new_posts_description": {
+    "description": "Description for new posts settings"
+  },
+  "settings_react_posts": "ความรู้สึกต่อโพสต์",
+  "@settings_react_posts": {
+    "description": "Label for react to posts settings"
+  },
+  "settings_react_posts_description": "รับการแจ้งเตือนเมื่อมีคนแสดงความรู้สึกต่อโพสต์ของคุณในกลุ่มนี้",
+  "@settings_react_posts_description": {
+    "description": "Description for react to posts settings"
+  },
+  "settings_react_comments": "ความรู้สึกต่อความคิดเห็น",
+  "@settings_react_comments": {
+    "description": "Label for react to comments settings"
+  },
+  "settings_react_comments_description": "รับการแจ้งเตือนเมื่อมีคนถูกใจความคิดเห็นของคุณในกลุ่มนี้",
+  "@settings_react_comments_description": {
+    "description": "Description for react to comments settings"
+  },
+  "settings_new_comments": "ความคิดเห็นใหม่",
+  "@settings_new_comments": {
+    "description": "Label for new comments settings"
+  },
+  "settings_new_comments_description": "รับการแจ้งเตือนเมื่อมีคนแสดงความคิดเห็นในโพสต์ของคุณในกลุ่มนี้",
+  "@settings_new_comments_description": {
+    "description": "Description for new comments settings"
+  },
+  "settings_new_replies": "การตอบกลับ",
+  "@settings_new_replies": {
+    "description": "Label for new replies settings"
+  },
+  "settings_new_replies_description": "รับการแจ้งเตือนเมื่อมีคนตอบกลับความคิดเห็นของคุณในกลุ่มนี้",
+  "@settings_new_replies_description": {
+    "description": "Description for new replies settings"
+  },
+  "settings_allow_stories_comments": "อนุญาตความคิดเห็นในสตอรี่ของกลุ่ม",
+  "@settings_allow_stories_comments": {
+    "description": "Label for allow comments on stories settings"
+  },
+  "settings_allow_stories_comments_description": "เปิดเพื่อให้แสดงความคิดเห็นในสตอรี่ของกลุ่มนี้ได้",
+  "@settings_allow_stories_comments_description": {
+    "description": "Description for allow comments on stories settings"
+  },
+  "settings_new_stories": "สตอรี่ใหม่",
+  "@settings_new_stories": {
+    "description": "Label for new stories settings"
+  },
+  "settings_new_stories_description": "รับการแจ้งเตือนเมื่อมีคนสร้างสตอรี่ใหม่ในกลุ่มนี้",
+  "@settings_new_stories_description": {
+    "description": "Description for new stories settings"
+  },
+  "settings_story_reactions": "ความรู้สึกต่อสตอรี่",
+  "@settings_story_reactions": {
+    "description": "Label for story reactions settings"
+  },
+  "settings_story_reactions_description": "รับการแจ้งเตือนเมื่อมีคนแสดงความรู้สึกต่อสตอรี่ของคุณในกลุ่มนี้",
+  "@settings_story_reactions_description": {
+    "description": "Description for story reactions settings"
+  },
+  "settings_story_comments": "ความคิดเห็นในสตอรี่",
+  "@settings_story_comments": {
+    "description": "Label for story comments settings"
+  },
+  "settings_story_comments_description": "รับการแจ้งเตือนเมื่อมีคนแสดงความคิดเห็นในสตอรี่ของคุณในกลุ่มนี้",
+  "@settings_story_comments_description": {
+    "description": "Description for story comments settings"
+  },
+  "settings_everyone": "ทุกคน - โพสต์แสดงทันที",
+  "@settings_everyone": {
+    "description": "Label for everyone permission option"
+  },
+  "settings_only_moderators": "เฉพาะโค้ชของกลุ่ม",
+  "@settings_only_moderators": {
+    "description": "Label for moderators-only permission option"
+  },
+  "settings_only_admins": "เฉพาะโค้ชของกลุ่ม",
+  "@settings_only_admins": {
+    "description": "Label for only admins can post setting"
+  },
+  "settings_privacy": "การมองเห็น",
+  "@settings_privacy": {
+    "description": "Label for privacy settings"
+  },
+  "settings_permissions": "สิทธิ์ในกลุ่ม",
+  "@settings_permissions": {
+    "description": "Label for permissions settings"
+  },
+  "settings_language": "ภาษา",
+  "@settings_language": {
+    "description": "Label for language settings"
+  },
+  "settings_leave_confirmation": "ออกโดยไม่ทำให้เสร็จไหม?",
+  "@settings_leave_confirmation": {
+    "description": "Label for confirmation settings"
+  },
+  "settings_leave_description": "การเปลี่ยนแปลงที่ทำไว้อาจไม่ถูกบันทึก",
+  "@settings_leave_description": {
+    "description": "Description for confirmation settings"
+  },
+  "settings_privacy_confirmation": "เปลี่ยนการมองเห็นกลุ่มไหม?",
+  "@settings_privacy_confirmation": {
+    "description": "Label for privacy confirmation settings"
+  },
+  "settings_privacy_description": "กลุ่มนี้มีโพสต์ที่แนะนำแก่ทุกคน หากเปลี่ยนกลุ่มจากสาธารณะเป็นส่วนตัว โพสต์เหล่านี้จะไม่ถูกแนะนำแก่ทุกคนอีก",
+  "@settings_privacy_description": {
+    "description": "Description for privacy confirmation settings"
+  },
+  "general_add": "เพิ่ม",
+  "@general_add": {
+    "description": "Label for add button"
+  },
+  "general_loading": "กำลังโหลด…",
+  "@general_loading": {
+    "description": "Label for loading states"
+  },
+  "general_leave": "ออก",
+  "@general_leave": {
+    "description": "Label for leave button"
+  },
+  "general_error": "ขออภัย เกิดข้อผิดพลาด",
+  "@general_error": {
+    "description": "Generic error message"
+  },
+  "general_edited": "แก้ไขแล้ว",
+  "@general_edited": {
+    "description": "Label for edited content"
+  },
+  "general_edited_suffix": " (แก้ไขแล้ว)",
+  "@general_edited_suffix": {
+    "description": "Suffix for edited post"
+  },
+  "general_keep_editing": "แก้ไขต่อ",
+  "@general_keep_editing": {
+    "description": "Label for keep editing button"
+  },
+  "general_discard": "ละทิ้ง",
+  "@general_discard": {
+    "description": "Label for discard button"
+  },
+  "general_moderator": "โค้ชของกลุ่ม",
+  "@general_moderator": {
+    "description": "Label for moderator role"
+  },
+  "general_save": "บันทึก",
+  "@general_save": {
+    "description": "Button text to save changes"
+  },
+  "general_delete": "ลบ",
+  "@general_delete": {
+    "description": "Label for delete button"
+  },
+  "general_edit": "แก้ไข",
+  "@general_edit": {
+    "description": "Label for edit button"
+  },
+  "general_close": "ปิด",
+  "@general_close": {
+    "description": "Label for close button"
+  },
+  "general_done": "เสร็จสิ้น",
+  "@general_done": {
+    "description": "Label for done button"
+  },
+  "general_post": "โพสต์",
+  "@general_post": {
+    "description": "Label for post button"
+  },
+  "general_comments": "ความคิดเห็น",
+  "@general_comments": {
+    "description": "Label for comments button"
+  },
+  "general_story": "สตอรี่",
+  "@general_story": {
+    "description": "Label for story button"
+  },
+  "general_stories": "สตอรี่",
+  "@general_stories": {
+    "description": "Label for stories button"
+  },
+  "general_poll": "โพล",
+  "@general_poll": {
+    "description": "Label for poll button"
+  },
+  "general_optional": "ไม่บังคับ",
+  "@general_optional": {
+    "description": "Label for optional fields"
+  },
+  "general_on": "เปิด",
+  "@general_on": {
+    "description": "Label indicating a setting is enabled"
+  },
+  "general_off": "ปิด",
+  "@general_off": {
+    "description": "Label indicating a setting is disabled"
+  },
+  "settings_allow_notification": "อนุญาตการแจ้งเตือน",
+  "@settings_allow_notification": {
+    "description": "Label for allow notification toggle"
+  },
+  "settings_allow_notification_description": "เปิดเพื่อรับการแจ้งเตือนแบบพุชจากกลุ่มนี้",
+  "@settings_allow_notification_description": {
+    "description": "Description for allow notification setting"
+  },
+  "general_reported": "รายงานแล้ว",
+  "@general_reported": {
+    "description": "Label for reported content"
+  },
+  "general_unreported": "ยกเลิกการรายงานแล้ว",
+  "@general_unreported": {
+    "description": "Label for unreported content"
+  },
+  "general_see_more": "...ดูเพิ่มเติม",
+  "@general_see_more": {
+    "description": "Label for see more button"
+  },
+  "general_camera": "กล้อง",
+  "@general_camera": {
+    "description": "Label for camera option in media picker"
+  },
+  "general_photo": "รูปภาพ",
+  "@general_photo": {
+    "description": "Label for photo/gallery option in media picker"
+  },
+  "general_video": "วิดีโอ",
+  "@general_video": {
+    "description": "Label for video button"
+  },
+  "general_posting": "กำลังโพสต์…",
+  "@general_posting": {
+    "description": "Label for posting states"
+  },
+  "general_my_timeline": "ไทม์ไลน์ของฉัน",
+  "@general_my_timeline": {
+    "description": "Label for my timeline button"
+  },
+  "general_options": "ตัวเลือก",
+  "@general_options": {
+    "description": "Label for options button"
+  },
+  "general_go_back": "ย้อนกลับ",
+  "@general_go_back": {
+    "description": "Label for go back button"
+  },
+  "post_unavailable_title": "เกิดข้อผิดพลาด",
+  "@post_unavailable_title": {
+    "description": "Title for post unavailable error page"
+  },
+  "post_unavailable_description": "ไม่พบเนื้อหาที่คุณกำลังหา",
+  "@post_unavailable_description": {
+    "description": "Description for post unavailable error page"
+  },
+  "comment_deleted_message": "ความคิดเห็นนี้ถูกลบแล้ว",
+  "@comment_deleted_message": {
+    "description": "Message shown for deleted comments"
+  },
+  "comment_reply_deleted_message": "การตอบกลับนี้ถูกลบแล้ว",
+  "@comment_reply_deleted_message": {
+    "description": "Message shown for deleted reply comments"
+  },
+  "post_edit_globally_featured": "แก้ไขโพสต์ที่แนะนำแก่ทุกคนไหม?",
+  "@post_edit_globally_featured": {
+    "description": "Title for globally featured post"
+  },
+  "post_edit_globally_featured_description": "โพสต์ที่กำลังแก้ไขได้รับการแนะนำแก่ทุกคน หากแก้ไข โพสต์จะต้องได้รับการอนุมัติใหม่ และจะไม่ถูกแนะนำแก่ทุกคนอีก",
+  "@post_edit_globally_featured_description": {
+    "description": "Description for globally featured post"
+  },
+  "post_like_count": "{count, plural, =1{ถูกใจ 1 คน} other{ถูกใจ {count} คน}}",
+  "@post_like_count": {
+    "description": "Plural form for post like count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_comment_count": "{count, plural, =1{ความคิดเห็น 1 รายการ} other{ความคิดเห็น {count} รายการ}}",
+  "@post_comment_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_reported": "รายงานโพสต์แล้ว",
+  "@post_reported": {
+    "description": "Label for reported post"
+  },
+  "post_unreported": "ยกเลิกการรายงานโพสต์แล้ว",
+  "@post_unreported": {
+    "description": "Label for unreported post"
+  },
+  "profile_followers_count": "{count, plural, =0{ยังไม่มีผู้ติดตาม} =1{ผู้ติดตาม 1 คน} other{ผู้ติดตาม {count} คน}}",
+  "@profile_followers_count": {
+    "description": "Plural form for profile followers count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_members_count": "{count, plural, =0{ยังไม่มีสมาชิก} =1{สมาชิก 1 คน} other{สมาชิก {count} คน}}",
+  "@community_members_count": {
+    "description": "Plural form for community members count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_posts_count": "{count, plural, =1{โพสต์} other{โพสต์}}",
+  "@profile_posts_count": {
+    "description": "Plural form for user posts count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_members_count": "{count, plural, =1{สมาชิก} other{สมาชิก}}",
+  "@profile_members_count": {
+    "description": "Plural form for member count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "user_block": "บล็อกผู้ใช้",
+  "@user_block": {
+    "description": "Community story comments setting option"
+  },
+  "user_unblock": "เลิกบล็อกผู้ใช้",
+  "@user_unblock": {
+    "description": "Label for unblock user button"
+  },
+  "error_delete_post": "ลบโพสต์ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@error_delete_post": {
+    "description": "Error message when deleting a post fails"
+  },
+  "error_leave_community": "ออกจากกลุ่มไม่ได้",
+  "@error_leave_community": {
+    "description": "Error message title when leaving a community fails"
+  },
+  "error_leave_community_description": "คุณเป็นโค้ชของกลุ่มเพียงคนเดียวในกลุ่มนี้ หากต้องการออกจากกลุ่ม ให้แต่งตั้งสมาชิกคนอื่นเป็นโค้ชของกลุ่มก่อน",
+  "@error_leave_community_description": {
+    "description": "Error message description when leaving a community fails"
+  },
+  "error_close_community": "ปิดกลุ่มไม่ได้",
+  "@error_close_community": {
+    "description": "Error message title when closing a community fails"
+  },
+  "error_close_community_description": "เกิดข้อผิดพลาด กรุณาลองอีกครั้งในภายหลัง",
+  "@error_close_community_description": {
+    "description": "Error message description when closing a community fails"
+  },
+  "error_max_upload_reached": "อัปโหลดครบจำนวนสูงสุดแล้ว",
+  "@error_max_upload_reached": {
+    "description": "Error message when maximum upload limit is reached"
+  },
+  "error_max_upload_image_reached_description": "อัปโหลดรูปภาพได้สูงสุด {maxUploads} รูป รูปภาพที่เกินจะไม่ถูกบันทึก",
+  "@error_max_upload_image_reached_description": {
+    "description": "Error message description when maximum upload images limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_upload_videos_reached_description": "อัปโหลดวิดีโอได้สูงสุด {maxUploads} รายการ วิดีโอที่เกินจะไม่ถูกบันทึก",
+  "@error_max_upload_videos_reached_description": {
+    "description": "Error message description when maximum upload videos limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_edit_post": "แก้ไขโพสต์ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@error_edit_post": {
+    "description": "Error message when editing a post fails"
+  },
+  "error_create_post": "สร้างโพสต์ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@error_create_post": {
+    "description": "Error message when creating a post fails"
+  },
+  "error_post_ban_word_found": "โพสต์ไม่สำเร็จ เนื่องจากมีคำที่ถูกบล็อก",
+  "@error_post_ban_word_found": {
+    "description": "Error message when post contains a banned word"
+  },
+  "error_post_link_not_allowed": "โพสต์ไม่สำเร็จ เนื่องจากมีลิงก์ที่ไม่อนุญาต",
+  "@error_post_link_not_allowed": {
+    "description": "Error message when post contains a disallowed link"
+  },
+  "error_max_poll_characters": "คำถามของโพลยาวได้ไม่เกิน {maxQuestionLength} ตัวอักษร",
+  "@error_max_poll_characters": {
+    "description": "Error message when poll question exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_poll_option_characters": "ตัวเลือกของโพลยาวได้ไม่เกิน {maxQuestionLength} ตัวอักษร",
+  "@error_max_poll_option_characters": {
+    "description": "Error message when poll option exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_create_poll": "สร้างโพลไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@error_create_poll": {
+    "description": "Error message when creating a poll fails"
+  },
+  "error_poll_end_time_must_be_future": "เวลาสิ้นสุดของโพลต้องเป็นเวลาในอนาคต กรุณาเลือกวันที่และเวลาที่ถูกต้อง",
+  "@error_poll_end_time_must_be_future": {
+    "description": "Error message when user selects a poll end time that is in the past or current moment"
+  },
+  "error_message_too_long_title": "ส่งข้อความไม่ได้",
+  "@error_message_too_long_title": {
+    "description": "Title for error dialog when message exceeds character limit"
+  },
+  "error_message_too_long_description": "ข้อความยาวเกินไป กรุณาย่อข้อความแล้วลองอีกครั้ง",
+  "@error_message_too_long_description": {
+    "description": "Description for error dialog when message exceeds character limit"
+  },
+  "user_profile_unknown_name": "ไม่ระบุชื่อ",
+  "@user_profile_unknown_name": {
+    "description": "Fallback display name for users with no display name"
+  },
+  "user_profile_deleted_name": "ผู้ใช้ที่ถูกลบ",
+  "@user_profile_deleted_name": {
+    "description": "Display name for deleted users"
+  },
+  "community_all_members": "สมาชิกทั้งหมด",
+  "@community_all_members": {
+    "description": "Tab label for all members in community membership page"
+  },
+  "community_moderators": "โค้ชของกลุ่ม",
+  "@community_moderators": {
+    "description": "Tab label for moderators in community membership page"
+  },
+  "community_search_member_hint": "ค้นหาสมาชิก",
+  "@community_search_member_hint": {
+    "description": "Hint text for member search field"
+  },
+  "community_promote_moderator": "แต่งตั้งเป็นโค้ชของกลุ่ม",
+  "@community_promote_moderator": {
+    "description": "Action to promote a member to moderator role"
+  },
+  "community_demote_member": "ปรับเป็นสมาชิก",
+  "@community_demote_member": {
+    "description": "Action to demote a moderator to member role"
+  },
+  "community_remove_member": "นำออกจากกลุ่ม",
+  "@community_remove_member": {
+    "description": "Action to remove a member from the community"
+  },
+  "user_report": "รายงานผู้ใช้",
+  "@user_report": {
+    "description": "Action to report a user"
+  },
+  "user_unreport": "ยกเลิกการรายงาน",
+  "@user_unreport": {
+    "description": "Action to unreport a user"
+  },
+  "feed_no_videos": "ยังไม่มีวิดีโอ",
+  "@feed_no_videos": {
+    "description": "Empty state message when there are no videos in the feed"
+  },
+  "feed_no_photos": "ยังไม่มีรูปภาพ",
+  "@feed_no_photos": {
+    "description": "Empty state message when there are no photos in the feed"
+  },
+  "feed_no_pinned_posts": "ยังไม่มีโพสต์ที่ปักหมุด",
+  "@feed_no_pinned_posts": {
+    "description": "Empty state message when there are no pinned posts in the community"
+  },
+  "feed_no_posts": "ยังไม่มีโพสต์",
+  "@feed_no_posts": {
+    "description": "Empty state message when there are no posts in the community feed"
+  },
+  "member_add": "เพิ่มสมาชิก",
+  "@member_add": {
+    "description": "Button text and title for adding members"
+  },
+  "search_user_hint": "ค้นหาผู้ใช้",
+  "@search_user_hint": {
+    "description": "Hint text for searching users"
+  },
+  "profile_edit": "แก้ไขโปรไฟล์",
+  "@profile_edit": {
+    "description": "Button text for editing user profile"
+  },
+  "profile_update_success": "อัปเดตโปรไฟล์แล้ว!",
+  "@profile_update_success": {
+    "description": "Success message when profile is updated"
+  },
+  "profile_update_failed": "บันทึกโปรไฟล์ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@profile_update_failed": {
+    "description": "Error message when profile update fails"
+  },
+  "community_post_permission": "สิทธิ์การโพสต์",
+  "@community_post_permission": {
+    "description": "Community post permissions setting option"
+  },
+  "community_story_comments": "ความคิดเห็นในสตอรี่",
+  "community_setting_close_label": "ปิดกลุ่ม",
+  "@community_setting_close_label": {
+    "description": "Label for close community setting"
+  },
+  "community_setting_close_description": "การปิดกลุ่มนี้จะลบหน้าของกลุ่ม รวมถึงเนื้อหาและความคิดเห็นทั้งหมด",
+  "@community_setting_close_description": {
+    "description": "Description for close community setting"
+  },
+  "community_post_permission_title_label": "ใครโพสต์ในกลุ่มนี้ได้บ้าง",
+  "@community_post_permission_title_label": {
+    "description": "label for post permissions page title"
+  },
+  "community_post_permission_description_label": "เลือกว่าใครส่งโพสต์ได้ และโพสต์ต้องได้รับการอนุมัติก่อนแสดงหรือไม่",
+  "@community_post_permission_description_label": {
+    "description": "label for post permissions page description"
+  },
+  "post_item_bottom_nonmember_label": "เข้าร่วมกลุ่มเพื่อโต้ตอบกับโพสต์ทั้งหมด",
+  "@post_item_bottom_nonmember_label": {
+    "description": "label for post item bottom text for non members"
+  },
+  "notification_turn_on_success": "เปิดการแจ้งเตือนแล้ว",
+  "@notification_turn_on_success": {
+    "description": "success toast message for turning on notification"
+  },
+  "notification_turn_on_error": "เปิดการแจ้งเตือนไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@notification_turn_on_error": {
+    "description": "error toast message for turning on notification"
+  },
+  "notification_turn_off_success": "ปิดการแจ้งเตือนแล้ว",
+  "@notification_turn_off_success": {
+    "description": "success toast message for turning off notification"
+  },
+  "notification_turn_off_error": "ปิดการแจ้งเตือนไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@notification_turn_off_error": {
+    "description": "error toast message for turning off notification"
+  },
+  "user_report_success": "รายงานผู้ใช้แล้ว",
+  "@user_report_success": {
+    "description": "success toast message for reporting user"
+  },
+  "user_report_error": "รายงานผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@user_report_error": {
+    "description": "error toast message for reporting user"
+  },
+  "user_unreport_success": "ยกเลิกการรายงานผู้ใช้แล้ว",
+  "@user_unreport_success": {
+    "description": "success toast message for unreporting user"
+  },
+  "user_unreport_error": "ยกเลิกการรายงานผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@user_unreport_error": {
+    "description": "error toast message for unreporting user"
+  },
+  "user_block_success": "บล็อกผู้ใช้แล้ว",
+  "@user_block_success": {
+    "description": "success toast message for blocking user"
+  },
+  "user_block_error": "บล็อกผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@user_block_error": {
+    "description": "error toast message for blocking user"
+  },
+  "user_unblock_success": "เลิกบล็อกผู้ใช้แล้ว",
+  "@user_unblock_success": {
+    "description": "success toast message for unblocking user"
+  },
+  "user_unblock_error": "เลิกบล็อกผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@user_unblock_error": {
+    "description": "error toast message for unblocking user"
+  },
+  "search_no_members_found": "ไม่พบสมาชิก",
+  "@search_no_members_found": {
+    "description": "Message displayed when no members are found in search"
+  },
+  "moderator_promotion_title": "แต่งตั้งโค้ชของกลุ่ม",
+  "@moderator_promotion_title": {
+    "description": "Title for moderator promotion confirmation dialog"
+  },
+  "moderator_promotion_description": "แต่งตั้งสมาชิกคนนี้เป็นโค้ชของกลุ่มไหม? สมาชิกคนนี้จะใช้ฟีเจอร์ทั้งหมดของโค้ชของกลุ่มได้",
+  "@moderator_promotion_description": {
+    "description": "Description for moderator promotion confirmation dialog"
+  },
+  "moderator_promote_button": "แต่งตั้ง",
+  "@moderator_promote_button": {
+    "description": "Button text for promoting to moderator"
+  },
+  "moderator_demotion_title": "ปลดโค้ชของกลุ่ม",
+  "@moderator_demotion_title": {
+    "description": "Title for moderator demotion confirmation dialog"
+  },
+  "moderator_demotion_description": "ปลดโค้ชของกลุ่มคนนี้ไหม? ผู้ใช้นี้จะใช้ฟีเจอร์ของโค้ชของกลุ่มไม่ได้อีก",
+  "@moderator_demotion_description": {
+    "description": "Description for moderator demotion confirmation dialog"
+  },
+  "moderator_demote_button": "ปลด",
+  "@moderator_demote_button": {
+    "description": "Button text for demoting moderator"
+  },
+  "member_removal_confirm_title": "ยืนยันการนำออก",
+  "@member_removal_confirm_title": {
+    "description": "Title for member removal confirmation dialog"
+  },
+  "member_removal_confirm_description": "นำสมาชิกคนนี้ออกจากกลุ่มไหม? สมาชิกคนนี้จะทราบว่าถูกนำออก",
+  "@member_removal_confirm_description": {
+    "description": "Description for member removal confirmation dialog"
+  },
+  "member_remove_button": "นำออก",
+  "@member_remove_button": {
+    "description": "Button text for removing member"
+  },
+  "user_ban_confirm_title": "ยืนยันการแบน",
+  "@user_ban_confirm_title": {
+    "description": "Title for user ban confirmation dialog"
+  },
+  "user_ban_confirm_description": "แบนผู้ใช้นี้ไหม? ผู้ใช้นี้จะถูกนำออกจากกลุ่ม และจะค้นหาหรือกลับเข้าร่วมกลุ่มไม่ได้จนกว่าจะถูกยกเลิกการแบน",
+  "@user_ban_confirm_description": {
+    "description": "Description for user ban confirmation dialog"
+  },
+  "user_ban_button": "แบน",
+  "@user_ban_button": {
+    "description": "Button text for banning user"
+  },
+  "member_add_success": "เพิ่มสมาชิกเข้ากลุ่มนี้แล้ว",
+  "@member_add_success": {
+    "description": "Success message when adding member to community"
+  },
+  "member_add_error": "เพิ่มสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@member_add_error": {
+    "description": "Error message when adding member fails"
+  },
+  "moderator_promote_success": "แต่งตั้งเป็นโค้ชของกลุ่มแล้ว",
+  "@moderator_promote_success": {
+    "description": "Success message when promoting member to moderator"
+  },
+  "moderator_promote_error": "แต่งตั้งสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@moderator_promote_error": {
+    "description": "Error message when promoting member fails"
+  },
+  "moderator_demote_success": "ปรับเป็นสมาชิกแล้ว",
+  "@moderator_demote_success": {
+    "description": "Success message when demoting moderator to member"
+  },
+  "moderator_demote_error": "ปรับเป็นสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@moderator_demote_error": {
+    "description": "Error message when demoting moderator fails"
+  },
+  "member_remove_success": "นำสมาชิกออกจากกลุ่มนี้แล้ว",
+  "@member_remove_success": {
+    "description": "Success message when removing member from community"
+  },
+  "member_remove_error": "นำสมาชิกออกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@member_remove_error": {
+    "description": "Error message when removing member fails"
+  },
+  "user_follow_success": "ติดตามผู้ใช้แล้ว",
+  "@user_follow_success": {
+    "description": "Success message when following user"
+  },
+  "user_follow_error": "ขออภัย เกิดข้อผิดพลาด",
+  "@user_follow_error": {
+    "description": "Error message when following user fails"
+  },
+  "user_unfollow_success": "เลิกติดตามผู้ใช้แล้ว",
+  "@user_unfollow_success": {
+    "description": "Success message when unfollowing user"
+  },
+  "user_unfollow_error": "ขออภัย เกิดข้อผิดพลาด",
+  "@user_unfollow_error": {
+    "description": "Error message when unfollowing user fails"
+  },
+  "post_target_selection_title": "โพสต์ไปที่",
+  "@post_target_selection_title": {
+    "description": "Title for post target selection page"
+  },
+  "user_feed_blocked_title": "คุณบล็อกผู้ใช้นี้อยู่",
+  "@user_feed_blocked_title": {
+    "description": "Title for blocked user feed empty state"
+  },
+  "user_feed_blocked_description": "เลิกบล็อกเพื่อดูโพสต์ของผู้ใช้นี้",
+  "@user_feed_blocked_description": {
+    "description": "Description for blocked user feed empty state"
+  },
+  "user_feed_private_title": "บัญชีนี้เป็นบัญชีส่วนตัว",
+  "@user_feed_private_title": {
+    "description": "Title for private user feed empty state"
+  },
+  "user_feed_private_description": "ติดตามผู้ใช้นี้เพื่อดูโพสต์",
+  "@user_feed_private_description": {
+    "description": "Description for private user feed empty state"
+  },
+  "timestamp_just_now": "เมื่อสักครู่",
+  "@timestamp_just_now": {
+    "description": "Timestamp text for content posted just now in social feeds"
+  },
+  "timestamp_now": "ตอนนี้",
+  "@timestamp_now": {
+    "description": "Timestamp text for content posted just now in chat"
+  },
+  "chat_notification_turn_on": "เปิดการแจ้งเตือน",
+  "@chat_notification_turn_on": {
+    "description": "Text for turning on chat notifications"
+  },
+  "chat_notification_turn_off": "ปิดการแจ้งเตือน",
+  "@chat_notification_turn_off": {
+    "description": "Text for turning off chat notifications"
+  },
+  "chat_block_user_title": "บล็อกผู้ใช้ไหม?",
+  "@chat_block_user_title": {
+    "description": "Title for blocking user confirmation dialog in chat"
+  },
+  "chat_block_user_description": "{displayName} จะส่งข้อความถึงคุณไม่ได้ และจะไม่ได้รับแจ้งว่าถูกบล็อก",
+  "@chat_block_user_description": {
+    "description": "Description for blocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_unblock_user_title": "เลิกบล็อกผู้ใช้ไหม?",
+  "@chat_unblock_user_title": {
+    "description": "Title for unblocking user confirmation dialog in chat"
+  },
+  "chat_unblock_user_description": "{displayName} จะส่งข้อความถึงคุณได้อีกครั้ง และจะไม่ได้รับแจ้งเรื่องนี้",
+  "@chat_unblock_user_description": {
+    "description": "Description for unblocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_message_photo": "รูปภาพ",
+  "@chat_message_photo": {
+    "description": "Text shown for photo messages in chat notifications"
+  },
+  "chat_message_video": "วิดีโอ",
+  "@chat_message_video": {
+    "description": "Text shown for video messages in chat notifications"
+  },
+  "user_follow_request_new": "คำขอติดตามใหม่",
+  "@user_follow_request_new": {
+    "description": "Text for new follow requests notification"
+  },
+  "user_follow_request_approval": "มีคำขอ {count} รายการรอการอนุมัติ",
+  "@user_follow_request_approval": {
+    "description": "Text showing number of requests needing approval",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unfollow": "เลิกติดตาม",
+  "@user_unfollow": {
+    "description": "Button text for unfollowing a user"
+  },
+  "user_follow_unable_title": "ติดตามผู้ใช้นี้ไม่ได้",
+  "@user_follow_unable_title": {
+    "description": "Title for dialog when unable to follow user"
+  },
+  "user_follow_unable_description": "ขออภัย เกิดข้อผิดพลาด กรุณาลองอีกครั้งในภายหลัง",
+  "@user_follow_unable_description": {
+    "description": "Description for dialog when unable to follow user"
+  },
+  "user_follow": "ติดตาม",
+  "@user_follow": {
+    "description": "Button text for following a user"
+  },
+  "user_follow_cancel": "ยกเลิกคำขอ",
+  "@user_follow_cancel": {
+    "description": "Button text for canceling follow request"
+  },
+  "user_following": "กำลังติดตาม",
+  "@user_following": {
+    "description": "Button text showing user is being followed"
+  },
+  "user_block_confirm_title": "บล็อกผู้ใช้ไหม?",
+  "@user_block_confirm_title": {
+    "description": "Title for blocking user confirmation dialog"
+  },
+  "user_block_confirm_description": "{displayName} จะไม่เห็นโพสต์และความคิดเห็นที่คุณสร้าง และจะไม่ได้รับแจ้งว่าถูกบล็อก",
+  "@user_block_confirm_description": {
+    "description": "Description for blocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_block_confirm_button": "บล็อก",
+  "@user_block_confirm_button": {
+    "description": "Button text for confirming block action"
+  },
+  "user_unblock_confirm_title": "เลิกบล็อกผู้ใช้ไหม?",
+  "@user_unblock_confirm_title": {
+    "description": "Title for unblocking user confirmation dialog"
+  },
+  "user_unblock_confirm_description": "{displayName} จะเห็นโพสต์และความคิดเห็นที่คุณสร้างได้อีกครั้ง และจะไม่ได้รับแจ้งเรื่องนี้",
+  "@user_unblock_confirm_description": {
+    "description": "Description for unblocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unblock_confirm_button": "เลิกบล็อก",
+  "@user_unblock_confirm_button": {
+    "description": "Button text for confirming unblock action"
+  },
+  "user_unfollow_confirm_title": "เลิกติดตามผู้ใช้นี้ไหม?",
+  "@user_unfollow_confirm_title": {
+    "description": "Title for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_description": "หากเปลี่ยนใจ จะต้องส่งคำขอติดตามใหม่อีกครั้ง",
+  "@user_unfollow_confirm_description": {
+    "description": "Description for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_button": "เลิกติดตาม",
+  "@user_unfollow_confirm_button": {
+    "description": "Button text for confirming unfollow action"
+  },
+  "category_default_title": "หมวดหมู่",
+  "@category_default_title": {
+    "description": "Default title for category page when category name is not available"
+  },
+  "community_empty_state": "ยังไม่มีกลุ่ม",
+  "@community_empty_state": {
+    "description": "Empty state message when there are no communities in the category"
+  },
+  "community_pending_requests_title": "คำขอที่รอดำเนินการ",
+  "@community_pending_requests_title": {
+    "description": "Title for the pending requests page"
+  },
+  "community_pending_requests_empty_title": "ไม่มีคำขอที่รอดำเนินการ",
+  "@community_pending_requests_empty_title": {
+    "description": "Title for empty state when no pending requests are available"
+  },
+  "community_pending_requests_empty_description": "เปิดการตรวจสอบโพสต์หรือการอนุมัติการเข้าร่วมในการตั้งค่ากลุ่มเพื่อจัดการคำขอ",
+  "@community_pending_requests_empty_description": {
+    "description": "Description for empty state when no pending requests are available"
+  },
+  "community_join_requests_coming_soon": "ฟีเจอร์คำขอเข้าร่วมจะเปิดให้ใช้เร็วๆ นี้",
+  "@community_join_requests_coming_soon": {
+    "description": "Placeholder text for join requests feature that is not yet implemented"
+  },
+  "community_pending_posts_warning": "การปฏิเสธโพสต์ที่รออนุมัติจะลบโพสต์ที่เลือกออกจากกลุ่มอย่างถาวร",
+  "@community_pending_posts_warning": {
+    "description": "Warning message for moderators about declining pending posts"
+  },
+  "community_pending_posts_empty": "ไม่มีโพสต์ที่รออนุมัติ",
+  "@community_pending_posts_empty": {
+    "description": "Empty state message when there are no pending posts"
+  },
+  "community_pending_post_accept": "อนุมัติ",
+  "@community_pending_post_accept": {
+    "description": "Button text for accepting a pending post"
+  },
+  "community_pending_post_decline": "ปฏิเสธ",
+  "@community_pending_post_decline": {
+    "description": "Button text for declining a pending post"
+  },
+  "community_pending_post_delete_success": "ลบโพสต์แล้ว",
+  "@community_pending_post_delete_success": {
+    "description": "Success message when pending post is deleted"
+  },
+  "community_pending_post_delete_error": "ลบโพสต์ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@community_pending_post_delete_error": {
+    "description": "Error message when deleting pending post fails"
+  },
+  "community_pending_post_approve_success": "อนุมัติโพสต์แล้ว",
+  "@community_pending_post_approve_success": {
+    "description": "Success message when pending post is approved"
+  },
+  "community_pending_post_approve_error": "อนุมัติโพสต์ไม่สำเร็จ โค้ชของกลุ่มคนอื่นตรวจสอบโพสต์นี้แล้ว",
+  "@community_pending_post_approve_error": {
+    "description": "Error message when approving pending post fails"
+  },
+  "community_pending_post_decline_success": "ปฏิเสธโพสต์แล้ว",
+  "@community_pending_post_decline_success": {
+    "description": "Success message when pending post is declined"
+  },
+  "community_pending_post_decline_error": "ปฏิเสธโพสต์ไม่สำเร็จ โค้ชของกลุ่มคนอื่นตรวจสอบโพสต์นี้แล้ว",
+  "@community_pending_post_decline_error": {
+    "description": "Error message when declining pending post fails"
+  },
+  "poll_option_hint": "ตัวเลือกที่ {optionNumber}",
+  "@poll_option_hint": {
+    "description": "Hint text for poll option input field",
+    "placeholders": {
+      "optionNumber": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_add_option": "เพิ่มตัวเลือก",
+  "@poll_add_option": {
+    "description": "Button text for adding a new poll option"
+  },
+  "poll_multiple_selection_title": "เลือกได้หลายข้อ",
+  "@poll_multiple_selection_title": {
+    "description": "Title for multiple selection toggle"
+  },
+  "poll_multiple_selection_description": "ให้ผู้เข้าร่วมโหวตได้มากกว่า 1 ตัวเลือก",
+  "@poll_multiple_selection_description": {
+    "description": "Description for multiple selection toggle"
+  },
+  "poll_ends_on": "สิ้นสุด {endDate}",
+  "@poll_ends_on": {
+    "description": "Text showing when poll ends with formatted date",
+    "placeholders": {
+      "endDate": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_ends_on_label": "สิ้นสุดวันที่",
+  "@poll_ends_on_label": {
+    "description": "Label for poll end date"
+  },
+  "poll_select_date": "เลือกวันที่",
+  "@poll_select_date": {
+    "description": "Placeholder text for date picker"
+  },
+  "poll_select_time": "เลือกเวลา",
+  "@poll_select_time": {
+    "description": "Placeholder text for time picker"
+  },
+  "poll_duration_days": "{days, plural, =1{1 วัน} other{{days} วัน}}",
+  "@poll_duration_days": {
+    "description": "Poll duration options with proper pluralization",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_time_hour": "ชั่วโมง",
+  "@poll_time_hour": {
+    "description": "Label for hour in time picker"
+  },
+  "poll_time_minute": "นาที",
+  "@poll_time_minute": {
+    "description": "Label for minute in time picker"
+  },
+  "profile_edit_display_name": "ชื่อที่แสดง",
+  "@profile_edit_display_name": {
+    "description": "Label for display name field in edit profile"
+  },
+  "profile_edit_about": "เกี่ยวกับ",
+  "@profile_edit_about": {
+    "description": "Label for about field in edit profile"
+  },
+  "profile_edit_unsupported_image_title": "ไม่รองรับรูปภาพประเภทนี้",
+  "@profile_edit_unsupported_image_title": {
+    "description": "Title for unsupported image type dialog"
+  },
+  "profile_edit_unsupported_image_description": "กรุณาอัปโหลดรูปภาพ PNG หรือ JPG",
+  "@profile_edit_unsupported_image_description": {
+    "description": "Description for unsupported image type dialog"
+  },
+  "profile_edit_inappropriate_image_title": "รูปภาพไม่เหมาะสม",
+  "@profile_edit_inappropriate_image_title": {
+    "description": "Title for inappropriate image dialog"
+  },
+  "profile_edit_inappropriate_image_description": "กรุณาเลือกรูปภาพอื่นเพื่ออัปโหลด",
+  "@profile_edit_inappropriate_image_description": {
+    "description": "Description for inappropriate image dialog"
+  },
+  "profile_edit_unsaved_changes_title": "มีการเปลี่ยนแปลงที่ยังไม่บันทึก",
+  "@profile_edit_unsaved_changes_title": {
+    "description": "Title for unsaved changes confirmation dialog"
+  },
+  "profile_edit_unsaved_changes_description": "ละทิ้งการเปลี่ยนแปลงไหม? การเปลี่ยนแปลงจะหายไปเมื่อออกจากหน้านี้",
+  "@profile_edit_unsaved_changes_description": {
+    "description": "Description for unsaved changes confirmation dialog"
+  },
+  "chat_title": "แชท",
+  "@chat_title": {
+    "description": "Title for chat home page"
+  },
+  "chat_tab_all": "ทั้งหมด",
+  "@chat_tab_all": {
+    "description": "Tab label for all chats"
+  },
+  "chat_tab_direct": "ส่วนตัว",
+  "@chat_tab_direct": {
+    "description": "Tab label for direct chats"
+  },
+  "chat_tab_groups": "กลุ่ม",
+  "@chat_tab_groups": {
+    "description": "Tab label for group chats"
+  },
+  "chat_waiting_for_network": "กำลังรอเครือข่าย…",
+  "@chat_waiting_for_network": {
+    "description": "Message shown when waiting for network connection"
+  },
+  "chat_direct_chat": "แชทส่วนตัว",
+  "@chat_direct_chat": {
+    "description": "Menu option for creating direct chat"
+  },
+  "chat_group_chat": "แชทกลุ่ม",
+  "@chat_group_chat": {
+    "description": "Menu option for creating group chat"
+  },
+  "chat_archived": "แชทที่เก็บถาวร",
+  "@chat_archived": {
+    "description": "Menu option for archived chats"
+  },
+  "message_editing_message": "กำลังแก้ไขข้อความ",
+  "@message_editing_message": {
+    "description": "Text shown when editing a message"
+  },
+  "message_replying_yourself": "ตัวเอง",
+  "@message_replying_yourself": {
+    "description": "Text shown when replying to your own message"
+  },
+  "message_replied_message": "ข้อความที่ตอบกลับ",
+  "@message_replied_message": {
+    "description": "Title for replied message display"
+  },
+  "message_replying_to": "ตอบกลับ {displayName}",
+  "@message_replying_to": {
+    "description": "Text shown when replying to a message",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "message_media": "สื่อ",
+  "@message_media": {
+    "description": "Label for media button in message composer"
+  },
+  "chat_loading": "กำลังโหลดแชท…",
+  "@chat_loading": {
+    "description": "Loading message shown when chat is being initialized"
+  },
+  "chat_blocked_message": "ส่งข้อความถึงผู้ใช้นี้ไม่ได้",
+  "@chat_blocked_message": {
+    "description": "Message shown when user is blocked and cannot send messages"
+  },
+  "chat_notifications_disabled": "คุณปิดการแจ้งเตือนของแชทนี้อยู่",
+  "@chat_notifications_disabled": {
+    "description": "Message shown when chat notifications are disabled"
+  },
+  "chat_archive": "เก็บถาวร",
+  "@chat_archive": {
+    "description": "Action text for archiving a chat"
+  },
+  "chat_unarchive": "เลิกเก็บถาวร",
+  "@chat_unarchive": {
+    "description": "Action text for unarchiving a chat"
+  },
+  "chat_message_deleted": "ข้อความนี้ถูกลบแล้ว",
+  "@chat_message_deleted": {
+    "description": "Preview text for deleted messages"
+  },
+  "chat_message_no_preview": "ไม่รองรับการแสดงตัวอย่างข้อความประเภทนี้",
+  "@chat_message_no_preview": {
+    "description": "Preview text for unsupported message types"
+  },
+  "chat_no_message_yet": "ยังไม่มีข้อความ",
+  "@chat_no_message_yet": {
+    "description": "Preview text when there are no messages in the chat"
+  },
+  "general_search_hint": "ค้นหา",
+  "@general_search_hint": {
+    "description": "Hint text for search input fields"
+  },
+  "chat_archived_empty_title": "ไม่มีแชทที่เก็บถาวร",
+  "@chat_archived_empty_title": {
+    "description": "Empty state title for archived chats list"
+  },
+  "chat_archived_title": "แชทที่เก็บถาวร",
+  "@chat_archived_title": {
+    "description": "Title for archived chats page"
+  },
+  "toast_chat_archived": "เก็บแชทถาวรแล้ว",
+  "@toast_chat_archived": {
+    "description": "Toast message when chat is archived successfully"
+  },
+  "toast_chat_unarchived": "เลิกเก็บแชทถาวรแล้ว",
+  "@toast_chat_unarchived": {
+    "description": "Toast message when chat is unarchived successfully"
+  },
+  "toast_chat_archive_error": "เก็บแชทถาวรไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_chat_archive_error": {
+    "description": "Toast message when chat archive fails"
+  },
+  "toast_chat_unarchive_error": "เลิกเก็บแชทถาวรไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_chat_unarchive_error": {
+    "description": "Toast message when chat unarchive fails"
+  },
+  "chat_archive_limit_title": "เก็บแชทถาวรไว้มากเกินไป",
+  "@chat_archive_limit_title": {
+    "description": "Dialog title when archive limit is reached"
+  },
+  "chat_archive_limit_message": "เก็บแชทถาวรได้สูงสุด 100 รายการ",
+  "@chat_archive_limit_message": {
+    "description": "Dialog message when archive limit is reached"
+  },
+  "chat_empty_title": "ยังไม่มีการสนทนา",
+  "@chat_empty_title": {
+    "description": "Empty state title for chat list"
+  },
+  "chat_empty_description": "สร้างแชทเพื่อเริ่มต้น",
+  "@chat_empty_description": {
+    "description": "Empty state description for chat list"
+  },
+  "chat_create_new": "สร้างแชทใหม่",
+  "@chat_create_new": {
+    "description": "Button text to create a new chat"
+  },
+  "chat_group_profile_title": "โปรไฟล์กลุ่ม",
+  "@chat_group_profile_title": {
+    "description": "Title for group profile page"
+  },
+  "chat_group_profile_error": "โหลดโปรไฟล์ไม่สำเร็จ",
+  "@chat_group_profile_error": {
+    "description": "Error message when group profile fails to load"
+  },
+  "chat_group_name_hint": "ป้อนชื่อกลุ่ม",
+  "@chat_group_name_hint": {
+    "description": "Hint text for group name input field"
+  },
+  "chat_group_name_placeholder": "ตั้งชื่อกลุ่ม",
+  "@chat_group_name_placeholder": {
+    "description": "Placeholder text for group name input"
+  },
+  "chat_member_permissions_title": "สิทธิ์ของสมาชิก",
+  "@chat_member_permissions_title": {
+    "description": "Title for member permissions page"
+  },
+  "chat_member_label": "สมาชิก",
+  "@chat_member_label": {
+    "description": "Label for member section"
+  },
+  "chat_select_member_error": "กรุณาเลือกผู้ใช้อย่างน้อย 1 คน",
+  "@chat_select_member_error": {
+    "description": "Error message when no user is selected"
+  },
+  "message_report_details_hint": "ให้รายละเอียดเพิ่มเติมเกี่ยวกับปัญหานี้",
+  "@message_report_details_hint": {
+    "description": "Hint text for message report details input"
+  },
+  "chat_search_tab_chats": "แชท",
+  "@chat_search_tab_chats": {
+    "description": "Tab title for chats in search page"
+  },
+  "chat_search_tab_messages": "ข้อความ",
+  "@chat_search_tab_messages": {
+    "description": "Tab title for messages in search page"
+  },
+  "search_minimum_chars": "พิมพ์อย่างน้อย 3 ตัวอักษร\nเพื่อเริ่มค้นหา",
+  "@search_minimum_chars": {
+    "description": "Hint text shown when search query is too short"
+  },
+  "permission_camera_title": "อนุญาตให้เข้าถึงกล้อง",
+  "@permission_camera_title": {
+    "description": "Title for camera permission dialog"
+  },
+  "permission_camera_detail": "แอปจะถ่ายรูปและบันทึกวิดีโอด้วยกล้องของอุปกรณ์ได้",
+  "@permission_camera_detail": {
+    "description": "Detail text for camera permission dialog"
+  },
+  "permission_microphone_title": "อนุญาตให้เข้าถึงไมโครโฟน",
+  "@permission_microphone_title": {
+    "description": "Title for microphone permission dialog"
+  },
+  "permission_microphone_detail": "แอปจะบันทึกเสียงสำหรับวิดีโอด้วยไมโครโฟนของอุปกรณ์ได้",
+  "@permission_microphone_detail": {
+    "description": "Detail text for microphone permission dialog"
+  },
+  "permission_open_settings": "เปิดการตั้งค่า",
+  "@permission_open_settings": {
+    "description": "Button text to open app settings"
+  },
+  "general_copy": "คัดลอก",
+  "@general_copy": {
+    "description": "Label for copy action in menus"
+  },
+  "message_report": "รายงาน",
+  "@message_report": {
+    "description": "Label for report message button"
+  },
+  "message_unreport": "ยกเลิกการรายงาน",
+  "@message_unreport": {
+    "description": "Label for unreport message button"
+  },
+  "toast_message_copied": "คัดลอกแล้ว",
+  "@toast_message_copied": {
+    "description": "Toast message when message text is copied"
+  },
+  "toast_message_reported": "รายงานข้อความแล้ว",
+  "@toast_message_reported": {
+    "description": "Toast message when message is successfully reported"
+  },
+  "toast_message_unreported": "ยกเลิกการรายงานข้อความแล้ว",
+  "@toast_message_unreported": {
+    "description": "Toast message when message is successfully unreported"
+  },
+  "toast_message_report_error": "รายงานข้อความไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_message_report_error": {
+    "description": "Toast message when reporting message fails"
+  },
+  "toast_message_unreport_error": "ยกเลิกการรายงานข้อความไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_message_unreport_error": {
+    "description": "Toast message when unreporting message fails"
+  },
+  "toast_message_delete_error": "ลบข้อความไม่สำเร็จ",
+  "@toast_message_delete_error": {
+    "description": "Toast message when deleting message fails"
+  },
+  "toast_permission_denied": "ไม่ได้รับอนุญาต",
+  "@toast_permission_denied": {
+    "description": "Toast message when permission is denied"
+  },
+  "toast_photo_saved": "บันทึกรูปภาพแล้ว",
+  "@toast_photo_saved": {
+    "description": "Toast message when photo is successfully saved"
+  },
+  "toast_photo_save_error": "บันทึกรูปภาพไม่สำเร็จ",
+  "@toast_photo_save_error": {
+    "description": "Toast message when saving image fails"
+  },
+  "toast_video_saved": "บันทึกวิดีโอแล้ว",
+  "@toast_video_saved": {
+    "description": "Toast message when video is successfully saved"
+  },
+  "toast_video_save_error": "บันทึกวิดีโอไม่สำเร็จ",
+  "@toast_video_save_error": {
+    "description": "Toast message when saving video fails"
+  },
+  "message_delete_title": "ลบข้อความนี้ไหม?",
+  "@message_delete_title": {
+    "description": "Title for delete message confirmation dialog"
+  },
+  "message_delete_description": "ข้อความนี้จะถูกลบออกจากอุปกรณ์ของคนอื่นในแชทด้วย",
+  "@message_delete_description": {
+    "description": "Description for delete message confirmation dialog"
+  },
+  "chat_create_success": "สร้างแชทกลุ่มแล้ว",
+  "@chat_create_success": {
+    "description": "Toast message when group chat is created successfully"
+  },
+  "chat_create_error": "สร้างกลุ่มไม่สำเร็จ",
+  "@chat_create_error": {
+    "description": "Error message when group creation fails"
+  },
+  "chat_create_error_retry": "สร้างแชทกลุ่มไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@chat_create_error_retry": {
+    "description": "Toast error message prompting user to retry group creation"
+  },
+  "chat_create_title": "แชทกลุ่มใหม่",
+  "@chat_create_title": {
+    "description": "AppBar title for create group page"
+  },
+  "chat_create_button": "สร้าง",
+  "@chat_create_button": {
+    "description": "Button text to create a new group chat"
+  },
+  "chat_group_name_label": "ชื่อแชทกลุ่ม",
+  "@chat_group_name_label": {
+    "description": "Label for group name input field"
+  },
+  "chat_group_name_optional": "(ไม่บังคับ)",
+  "@chat_group_name_optional": {
+    "description": "Text indicating group name is optional"
+  },
+  "chat_group_name_required": "(จำเป็น)",
+  "@chat_group_name_required": {
+    "description": "Text indicating group name is required"
+  },
+  "chat_privacy_public": "สาธารณะ",
+  "@chat_privacy_public": {
+    "description": "Label for public privacy option"
+  },
+  "chat_privacy_public_desc": "ทุกคนค้นหากลุ่มนี้และเข้าร่วมการสนทนาได้",
+  "@chat_privacy_public_desc": {
+    "description": "Description for public group privacy setting"
+  },
+  "chat_privacy_private": "ส่วนตัว",
+  "@chat_privacy_private": {
+    "description": "Label for private privacy option"
+  },
+  "chat_privacy_private_desc": "แชทกลุ่มจะไม่แสดงในผลการค้นหา และเข้าร่วมได้เฉพาะเมื่อโค้ชของกลุ่มเชิญเท่านั้น",
+  "@chat_privacy_private_desc": {
+    "description": "Description for private group privacy setting"
+  },
+  "chat_privacy_warning": "เลือกการมองเห็นของกลุ่มให้ถูกต้อง เพราะจะเปลี่ยนภายหลังไม่ได้",
+  "@chat_privacy_warning": {
+    "description": "Warning message about privacy setting being permanent"
+  },
+  "chat_select_member_title": "แชทกลุ่มใหม่",
+  "@chat_select_member_title": {
+    "description": "AppBar title for select member page when creating group"
+  },
+  "general_next": "ถัดไป",
+  "@general_next": {
+    "description": "Button text to proceed to next step"
+  },
+  "settings_group_settings": "การตั้งค่ากลุ่ม",
+  "@settings_group_settings": {
+    "description": "AppBar title fallback for group settings page"
+  },
+  "settings_group_settings_section": "การตั้งค่ากลุ่ม",
+  "@settings_group_settings_section": {
+    "description": "Section title for group settings"
+  },
+  "settings_group_profile": "โปรไฟล์กลุ่ม",
+  "@settings_group_profile": {
+    "description": "Menu item for group profile settings"
+  },
+  "settings_group_notifications": "การแจ้งเตือนของกลุ่ม",
+  "@settings_group_notifications": {
+    "description": "Menu item for group notification settings"
+  },
+  "settings_member_permissions": "สิทธิ์ของสมาชิก",
+  "@settings_member_permissions": {
+    "description": "Menu item for member permission settings"
+  },
+  "settings_all_members": "สมาชิกทั้งหมด",
+  "@settings_all_members": {
+    "description": "Menu item for viewing all members"
+  },
+  "settings_banned_users": "ผู้ใช้ที่ถูกแบน",
+  "@settings_banned_users": {
+    "description": "Menu item for viewing banned users"
+  },
+  "banned_users_empty_state": "ยังไม่มีอะไรให้ดู",
+  "@banned_users_empty_state": {
+    "description": "Empty state message when no users are banned"
+  },
+  "user_unban_confirm_title": "ยืนยันการยกเลิกแบน",
+  "@user_unban_confirm_title": {
+    "description": "Title for unban user confirmation dialog"
+  },
+  "user_unban_confirm_description": "ยกเลิกการแบนผู้ใช้นี้ไหม? ผู้ใช้นี้จะกลับเข้าร่วมกลุ่มได้อีกครั้ง",
+  "@user_unban_confirm_description": {
+    "description": "Description for unban user confirmation dialog"
+  },
+  "user_unban_button": "ยกเลิกแบน",
+  "@user_unban_button": {
+    "description": "Button text for unban action"
+  },
+  "toast_user_unbanned": "ยกเลิกการแบนผู้ใช้แล้ว",
+  "@toast_user_unbanned": {
+    "description": "Toast message shown when a user is successfully unbanned"
+  },
+  "toast_user_unban_error": "ยกเลิกการแบนผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_user_unban_error": {
+    "description": "Toast message shown when unbanning a user fails"
+  },
+  "settings_your_preferences": "การตั้งค่าของคุณ",
+  "@settings_your_preferences": {
+    "description": "Section title for user's personal preferences"
+  },
+  "general_notifications_lowercase": "การแจ้งเตือน",
+  "@general_notifications_lowercase": {
+    "description": "Lowercase notifications label"
+  },
+  "chat_leave_group": "ออกจากกลุ่ม",
+  "@chat_leave_group": {
+    "description": "Button text to leave a group"
+  },
+  "chat_leave_group_title": "ออกจากกลุ่ม",
+  "@chat_leave_group_title": {
+    "description": "Dialog title for leaving a group"
+  },
+  "chat_leave_group_confirm": "หากออกจากกลุ่มนี้ จะไม่เห็นความเคลื่อนไหวใหม่และร่วมสนทนาในกลุ่มนี้ไม่ได้อีก",
+  "@chat_leave_group_confirm": {
+    "description": "Confirmation message for leaving a group"
+  },
+  "chat_leave_group_last_mod_title": "คุณเป็นโค้ชของกลุ่มคนสุดท้าย",
+  "@chat_leave_group_last_mod_title": {
+    "description": "Dialog title when user is the last moderator"
+  },
+  "chat_leave_group_last_mod_message": "ต้องแต่งตั้งสมาชิกคนอื่นเป็นโค้ชของกลุ่มก่อนออกจากกลุ่ม",
+  "@chat_leave_group_last_mod_message": {
+    "description": "Message explaining moderator promotion requirement"
+  },
+  "chat_promote_member": "แต่งตั้งสมาชิก",
+  "@chat_promote_member": {
+    "description": "Button text to promote a member to moderator"
+  },
+  "notification_default_mode": "โหมดปกติ",
+  "@notification_default_mode": {
+    "description": "Label for default notification mode"
+  },
+  "notification_default_mode_desc": "โดยค่าเริ่มต้น สมาชิกในกลุ่มนี้จะได้รับการแจ้งเตือน แต่เลือกปิดได้เอง",
+  "@notification_default_mode_desc": {
+    "description": "Description for default notification mode"
+  },
+  "notification_silent_mode": "โหมดเงียบ",
+  "@notification_silent_mode": {
+    "description": "Label for silent notification mode"
+  },
+  "notification_silent_mode_desc": "ไม่มีการแจ้งเตือนสำหรับทุกคนในแชทนี้ และสมาชิกเปิดการแจ้งเตือนในแชทนี้ไม่ได้",
+  "@notification_silent_mode_desc": {
+    "description": "Description for silent notification mode"
+  },
+  "notification_subscribe_mode": "โหมดสมัครรับ",
+  "@notification_subscribe_mode": {
+    "description": "Label for subscribe notification mode"
+  },
+  "notification_subscribe_mode_desc": "สมาชิกทุกคนเลือกรับการแจ้งเตือนได้ แต่ต้องเปิดเอง โดยค่าเริ่มต้น การแจ้งเตือนจะปิดอยู่สำหรับสมาชิกทุกคน",
+  "@notification_subscribe_mode_desc": {
+    "description": "Description for subscribe notification mode"
+  },
+  "notification_preference_title": "การตั้งค่าการแจ้งเตือน",
+  "@notification_preference_title": {
+    "description": "Title for notification preference page"
+  },
+  "notification_allow_notifications": "อนุญาตการแจ้งเตือน",
+  "@notification_allow_notifications": {
+    "description": "Label for allow notifications toggle"
+  },
+  "notification_allow_notifications_desc": "เปิดเพื่อรับการแจ้งเตือนแบบพุชจากกลุ่มนี้",
+  "@notification_allow_notifications_desc": {
+    "description": "Description for allow notifications toggle"
+  },
+  "notification_disabled_by_moderator": "โค้ชของกลุ่มปิดการแจ้งเตือนของกลุ่มไว้",
+  "@notification_disabled_by_moderator": {
+    "description": "Message shown when notifications are disabled by moderator"
+  },
+  "notification_enabled_toast": "เปิดการแจ้งเตือนแล้ว",
+  "@notification_enabled_toast": {
+    "description": "Toast message when notifications are enabled"
+  },
+  "notification_disabled_toast": "ปิดการแจ้งเตือนแล้ว",
+  "@notification_disabled_toast": {
+    "description": "Toast message when notifications are disabled"
+  },
+  "settings_messaging": "ข้อความ",
+  "@settings_messaging": {
+    "description": "Section title for messaging permissions"
+  },
+  "settings_everyone_desc": "สมาชิกทุกคนโพสต์ได้โดยไม่ต้องรออนุมัติ โค้ชของกลุ่มลบโพสต์ได้ในภายหลัง",
+  "@settings_everyone_desc": {
+    "description": "Description for everyone messaging permission"
+  },
+  "settings_everyone_with_approval": "ทุกคน - โพสต์ต้องได้รับการอนุมัติ",
+  "@settings_everyone_with_approval": {
+    "description": "Label for everyone  with approval permission option"
+  },
+  "settings_everyone_with_approval_desc": "สมาชิกทุกคนส่งโพสต์ได้ แต่โค้ชของกลุ่มต้องอนุมัติก่อนโพสต์จะแสดงในกลุ่ม",
+  "@settings_everyone_with_approval_desc": {
+    "description": "Description for everyone with approval messaging permission"
+  },
+  "settings_only_moderators_desc": "เฉพาะโค้ชของกลุ่มเท่านั้นที่สร้างโพสต์ได้ สมาชิกแสดงความคิดเห็นและแสดงความรู้สึกได้",
+  "@settings_only_moderators_desc": {
+    "description": "Description for moderators-only messaging permission"
+  },
+  "toast_group_chat_left": "ออกจากแชทกลุ่มแล้ว",
+  "@toast_group_chat_left": {
+    "description": "Success toast when leaving a group"
+  },
+  "toast_group_chat_left_error": "ออกจากแชทกลุ่มไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_group_chat_left_error": {
+    "description": "Error toast when failing to leave a group"
+  },
+  "toast_group_profile_updated": "อัปเดตโปรไฟล์กลุ่มแล้ว",
+  "@toast_group_profile_updated": {
+    "description": "Success toast when group profile is updated"
+  },
+  "toast_group_profile_error": "อัปเดตโปรไฟล์กลุ่มไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_group_profile_error": {
+    "description": "Error toast when failing to update group profile"
+  },
+  "toast_group_notification_updated": "อัปเดตการแจ้งเตือนของกลุ่มแล้ว",
+  "@toast_group_notification_updated": {
+    "description": "Success toast when group notifications are updated"
+  },
+  "toast_group_notification_error": "อัปเดตการแจ้งเตือนของกลุ่มไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_group_notification_error": {
+    "description": "Error toast when failing to update group notifications"
+  },
+  "toast_member_permissions_updated": "อัปเดตสิทธิ์ของสมาชิกแล้ว",
+  "@toast_member_permissions_updated": {
+    "description": "Success toast when member permissions are updated"
+  },
+  "toast_member_permissions_error": "อัปเดตสิทธิ์ของสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_member_permissions_error": {
+    "description": "Error toast when failing to update member permissions"
+  },
+  "toast_member_list_updated": "อัปเดตรายชื่อสมาชิกแล้ว",
+  "@toast_member_list_updated": {
+    "description": "Success toast when member list is updated"
+  },
+  "toast_member_list_error": "อัปเดตรายชื่อสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_member_list_error": {
+    "description": "Error toast when failing to update member list"
+  },
+  "toast_banned_users_updated": "อัปเดตรายชื่อผู้ใช้ที่ถูกแบนแล้ว",
+  "@toast_banned_users_updated": {
+    "description": "Success toast when banned users list is updated"
+  },
+  "toast_banned_users_error": "อัปเดตรายชื่อผู้ใช้ที่ถูกแบนไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_banned_users_error": {
+    "description": "Error toast when failing to update banned users"
+  },
+  "toast_members_added": "เพิ่มสมาชิกแล้ว",
+  "@toast_members_added": {
+    "description": "Success toast when multiple members are added"
+  },
+  "toast_member_added": "เพิ่มสมาชิกแล้ว",
+  "@toast_member_added": {
+    "description": "Success toast when a single member is added"
+  },
+  "toast_members_add_error": "เพิ่มสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_members_add_error": {
+    "description": "Error toast when failing to add multiple members"
+  },
+  "toast_member_add_error": "เพิ่มสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_member_add_error": {
+    "description": "Error toast when failing to add a single member"
+  },
+  "toast_member_removed": "นำสมาชิกออกแล้ว",
+  "@toast_member_removed": {
+    "description": "Success toast when a member is removed"
+  },
+  "toast_member_remove_error": "นำสมาชิกออกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_member_remove_error": {
+    "description": "Error toast when failing to remove a member"
+  },
+  "toast_member_promoted": "แต่งตั้งสมาชิกแล้ว",
+  "@toast_member_promoted": {
+    "description": "Success toast when a member is promoted to moderator"
+  },
+  "toast_member_promote_error": "แต่งตั้งสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_member_promote_error": {
+    "description": "Error toast when failing to promote a member"
+  },
+  "toast_member_demoted": "ปรับเป็นสมาชิกแล้ว",
+  "@toast_member_demoted": {
+    "description": "Success toast when a moderator is demoted"
+  },
+  "toast_member_demote_error": "ปรับเป็นสมาชิกไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_member_demote_error": {
+    "description": "Error toast when failing to demote a member"
+  },
+  "toast_user_banned": "แบนผู้ใช้แล้ว",
+  "@toast_user_banned": {
+    "description": "Success toast when a user is banned"
+  },
+  "toast_user_ban_error": "แบนผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_user_ban_error": {
+    "description": "Error toast when failing to ban a user"
+  },
+  "toast_user_reported": "รายงานผู้ใช้แล้ว",
+  "@toast_user_reported": {
+    "description": "Success toast when a user is reported"
+  },
+  "toast_user_unreported": "ยกเลิกการรายงานผู้ใช้แล้ว",
+  "@toast_user_unreported": {
+    "description": "Success toast when a user report is removed"
+  },
+  "toast_user_report_error": "รายงานหรือยกเลิกการรายงานผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_user_report_error": {
+    "description": "Error toast when failing to report or unreport a user"
+  },
+  "toast_user_muted": "ปิดเสียงผู้ใช้แล้ว",
+  "@toast_user_muted": {
+    "description": "Success toast when a user is muted"
+  },
+  "toast_user_mute_error": "ปิดเสียงผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_user_mute_error": {
+    "description": "Error toast when failing to mute a user"
+  },
+  "toast_user_unmuted": "เลิกปิดเสียงผู้ใช้แล้ว",
+  "@toast_user_unmuted": {
+    "description": "Success toast when a user is unmuted"
+  },
+  "toast_user_unmute_error": "เลิกปิดเสียงผู้ใช้ไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@toast_user_unmute_error": {
+    "description": "Error toast when failing to unmute a user"
+  },
+  "user_list_add": "เพิ่ม",
+  "@user_list_add": {
+    "description": "Label for add user button in user list"
+  },
+  "user_list_you": "คุณ",
+  "@user_list_you": {
+    "description": "Label indicating current user in user list"
+  },
+  "user_list_you_suffix": " (คุณ)",
+  "@user_list_you_suffix": {
+    "description": "Suffix appended to display name for current user"
+  },
+  "chat_new_conversation": "การสนทนาใหม่",
+  "@chat_new_conversation": {
+    "description": "Title for creating a new conversation"
+  },
+  "search_minimum_characters": "พิมพ์อย่างน้อย 3 ตัวอักษร\nเพื่อเริ่มค้นหา",
+  "@search_minimum_characters": {
+    "description": "Message displayed when user needs to type more characters to search"
+  },
+  "message_sending": "กำลังส่ง…",
+  "@message_sending": {
+    "description": "Status text shown when a message is being sent"
+  },
+  "message_not_sent": "ส่งข้อความไม่สำเร็จ",
+  "@message_not_sent": {
+    "description": "Error message shown when a message failed to send"
+  },
+  "message_resend": "ส่งอีกครั้ง",
+  "@message_resend": {
+    "description": "Action to resend a failed message"
+  },
+  "general_error_title": "ข้อผิดพลาด",
+  "@general_error_title": {
+    "description": "Generic error title"
+  },
+  "general_error_message": "เกิดข้อผิดพลาด",
+  "@general_error_message": {
+    "description": "Generic error message"
+  },
+  "chat_message_video_sent": "ส่งวิดีโอแล้ว",
+  "@chat_message_video_sent": {
+    "description": "Preview text for video message"
+  },
+  "chat_message_photo_sent": "ส่งรูปภาพแล้ว",
+  "@chat_message_photo_sent": {
+    "description": "Preview text for photo message"
+  },
+  "chat_message_no_content": "ไม่มีเนื้อหาข้อความ",
+  "@chat_message_no_content": {
+    "description": "Message when there is no content"
+  },
+  "chat_archived_label": "เก็บถาวรแล้ว",
+  "@chat_archived_label": {
+    "description": "Label for archived chat badge"
+  },
+  "chat_add_member": "เพิ่มสมาชิก",
+  "@chat_add_member": {
+    "description": "Title and button text for adding members to a group chat"
+  },
+  "chat_promote_moderator": "แต่งตั้งเป็นโค้ชของกลุ่ม",
+  "@chat_promote_moderator": {
+    "description": "Action to promote a group chat member to moderator"
+  },
+  "chat_demote_moderator": "ปลดจากโค้ชของกลุ่ม",
+  "@chat_demote_moderator": {
+    "description": "Action to demote a moderator from moderator role"
+  },
+  "chat_mute_user": "ปิดเสียงผู้ใช้",
+  "@chat_mute_user": {
+    "description": "Action to mute a user in group chat"
+  },
+  "chat_unmute_user": "เลิกปิดเสียงผู้ใช้",
+  "@chat_unmute_user": {
+    "description": "Action to unmute a user in group chat"
+  },
+  "chat_ban_user": "แบนผู้ใช้",
+  "@chat_ban_user": {
+    "description": "Action to ban a user from group chat"
+  },
+  "chat_unban_user": "ยกเลิกแบนผู้ใช้",
+  "@chat_unban_user": {
+    "description": "Action to unban a user from group chat"
+  },
+  "chat_remove_member": "นำออกจากกลุ่ม",
+  "@chat_remove_member": {
+    "description": "Action to remove a member from group chat"
+  },
+  "reaction_tap_to_remove": "แตะเพื่อนำความรู้สึกออก",
+  "@reaction_tap_to_remove": {
+    "description": "Hint text shown to user on their own reaction to indicate they can tap to remove it"
+  },
+  "image_load_error": "โหลดรูปภาพไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "@image_load_error": {
+    "description": "Error message shown when an image fails to load"
+  }
+}
