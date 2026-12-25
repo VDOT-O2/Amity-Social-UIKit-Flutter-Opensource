@@ -1987,7 +1987,7 @@
   "@notification_disabled_toast": {
     "description": "Toast message when notifications are disabled"
   },
-  "settings_messaging": "Nachrichten",
+  "settings_messaging": "Nachrichten senden",
   "@settings_messaging": {
     "description": "Section title for messaging permissions"
   },
