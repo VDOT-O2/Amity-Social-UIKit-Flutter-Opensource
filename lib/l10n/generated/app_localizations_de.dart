@@ -1652,7 +1652,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get notification_disabled_toast => 'Benachrichtigungen ausgeschaltet';
 
   @override
-  String get settings_messaging => 'Nachrichten';
+  String get settings_messaging => 'Nachrichten senden';
 
   @override
   String get settings_everyone_desc =>
