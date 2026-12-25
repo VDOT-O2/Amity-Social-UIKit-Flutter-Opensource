@@ -353,6 +353,15 @@ class AppLocalizationsFr extends AppLocalizations {
       'Seuls les membres invités par les coachs du groupe peuvent le rejoindre, voir ses publications et y faire des recherches.';
 
   @override
+  String get community_public_group => 'Groupe public';
+
+  @override
+  String get community_private_group => 'Groupe privé';
+
+  @override
+  String get community_coach_group => 'Groupe d’entraînement';
+
+  @override
   String get community_about => 'À propos';
 
   @override

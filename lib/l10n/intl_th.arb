@@ -421,6 +421,18 @@
   "@community_private_description": {
     "description": "Description for private community type"
   },
+  "community_public_group": "กลุ่มสาธารณะ",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "กลุ่มส่วนตัว",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "กลุ่มซ้อม",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
+  },
   "community_about": "เกี่ยวกับ",
   "@community_about": {
     "description": "Label for community about section"

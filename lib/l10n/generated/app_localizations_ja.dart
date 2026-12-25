@@ -342,6 +342,15 @@ class AppLocalizationsJa extends AppLocalizations {
       'グループのコーチに招待されたメンバーだけが、このグループに参加し、投稿を見たり検索したりできます。';
 
   @override
+  String get community_public_group => '公開グループ';
+
+  @override
+  String get community_private_group => '非公開グループ';
+
+  @override
+  String get community_coach_group => 'トレーニンググループ';
+
+  @override
   String get community_about => '概要';
 
   @override

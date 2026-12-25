@@ -699,6 +699,24 @@ abstract class AppLocalizations {
   /// **'Only members invited by the moderators can join, view, and search the posts in this group.'**
   String get community_private_description;
 
+  /// Label under a public group's name, in the group list and on the group page
+  ///
+  /// In en, this message translates to:
+  /// **'Public Group'**
+  String get community_public_group;
+
+  /// Label under a private group's name in the group list
+  ///
+  /// In en, this message translates to:
+  /// **'Private Group'**
+  String get community_private_group;
+
+  /// Label on the page of a private group run by a coach
+  ///
+  /// In en, this message translates to:
+  /// **'Coach Group'**
+  String get community_coach_group;
+
   /// Label for community about section
   ///
   /// In en, this message translates to:

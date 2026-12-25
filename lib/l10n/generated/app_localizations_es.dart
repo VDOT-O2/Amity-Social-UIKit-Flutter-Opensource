@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -356,6 +355,15 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';
@@ -2212,6 +2220,15 @@ class AppLocalizationsEsCl extends AppLocalizationsEs {
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
 
   @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
+
+  @override
   String get community_about => 'Acerca de';
 
   @override
@@ -4047,6 +4064,15 @@ class AppLocalizationsEsCo extends AppLocalizationsEs {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';
@@ -5886,6 +5912,15 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
 
   @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
+
+  @override
   String get community_about => 'Acerca de';
 
   @override
@@ -7721,6 +7756,15 @@ class AppLocalizationsEsPe extends AppLocalizationsEs {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';

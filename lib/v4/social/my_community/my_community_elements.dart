@@ -15,7 +15,16 @@ class AmityCommunityCategoriesName extends BaseElement {
 
   @override
   Widget buildElement(BuildContext context) {
-    return getCategoryRow(tags);
+    return getCategoryRow(tags.map((tag) => _localizedCategoryName(context, tag)).toList());
+  }
+
+  // V.O2 puts every group in one of these two categories; their names come from the server in English.
+  String? _localizedCategoryName(BuildContext context, String? name) {
+    return switch (name) {
+      'Public Group' => context.l10n.community_public_group,
+      'Private Group' => context.l10n.community_private_group,
+      _ => name,
+    };
   }
 
   Widget getCategoryRow(List<String?> tags) {

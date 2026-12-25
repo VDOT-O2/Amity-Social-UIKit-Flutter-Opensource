@@ -346,6 +346,15 @@ class AppLocalizationsTh extends AppLocalizations {
       'เฉพาะสมาชิกที่โค้ชของกลุ่มเชิญเท่านั้นที่เข้าร่วม ดู และค้นหาโพสต์ในกลุ่มนี้ได้';
 
   @override
+  String get community_public_group => 'กลุ่มสาธารณะ';
+
+  @override
+  String get community_private_group => 'กลุ่มส่วนตัว';
+
+  @override
+  String get community_coach_group => 'กลุ่มซ้อม';
+
+  @override
   String get community_about => 'เกี่ยวกับ';
 
   @override

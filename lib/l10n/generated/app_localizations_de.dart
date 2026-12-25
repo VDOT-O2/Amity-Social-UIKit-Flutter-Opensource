@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -353,6 +352,15 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get community_private_description =>
       'Nur Mitglieder, die von Gruppentrainern eingeladen wurden, können der Gruppe beitreten und ihre Beiträge sehen und durchsuchen.';
+
+  @override
+  String get community_public_group => 'Öffentliche Gruppe';
+
+  @override
+  String get community_private_group => 'Private Gruppe';
+
+  @override
+  String get community_coach_group => 'Trainingsgruppe';
 
   @override
   String get community_about => 'Info';

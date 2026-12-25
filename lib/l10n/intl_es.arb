@@ -519,6 +519,18 @@
   "@community_private_description": {
     "description": "Description for private community type"
   },
+  "community_public_group": "Grupo público",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "Grupo privado",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "Grupo de coaching",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
+  },
   "community_public": "Pública",
   "@community_public": {
     "description": "Label for public community type"
