@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -297,6 +296,13 @@ class AppLocalizationsEs extends AppLocalizations {
       'Todos los miembros serán removidos de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -349,6 +355,15 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';
@@ -2144,6 +2159,13 @@ class AppLocalizationsEsCl extends AppLocalizationsEs {
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -2196,6 +2218,15 @@ class AppLocalizationsEsCl extends AppLocalizationsEs {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';
@@ -3974,6 +4005,13 @@ class AppLocalizationsEsCo extends AppLocalizationsEs {
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -4026,6 +4064,15 @@ class AppLocalizationsEsCo extends AppLocalizationsEs {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';
@@ -5804,6 +5851,13 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -5856,6 +5910,15 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';
@@ -7634,6 +7697,13 @@ class AppLocalizationsEsPe extends AppLocalizationsEs {
       'Todos los miembros serán eliminados de la comunidad. Todas las publicaciones, mensajes, reacciones y medios compartidos en la comunidad serán eliminados. Esto no se puede deshacer.';
 
   @override
+  String get community_close_confirm_title => '¿Cerrar comunidad?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Se eliminará a todos los miembros de la comunidad. Se borrarán todas las publicaciones, mensajes, reacciones y archivos multimedia compartidos en la comunidad. No se puede deshacer.';
+
+  @override
   String get community_join => 'Unirse';
 
   @override
@@ -7686,6 +7756,15 @@ class AppLocalizationsEsPe extends AppLocalizationsEs {
   @override
   String get community_private_description =>
       'Solo los miembros invitados por los moderadores pueden unirse, ver y buscar las publicaciones en esta comunidad.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de coaching';
 
   @override
   String get community_about => 'Acerca de';

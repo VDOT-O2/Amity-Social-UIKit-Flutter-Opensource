@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -296,6 +295,13 @@ class AppLocalizationsPt extends AppLocalizations {
       'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Isso não pode ser desfeito.';
 
   @override
+  String get community_close_confirm_title => 'Fechar comunidade?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Não pode ser desfeito.';
+
+  @override
   String get community_join => 'Entrar';
 
   @override
@@ -348,6 +354,15 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get community_private_description =>
       'Apenas membros convidados pelos moderadores podem entrar, visualizar e pesquisar as publicações nesta comunidade.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de treino';
 
   @override
   String get community_about => 'Sobre';
@@ -2143,6 +2158,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
       'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Isso não pode ser desfeito.';
 
   @override
+  String get community_close_confirm_title => 'Fechar comunidade?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Não pode ser desfeito.';
+
+  @override
   String get community_join => 'Entrar';
 
   @override
@@ -2195,6 +2217,15 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get community_private_description =>
       'Apenas membros convidados pelos moderadores podem entrar, visualizar e pesquisar as publicações nesta comunidade.';
+
+  @override
+  String get community_public_group => 'Grupo público';
+
+  @override
+  String get community_private_group => 'Grupo privado';
+
+  @override
+  String get community_coach_group => 'Grupo de treino';
 
   @override
   String get community_about => 'Sobre';

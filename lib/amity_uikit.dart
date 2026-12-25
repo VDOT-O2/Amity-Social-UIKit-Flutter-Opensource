@@ -311,6 +311,10 @@ class AmityUIKitProvider extends StatelessWidget {
               Locale('es', 'PE'), // Spanish (Peru)
               Locale('pl'), // Polish
               Locale('de'), // German
+              Locale('ja'), // Japanese
+              Locale('fr'), // French
+              Locale('th'), // Thai
+              Locale('it'), // Italian
             ],
             // Ensure the app uses the device locale by default
             localeResolutionCallback: (deviceLocale, supportedLocales) {

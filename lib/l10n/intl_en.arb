@@ -362,6 +362,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
+  "community_close_confirm_title": "Close community?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "All members will be removed from the community. All posts, messages, reactions, and media shared in community will be deleted. This cannot be undone.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_join": "Join",
   "@community_join": {
     "description": "Label for join group button"
@@ -429,6 +437,18 @@
   "community_private_description": "Only members invited by the moderators can join, view, and search the posts in this group.",
   "@community_private_description": {
     "description": "Description for private community type"
+  },
+  "community_public_group": "Public Group",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "Private Group",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "Coach Group",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
   },
   "community_about": "About",
   "@community_about": {

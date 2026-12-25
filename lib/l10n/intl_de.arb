@@ -345,6 +345,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
+  "community_close_confirm_title": "Gruppe schließen?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "Alle Mitglieder werden aus der Gruppe entfernt. Alle Beiträge, Nachrichten, Reaktionen und Medien der Gruppe werden gelöscht. Das lässt sich nicht rückgängig machen.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_join": "Beitreten",
   "@community_join": {
     "description": "Label for join group button"
@@ -412,6 +420,18 @@
   "community_private_description": "Nur Mitglieder, die von Gruppentrainern eingeladen wurden, können der Gruppe beitreten und ihre Beiträge sehen und durchsuchen.",
   "@community_private_description": {
     "description": "Description for private community type"
+  },
+  "community_public_group": "Öffentliche Gruppe",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "Private Gruppe",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "Trainingsgruppe",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
   },
   "community_about": "Info",
   "@community_about": {

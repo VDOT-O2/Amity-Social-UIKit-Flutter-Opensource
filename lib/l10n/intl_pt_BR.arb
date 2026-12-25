@@ -309,6 +309,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a community"
   },
+  "community_close_confirm_title": "Fechar comunidade?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "Todos os membros serão removidos da comunidade. Todas as publicações, mensagens, reações e mídias compartilhadas na comunidade serão excluídas. Não pode ser desfeito.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_joined": "Entrou",
   "@community_joined": {
     "description": "Label for joined community"
@@ -364,6 +372,18 @@
   "community_private_description": "Apenas membros convidados pelos moderadores podem entrar, visualizar e pesquisar as publicações nesta comunidade.",
   "@community_private_description": {
     "description": "Description for private community type"
+  },
+  "community_public_group": "Grupo público",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "Grupo privado",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "Grupo de treino",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
   },
   "community_about": "Sobre",
   "@community_about": {

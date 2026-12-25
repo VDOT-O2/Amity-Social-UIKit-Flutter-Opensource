@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -292,6 +291,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'Deleting this group will remove the entire page, including all of its content and comments.';
 
   @override
+  String get community_close_confirm_title => 'Close community?';
+
+  @override
+  String get community_close_confirm_description =>
+      'All members will be removed from the community. All posts, messages, reactions, and media shared in community will be deleted. This cannot be undone.';
+
+  @override
   String get community_join => 'Join';
 
   @override
@@ -344,6 +350,15 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get community_private_description =>
       'Only members invited by the moderators can join, view, and search the posts in this group.';
+
+  @override
+  String get community_public_group => 'Public Group';
+
+  @override
+  String get community_private_group => 'Private Group';
+
+  @override
+  String get community_coach_group => 'Coach Group';
 
   @override
   String get community_about => 'About';

@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -294,6 +293,13 @@ class AppLocalizationsDe extends AppLocalizations {
       'Wenn du die Gruppe löschst, wird die gesamte Seite mit allen Inhalten und Kommentaren entfernt.';
 
   @override
+  String get community_close_confirm_title => 'Gruppe schließen?';
+
+  @override
+  String get community_close_confirm_description =>
+      'Alle Mitglieder werden aus der Gruppe entfernt. Alle Beiträge, Nachrichten, Reaktionen und Medien der Gruppe werden gelöscht. Das lässt sich nicht rückgängig machen.';
+
+  @override
   String get community_join => 'Beitreten';
 
   @override
@@ -346,6 +352,15 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get community_private_description =>
       'Nur Mitglieder, die von Gruppentrainern eingeladen wurden, können der Gruppe beitreten und ihre Beiträge sehen und durchsuchen.';
+
+  @override
+  String get community_public_group => 'Öffentliche Gruppe';
+
+  @override
+  String get community_private_group => 'Private Gruppe';
+
+  @override
+  String get community_coach_group => 'Trainingsgruppe';
 
   @override
   String get community_about => 'Info';
