@@ -317,6 +317,7 @@ class AmityUIKitProvider extends StatelessWidget {
               Locale('it'), // Italian
               Locale('id'), // Indonesian
               Locale('zh', 'TW'), // Traditional Chinese (Taiwan)
+              Locale('sv'), // Swedish
             ],
             // Ensure the app uses the device locale by default
             localeResolutionCallback: (deviceLocale, supportedLocales) {
