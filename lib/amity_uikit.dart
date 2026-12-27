@@ -319,6 +319,7 @@ class AmityUIKitProvider extends StatelessWidget {
               Locale('zh', 'TW'), // Traditional Chinese (Taiwan)
               Locale('sv'), // Swedish
               Locale('el'), // Greek
+              Locale('ar'), // Arabic
             ],
             // Ensure the app uses the device locale by default
             localeResolutionCallback: (deviceLocale, supportedLocales) {
