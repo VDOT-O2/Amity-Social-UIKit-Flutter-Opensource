@@ -1,0 +1,2250 @@
+{
+  "@@locale": "zh",
+  "community_title": "社群",
+  "@community_title": {
+    "description": "Title for the homepage"
+  },
+  "tab_newsfeed": "動態",
+  "@tab_newsfeed": {
+    "description": "Label for the newsfeed tab in the main navigation"
+  },
+  "tab_explore": "探索",
+  "@tab_explore": {
+    "description": "Label for the explore tab in the main navigation"
+  },
+  "tab_my_communities": "我的社團",
+  "@tab_my_communities": {
+    "description": "Label for the my communities tab in the main navigation"
+  },
+  "global_search_hint": "搜尋社團和使用者",
+  "@global_search_hint": {
+    "description": "Hint text for the search communities and users field on the homepage"
+  },
+  "search_my_community_hint": "搜尋我的社團",
+  "@search_my_community_hint": {
+    "description": "Hint text for searching my communities"
+  },
+  "search_no_results": "找不到結果",
+  "@search_no_results": {
+    "description": "Message displayed when no search results are found"
+  },
+  "title_communities": "社團",
+  "@title_communities": {
+    "description": "Title for the communities section"
+  },
+  "title_users": "使用者",
+  "@title_users": {
+    "description": "Title for the users section"
+  },
+  "general_cancel": "取消",
+  "@general_cancel": {
+    "description": "Label for the cancel button"
+  },
+  "general_ok": "好",
+  "@general_ok": {
+    "description": "Label for the OK button"
+  },
+  "general_confirm": "確認",
+  "@general_confirm": {
+    "description": "Label for the confirm button"
+  },
+  "general_featured": "精選",
+  "@general_featured": {
+    "description": "Label for the featured posts"
+  },
+  "profile_followers": "追蹤者",
+  "@profile_followers": {
+    "description": "Label for followers count"
+  },
+  "profile_following": "追蹤中",
+  "@profile_following": {
+    "description": "Label for following count"
+  },
+  "profile_posts": "貼文",
+  "@profile_posts": {
+    "description": "Label for user posts"
+  },
+  "post_create": "建立貼文",
+  "@post_create": {
+    "description": "Label for create post button"
+  },
+  "post_edit": "編輯貼文",
+  "@post_edit": {
+    "description": "Label for edit post button"
+  },
+  "post_create_hint": "有什麼新鮮事…",
+  "@post_create_hint": {
+    "description": "Hint text for post creation input field"
+  },
+  "post_delete": "刪除貼文",
+  "@post_delete": {
+    "description": "Label for delete post button"
+  },
+  "post_delete_description": "這則貼文將永久刪除。",
+  "@post_delete_description": {
+    "description": "Confirmation message for deleting a post"
+  },
+  "post_delete_confirmation": "要刪除貼文嗎？",
+  "@post_delete_confirmation": {
+    "description": "Confirmation title for deleting a post"
+  },
+  "post_delete_confirmation_description": "要刪除你的貼文嗎？",
+  "@post_delete_confirmation_description": {
+    "description": "Confirmation description for deleting a post"
+  },
+  "post_report": "檢舉貼文",
+  "@post_report": {
+    "description": "Label for report post button"
+  },
+  "post_unreport": "取消檢舉貼文",
+  "@post_unreport": {
+    "description": "Label for unreport post button"
+  },
+  "post_like": "讚",
+  "@post_like": {
+    "description": "Label for like action"
+  },
+  "post_comment": "留言",
+  "@post_comment": {
+    "description": "Label for comment action"
+  },
+  "post_share": "分享",
+  "@post_share": {
+    "description": "Label for share action"
+  },
+  "post_discard": "要捨棄這則貼文嗎？",
+  "@post_discard": {
+    "description": "Label for discard button"
+  },
+  "post_discard_description": "這則貼文將永久刪除，且無法復原。",
+  "@post_discard_description": {
+    "description": "Description for discard button"
+  },
+  "post_write_comment": "寫下留言…",
+  "@post_write_comment": {
+    "description": "Placeholder for comment input"
+  },
+  "poll_duration": "投票期間",
+  "@poll_duration": {
+    "description": "Label for poll duration"
+  },
+  "poll_duration_hint": "你隨時可以在期限前結束投票。",
+  "@poll_duration_hint": {
+    "description": "Hint text for poll duration select field"
+  },
+  "poll_custom_edn_date": "自訂結束日期",
+  "@poll_custom_edn_date": {
+    "description": "Label for custom end date"
+  },
+  "poll_close": "結束投票",
+  "@poll_close": {
+    "description": "Label for close poll button"
+  },
+  "poll_close_description": "這項投票已結束，你無法再投票。",
+  "@poll_close_description": {
+    "description": "Description for closed poll"
+  },
+  "poll_vote": "投票",
+  "@poll_vote": {
+    "description": "Label for vote button"
+  },
+  "poll_results": "查看結果",
+  "@poll_results": {
+    "description": "Label for poll results"
+  },
+  "poll_back_to_vote": "返回投票",
+  "@poll_back_to_vote": {
+    "description": "Label for back to vote button"
+  },
+  "poll_vote_count": "{count, plural, =1{1 票} other{{count} 票}}",
+  "@poll_vote_count": {
+    "description": "Plural form for poll vote count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_total_votes": "{count, plural, =0{還沒有人投票} =1{1 人已投票} other{{count}{plusSign} 人已投票}}",
+  "@poll_total_votes": {
+    "description": "Plural form for poll total votes",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "plusSign": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_see_more_options": "{count, plural, =1{查看另外 1 個選項} other{查看另外 {count} 個選項}}",
+  "@poll_see_more_options": {
+    "description": "Plural form for poll see more options",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_see_full_results": "查看完整結果",
+  "@poll_see_full_results": {
+    "description": "Label for see full results button"
+  },
+  "poll_voted": "你已投票",
+  "@poll_voted": {
+    "description": "Label for voted poll"
+  },
+  "poll_and_you": "，還有你",
+  "@poll_and_you": {
+    "description": "Suffix for voted poll and you"
+  },
+  "poll_remaining_time": "後截止",
+  "@poll_remaining_time": {
+    "description": "Label for remaining time in poll"
+  },
+  "poll_vote_error": "無法投票，請再試一次。",
+  "@poll_vote_error": {
+    "description": "Error message when voting fails"
+  },
+  "poll_ended": "已結束",
+  "@poll_ended": {
+    "description": "Label for ended poll"
+  },
+  "poll_single_choice": "選擇一個選項",
+  "@poll_single_choice": {
+    "description": "Label for single choice poll"
+  },
+  "poll_multiple_choice": "選擇一個或多個選項",
+  "@poll_multiple_choice": {
+    "description": "Label for multiple choice poll"
+  },
+  "poll_options_description": "投票至少要有 {minOptions} 個選項。",
+  "@poll_options_description": {
+    "description": "Description for poll options",
+    "placeholders": {
+      "minOptions": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_question": "投票問題",
+  "@poll_question": {
+    "description": "Label for poll question"
+  },
+  "poll_question_hint": "你想問什麼？",
+  "@poll_question_hint": {
+    "description": "Hint text for poll question input"
+  },
+  "comment_create_hint": "輸入留言…",
+  "@comment_create_hint": {
+    "description": "Hint text for comment input"
+  },
+  "comment_reply": "回覆",
+  "@comment_reply": {
+    "description": "Label for reply button"
+  },
+  "comment_reply_to": "回覆 ",
+  "@comment_reply_to": {
+    "description": "Label for reply to comment"
+  },
+  "comment_view_reply_count": "{count, plural, =1{查看 1 則回覆} other{查看 {count} 則回覆}}",
+  "@comment_view_reply_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "comment_report": "檢舉留言",
+  "@comment_report": {
+    "description": "Label for report comment button"
+  },
+  "comment_unreport": "取消檢舉留言",
+  "@comment_unreport": {
+    "description": "Label for unreport comment button"
+  },
+  "comment_reply_report": "檢舉回覆",
+  "@comment_reply_report": {
+    "description": "Label for report reply button"
+  },
+  "comment_reply_unreport": "取消檢舉回覆",
+  "@comment_reply_unreport": {
+    "description": "Label for unreport reply button"
+  },
+  "comment_edit": "編輯留言",
+  "@comment_edit": {
+    "description": "Label for edit comment button"
+  },
+  "comment_reply_edit": "編輯回覆",
+  "@comment_reply_edit": {
+    "description": "Label for edit reply button"
+  },
+  "comment_delete": "刪除留言",
+  "@comment_delete": {
+    "description": "Label for delete comment button"
+  },
+  "comment_reply_delete": "刪除回覆",
+  "@comment_reply_delete": {
+    "description": "Label for delete reply button"
+  },
+  "comment_delete_description": "這則{content}將永久刪除。",
+  "@comment_delete_description": {
+    "description": "Confirmation message for deleting a comment",
+    "placeholders": {
+      "content": {
+        "type": "String"
+      }
+    }
+  },
+  "comment_create_error_ban_word": "你的留言含有不當字詞，請檢查並刪除。",
+  "@comment_create_error_ban_word": {
+    "description": "Toast message for comment creation with banned word"
+  },
+  "comment_create_error_story_deleted": "這則限時動態已無法查看",
+  "@comment_create_error_story_deleted": {
+    "description": "Toast message for comment creation"
+  },
+  "community_create_success_message": "已建立社團。",
+  "@community_create_success_message": {
+    "description": "Toast message for group creation success"
+  },
+  "community_create_error_message": "無法建立社團，請再試一次。",
+  "@community_create_error_message": {
+    "description": "Toast message for group creation failure"
+  },
+  "community_update_success_message": "已更新社團。",
+  "@community_update_success_message": {
+    "description": "Toast message for group update success"
+  },
+  "community_update_error_message": "無法儲存社團資料，請再試一次。",
+  "@community_update_error_message": {
+    "description": "Toast message for group update failure"
+  },
+  "community_leave_success_message": "已退出社團。",
+  "@community_leave_success_message": {
+    "description": "Toast message for group leave success"
+  },
+  "community_leave_error_message": "無法退出社團。",
+  "@community_leave_error_message": {
+    "description": "Toast message for group leave error"
+  },
+  "community_close_success_message": "已關閉社團。",
+  "@community_close_success_message": {
+    "description": "Toast message for group close success"
+  },
+  "community_close_error_message": "無法關閉社團。",
+  "@community_close_error_message": {
+    "description": "Toast message for group close error"
+  },
+  "community_close": "要關閉社團嗎？",
+  "@community_close": {
+    "description": "Label for close button"
+  },
+  "community_close_description": "關閉社團會移除整個社團頁面，包括所有內容和留言。",
+  "@community_close_description": {
+    "description": "Confirmation message for closing a group"
+  },
+  "community_close_confirm_title": "要關閉社團嗎？",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "所有成員都會被移出社團，社團中分享的所有貼文、訊息、回應、相片和影片都將刪除。此動作無法復原。",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_join": "加入",
+  "@community_join": {
+    "description": "Label for join group button"
+  },
+  "community_joined": "已加入",
+  "@community_joined": {
+    "description": "Label for joined group status"
+  },
+  "community_recommended_for_you": "為你推薦",
+  "@community_recommended_for_you": {
+    "description": "Section title for recommended communities"
+  },
+  "community_trending_now": "現正熱門",
+  "@community_trending_now": {
+    "description": "Section title for trending communities"
+  },
+  "community_placeholder_members": "1.2K 位成員",
+  "@community_placeholder_members": {
+    "description": "Placeholder text for community members count in recommended communities"
+  },
+  "community_leave": "退出社團",
+  "@community_leave": {
+    "description": "Label for leave group button"
+  },
+  "community_leave_description": "退出社團後，你將無法再於這個社團發佈貼文和互動。",
+  "@community_leave_description": {
+    "description": "Confirmation message for leaving a community"
+  },
+  "community_create": "建立社團",
+  "@community_create": {
+    "description": "Label for create community button"
+  },
+  "community_name": "社團名稱",
+  "@community_name": {
+    "description": "Label for community name"
+  },
+  "community_name_hint": "為你的社團命名",
+  "@community_name_hint": {
+    "description": "Hint text for community name input"
+  },
+  "community_description_hint": "輸入說明",
+  "@community_description_hint": {
+    "description": "Hint text for community description input"
+  },
+  "community_edit": "編輯社團",
+  "@community_edit": {
+    "description": "Label for edit community button"
+  },
+  "community_members": "成員",
+  "@community_members": {
+    "description": "Label for community members"
+  },
+  "community_private": "私人",
+  "@community_private": {
+    "description": "Label for private community type"
+  },
+  "community_public": "公開",
+  "@community_public": {
+    "description": "Label for public community type"
+  },
+  "community_public_description": "任何人都能加入這個社團，並查看和搜尋社團中的貼文。",
+  "@community_public_description": {
+    "description": "Description for public community type"
+  },
+  "community_private_description": "只有社團教練邀請的成員才能加入這個社團，並查看和搜尋社團中的貼文。",
+  "@community_private_description": {
+    "description": "Description for private community type"
+  },
+  "community_public_group": "公開社團",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "私人社團",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "教練社團",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
+  },
+  "community_about": "關於",
+  "@community_about": {
+    "description": "Label for community about section"
+  },
+  "categories_title": "類別",
+  "@categories_title": {
+    "description": "Title for categories section"
+  },
+  "category_hint": "選擇類別",
+  "@category_hint": {
+    "description": "Hint text for category select field"
+  },
+  "category_select_title": "選擇類別",
+  "@category_select_title": {
+    "description": "Title for category selection page"
+  },
+  "category_add": "新增類別",
+  "@category_add": {
+    "description": "Label for add category button"
+  },
+  "community_pending_posts": "待審核貼文",
+  "@community_pending_posts": {
+    "description": "Label for pending posts section"
+  },
+  "commnuity_pending_post_reviewing": "你的貼文正在等待審核",
+  "@commnuity_pending_post_reviewing": {
+    "description": "Label for reviewing pending post"
+  },
+  "commnuity_pending_post_count": "{count, plural, =1{{count} 則貼文需要核准} other{{count} 則貼文需要核准}}",
+  "@commnuity_pending_post_count": {
+    "description": "Plural form for pending post count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_title": "{count, plural, =1{待處理的請求} other{待處理的請求}}",
+  "@community_pending_request_title": {
+    "description": "Title for pending request/requests",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_message": "{displayCount} {count, plural, =1{則貼文需要核准} other{則貼文需要核准}}",
+  "@community_pending_request_message": {
+    "description": "Message for pending request showing count and plural forms",
+    "placeholders": {
+      "displayCount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_basic_info": "基本資料",
+  "@community_basic_info": {
+    "description": "Label for basic info section"
+  },
+  "community_discard_confirmation": "尚未完成，要離開嗎？",
+  "@community_discard_confirmation": {
+    "description": "Label for discard changes confirmation"
+  },
+  "community_discard_description": "你的進度不會儲存，社團也不會建立。",
+  "@community_discard_description": {
+    "description": "Description for discard changes confirmation"
+  },
+  "message_send": "傳送",
+  "@message_send": {
+    "description": "Label for send message button"
+  },
+  "message_typing": "正在輸入…",
+  "@message_typing": {
+    "description": "Label for typing indicator"
+  },
+  "message_placeholder": "輸入訊息…",
+  "@message_placeholder": {
+    "description": "Placeholder for message input"
+  },
+  "message_deleted": "這則訊息已刪除",
+  "@message_deleted": {
+    "description": "Text shown for deleted messages"
+  },
+  "message_failed_to_send": "無法傳送訊息。",
+  "@message_failed_to_send": {
+    "description": "Error message when message fails to send"
+  },
+  "message_reply_you_to_yourself": "你回覆了自己",
+  "@message_reply_you_to_yourself": {
+    "description": "Reply text when user replies to their own message"
+  },
+  "message_reply_to_you": "回覆了你",
+  "@message_reply_to_you": {
+    "description": "Reply text when someone replies to your message"
+  },
+  "message_reply_you": "你回覆了",
+  "@message_reply_you": {
+    "description": "Reply text when you reply to someone else"
+  },
+  "message_reply_to_themself": "回覆了自己",
+  "@message_reply_to_themself": {
+    "description": "Reply text when someone replies to their own message"
+  },
+  "message_reply_you_to_deleted": "你回覆了一則已刪除的訊息",
+  "@message_reply_you_to_deleted": {
+    "description": "Reply text when you replied to a now-deleted message"
+  },
+  "message_reply_to_deleted": "回覆了一則已刪除的訊息",
+  "@message_reply_to_deleted": {
+    "description": "Reply text when someone replied to a deleted message"
+  },
+  "message_unknown_user": "未命名",
+  "@message_unknown_user": {
+    "description": "Fallback text for unknown user display name"
+  },
+  "settings_title": "設定",
+  "@settings_title": {
+    "description": "Title for settings screen"
+  },
+  "settings_notifications": "通知",
+  "@settings_notifications": {
+    "description": "Label for notifications settings"
+  },
+  "settings_new_posts": "新貼文",
+  "@settings_new_posts": {
+    "description": "Label for new posts settings"
+  },
+  "settings_new_posts_description": "有人在這個社團發佈新貼文時通知你。",
+  "@settings_new_posts_description": {
+    "description": "Description for new posts settings"
+  },
+  "settings_react_posts": "貼文回應",
+  "@settings_react_posts": {
+    "description": "Label for react to posts settings"
+  },
+  "settings_react_posts_description": "有人對你在這個社團的貼文做出回應時通知你。",
+  "@settings_react_posts_description": {
+    "description": "Description for react to posts settings"
+  },
+  "settings_react_comments": "留言回應",
+  "@settings_react_comments": {
+    "description": "Label for react to comments settings"
+  },
+  "settings_react_comments_description": "有人對你在這個社團的留言按讚時通知你。",
+  "@settings_react_comments_description": {
+    "description": "Description for react to comments settings"
+  },
+  "settings_new_comments": "新留言",
+  "@settings_new_comments": {
+    "description": "Label for new comments settings"
+  },
+  "settings_new_comments_description": "有人在這個社團對你的貼文留言時通知你。",
+  "@settings_new_comments_description": {
+    "description": "Description for new comments settings"
+  },
+  "settings_new_replies": "回覆",
+  "@settings_new_replies": {
+    "description": "Label for new replies settings"
+  },
+  "settings_new_replies_description": "有人在這個社團回覆你的留言時通知你。",
+  "@settings_new_replies_description": {
+    "description": "Description for new replies settings"
+  },
+  "settings_allow_stories_comments": "允許在社團限時動態留言",
+  "@settings_allow_stories_comments": {
+    "description": "Label for allow comments on stories settings"
+  },
+  "settings_allow_stories_comments_description": "開啟後，這個社團的限時動態就能接收留言。",
+  "@settings_allow_stories_comments_description": {
+    "description": "Description for allow comments on stories settings"
+  },
+  "settings_new_stories": "新的限時動態",
+  "@settings_new_stories": {
+    "description": "Label for new stories settings"
+  },
+  "settings_new_stories_description": "有人在這個社團建立新的限時動態時通知你。",
+  "@settings_new_stories_description": {
+    "description": "Description for new stories settings"
+  },
+  "settings_story_reactions": "限時動態回應",
+  "@settings_story_reactions": {
+    "description": "Label for story reactions settings"
+  },
+  "settings_story_reactions_description": "有人對你在這個社團的限時動態做出回應時通知你。",
+  "@settings_story_reactions_description": {
+    "description": "Description for story reactions settings"
+  },
+  "settings_story_comments": "限時動態留言",
+  "@settings_story_comments": {
+    "description": "Label for story comments settings"
+  },
+  "settings_story_comments_description": "有人在這個社團對你的限時動態留言時通知你。",
+  "@settings_story_comments_description": {
+    "description": "Description for story comments settings"
+  },
+  "settings_everyone": "所有人：貼文立即發佈",
+  "@settings_everyone": {
+    "description": "Label for everyone permission option"
+  },
+  "settings_only_moderators": "僅限社團教練",
+  "@settings_only_moderators": {
+    "description": "Label for moderators-only permission option"
+  },
+  "settings_only_admins": "僅限社團教練",
+  "@settings_only_admins": {
+    "description": "Label for only admins can post setting"
+  },
+  "settings_privacy": "可見度",
+  "@settings_privacy": {
+    "description": "Label for privacy settings"
+  },
+  "settings_permissions": "社團權限",
+  "@settings_permissions": {
+    "description": "Label for permissions settings"
+  },
+  "settings_language": "語言",
+  "@settings_language": {
+    "description": "Label for language settings"
+  },
+  "settings_leave_confirmation": "尚未完成，要離開嗎？",
+  "@settings_leave_confirmation": {
+    "description": "Label for confirmation settings"
+  },
+  "settings_leave_description": "你所做的變更可能不會儲存。",
+  "@settings_leave_description": {
+    "description": "Description for confirmation settings"
+  },
+  "settings_privacy_confirmation": "要變更社團可見度嗎？",
+  "@settings_privacy_confirmation": {
+    "description": "Label for privacy confirmation settings"
+  },
+  "settings_privacy_description": "這個社團有全站精選的貼文。將社團從公開改為私人後，這些貼文將不再是全站精選。",
+  "@settings_privacy_description": {
+    "description": "Description for privacy confirmation settings"
+  },
+  "general_add": "新增",
+  "@general_add": {
+    "description": "Label for add button"
+  },
+  "general_loading": "載入中…",
+  "@general_loading": {
+    "description": "Label for loading states"
+  },
+  "general_leave": "離開",
+  "@general_leave": {
+    "description": "Label for leave button"
+  },
+  "general_error": "糟糕，發生錯誤",
+  "@general_error": {
+    "description": "Generic error message"
+  },
+  "general_edited": "已編輯",
+  "@general_edited": {
+    "description": "Label for edited content"
+  },
+  "general_edited_suffix": "（已編輯）",
+  "@general_edited_suffix": {
+    "description": "Suffix for edited post"
+  },
+  "general_keep_editing": "繼續編輯",
+  "@general_keep_editing": {
+    "description": "Label for keep editing button"
+  },
+  "general_discard": "捨棄",
+  "@general_discard": {
+    "description": "Label for discard button"
+  },
+  "general_moderator": "教練",
+  "@general_moderator": {
+    "description": "Label for moderator role"
+  },
+  "general_save": "儲存",
+  "@general_save": {
+    "description": "Button text to save changes"
+  },
+  "general_delete": "刪除",
+  "@general_delete": {
+    "description": "Label for delete button"
+  },
+  "general_edit": "編輯",
+  "@general_edit": {
+    "description": "Label for edit button"
+  },
+  "general_close": "關閉",
+  "@general_close": {
+    "description": "Label for close button"
+  },
+  "general_done": "完成",
+  "@general_done": {
+    "description": "Label for done button"
+  },
+  "general_post": "發佈",
+  "@general_post": {
+    "description": "Label for post button"
+  },
+  "general_comments": "留言",
+  "@general_comments": {
+    "description": "Label for comments button"
+  },
+  "general_story": "限時動態",
+  "@general_story": {
+    "description": "Label for story button"
+  },
+  "general_stories": "限時動態",
+  "@general_stories": {
+    "description": "Label for stories button"
+  },
+  "general_poll": "投票",
+  "@general_poll": {
+    "description": "Label for poll button"
+  },
+  "general_optional": "選填",
+  "@general_optional": {
+    "description": "Label for optional fields"
+  },
+  "general_on": "開啟",
+  "@general_on": {
+    "description": "Label indicating a setting is enabled"
+  },
+  "general_off": "關閉",
+  "@general_off": {
+    "description": "Label indicating a setting is disabled"
+  },
+  "settings_allow_notification": "允許通知",
+  "@settings_allow_notification": {
+    "description": "Label for allow notification toggle"
+  },
+  "settings_allow_notification_description": "開啟後，你可以收到這個社團的推播通知。",
+  "@settings_allow_notification_description": {
+    "description": "Description for allow notification setting"
+  },
+  "general_reported": "已檢舉",
+  "@general_reported": {
+    "description": "Label for reported content"
+  },
+  "general_unreported": "已取消檢舉",
+  "@general_unreported": {
+    "description": "Label for unreported content"
+  },
+  "general_see_more": "...顯示更多",
+  "@general_see_more": {
+    "description": "Label for see more button"
+  },
+  "general_camera": "相機",
+  "@general_camera": {
+    "description": "Label for camera option in media picker"
+  },
+  "general_photo": "相片",
+  "@general_photo": {
+    "description": "Label for photo/gallery option in media picker"
+  },
+  "general_video": "影片",
+  "@general_video": {
+    "description": "Label for video button"
+  },
+  "general_posting": "發佈中…",
+  "@general_posting": {
+    "description": "Label for posting states"
+  },
+  "general_my_timeline": "我的動態時報",
+  "@general_my_timeline": {
+    "description": "Label for my timeline button"
+  },
+  "general_options": "選項",
+  "@general_options": {
+    "description": "Label for options button"
+  },
+  "general_go_back": "返回",
+  "@general_go_back": {
+    "description": "Label for go back button"
+  },
+  "post_unavailable_title": "發生錯誤",
+  "@post_unavailable_title": {
+    "description": "Title for post unavailable error page"
+  },
+  "post_unavailable_description": "你要找的內容目前無法查看。",
+  "@post_unavailable_description": {
+    "description": "Description for post unavailable error page"
+  },
+  "comment_deleted_message": "這則留言已刪除",
+  "@comment_deleted_message": {
+    "description": "Message shown for deleted comments"
+  },
+  "comment_reply_deleted_message": "這則回覆已刪除",
+  "@comment_reply_deleted_message": {
+    "description": "Message shown for deleted reply comments"
+  },
+  "post_edit_globally_featured": "要編輯全站精選貼文嗎？",
+  "@post_edit_globally_featured": {
+    "description": "Title for globally featured post"
+  },
+  "post_edit_globally_featured_description": "你正在編輯的貼文已設為全站精選。編輯後，貼文需要重新核准，且將不再是全站精選。",
+  "@post_edit_globally_featured_description": {
+    "description": "Description for globally featured post"
+  },
+  "post_like_count": "{count, plural, =1{1 個讚} other{{count} 個讚}}",
+  "@post_like_count": {
+    "description": "Plural form for post like count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_comment_count": "{count, plural, =1{1 則留言} other{{count} 則留言}}",
+  "@post_comment_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_reported": "已檢舉貼文。",
+  "@post_reported": {
+    "description": "Label for reported post"
+  },
+  "post_unreported": "已取消檢舉貼文。",
+  "@post_unreported": {
+    "description": "Label for unreported post"
+  },
+  "profile_followers_count": "{count, plural, =0{沒有追蹤者} =1{1 位追蹤者} other{{count} 位追蹤者}}",
+  "@profile_followers_count": {
+    "description": "Plural form for profile followers count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_members_count": "{count, plural, =0{沒有成員} =1{1 位成員} other{{count} 位成員}}",
+  "@community_members_count": {
+    "description": "Plural form for community members count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_posts_count": "{count, plural, =1{貼文} other{貼文}}",
+  "@profile_posts_count": {
+    "description": "Plural form for user posts count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_members_count": "{count, plural, =1{成員} other{成員}}",
+  "@profile_members_count": {
+    "description": "Plural form for member count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "user_block": "封鎖使用者",
+  "@user_block": {
+    "description": "Community story comments setting option"
+  },
+  "user_unblock": "解除封鎖使用者",
+  "@user_unblock": {
+    "description": "Label for unblock user button"
+  },
+  "error_delete_post": "無法刪除貼文，請再試一次。",
+  "@error_delete_post": {
+    "description": "Error message when deleting a post fails"
+  },
+  "error_leave_community": "無法退出社團",
+  "@error_leave_community": {
+    "description": "Error message title when leaving a community fails"
+  },
+  "error_leave_community_description": "你是這個社團唯一的社團教練。若要退出社團，請先將其他成員設為社團教練。",
+  "@error_leave_community_description": {
+    "description": "Error message description when leaving a community fails"
+  },
+  "error_close_community": "無法關閉社團",
+  "@error_close_community": {
+    "description": "Error message title when closing a community fails"
+  },
+  "error_close_community_description": "發生錯誤，請稍後再試。",
+  "@error_close_community_description": {
+    "description": "Error message description when closing a community fails"
+  },
+  "error_max_upload_reached": "已達上傳上限",
+  "@error_max_upload_reached": {
+    "description": "Error message when maximum upload limit is reached"
+  },
+  "error_max_upload_image_reached_description": "你已達到 {maxUploads} 張圖片的上傳上限，其他圖片將不會儲存。",
+  "@error_max_upload_image_reached_description": {
+    "description": "Error message description when maximum upload images limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_upload_videos_reached_description": "你已達到 {maxUploads} 部影片的上傳上限，其他影片將不會儲存。",
+  "@error_max_upload_videos_reached_description": {
+    "description": "Error message description when maximum upload videos limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_edit_post": "無法編輯貼文，請再試一次。",
+  "@error_edit_post": {
+    "description": "Error message when editing a post fails"
+  },
+  "error_create_post": "無法建立貼文，請再試一次。",
+  "@error_create_post": {
+    "description": "Error message when creating a post fails"
+  },
+  "error_post_ban_word_found": "你的貼文含有禁用字詞，因此未發佈。",
+  "@error_post_ban_word_found": {
+    "description": "Error message when post contains a banned word"
+  },
+  "error_post_link_not_allowed": "你的貼文含有不允許的連結，因此未發佈。",
+  "@error_post_link_not_allowed": {
+    "description": "Error message when post contains a disallowed link"
+  },
+  "error_max_poll_characters": "投票問題不能超過 {maxQuestionLength} 個字元。",
+  "@error_max_poll_characters": {
+    "description": "Error message when poll question exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_poll_option_characters": "投票選項不能超過 {maxQuestionLength} 個字元。",
+  "@error_max_poll_option_characters": {
+    "description": "Error message when poll option exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_create_poll": "無法建立投票，請再試一次。",
+  "@error_create_poll": {
+    "description": "Error message when creating a poll fails"
+  },
+  "error_poll_end_time_must_be_future": "投票結束時間必須在未來，請選擇有效的日期和時間。",
+  "@error_poll_end_time_must_be_future": {
+    "description": "Error message when user selects a poll end time that is in the past or current moment"
+  },
+  "error_message_too_long_title": "無法傳送訊息",
+  "@error_message_too_long_title": {
+    "description": "Title for error dialog when message exceeds character limit"
+  },
+  "error_message_too_long_description": "你的訊息太長，請縮短後再試一次。",
+  "@error_message_too_long_description": {
+    "description": "Description for error dialog when message exceeds character limit"
+  },
+  "user_profile_unknown_name": "未命名",
+  "@user_profile_unknown_name": {
+    "description": "Fallback display name for users with no display name"
+  },
+  "user_profile_deleted_name": "已刪除的使用者",
+  "@user_profile_deleted_name": {
+    "description": "Display name for deleted users"
+  },
+  "community_all_members": "所有成員",
+  "@community_all_members": {
+    "description": "Tab label for all members in community membership page"
+  },
+  "community_moderators": "教練",
+  "@community_moderators": {
+    "description": "Tab label for moderators in community membership page"
+  },
+  "community_search_member_hint": "搜尋成員",
+  "@community_search_member_hint": {
+    "description": "Hint text for member search field"
+  },
+  "community_promote_moderator": "設為社團教練",
+  "@community_promote_moderator": {
+    "description": "Action to promote a member to moderator role"
+  },
+  "community_demote_member": "移除教練身分",
+  "@community_demote_member": {
+    "description": "Action to demote a moderator to member role"
+  },
+  "community_remove_member": "移出社團",
+  "@community_remove_member": {
+    "description": "Action to remove a member from the community"
+  },
+  "user_report": "檢舉使用者",
+  "@user_report": {
+    "description": "Action to report a user"
+  },
+  "user_unreport": "取消檢舉使用者",
+  "@user_unreport": {
+    "description": "Action to unreport a user"
+  },
+  "feed_no_videos": "還沒有影片",
+  "@feed_no_videos": {
+    "description": "Empty state message when there are no videos in the feed"
+  },
+  "feed_no_photos": "還沒有相片",
+  "@feed_no_photos": {
+    "description": "Empty state message when there are no photos in the feed"
+  },
+  "feed_no_pinned_posts": "還沒有置頂貼文",
+  "@feed_no_pinned_posts": {
+    "description": "Empty state message when there are no pinned posts in the community"
+  },
+  "feed_no_posts": "還沒有貼文",
+  "@feed_no_posts": {
+    "description": "Empty state message when there are no posts in the community feed"
+  },
+  "member_add": "新增成員",
+  "@member_add": {
+    "description": "Button text and title for adding members"
+  },
+  "search_user_hint": "搜尋使用者",
+  "@search_user_hint": {
+    "description": "Hint text for searching users"
+  },
+  "profile_edit": "編輯資料",
+  "@profile_edit": {
+    "description": "Button text for editing user profile"
+  },
+  "profile_update_success": "已更新你的個人檔案！",
+  "@profile_update_success": {
+    "description": "Success message when profile is updated"
+  },
+  "profile_update_failed": "無法儲存你的個人檔案，請再試一次。",
+  "@profile_update_failed": {
+    "description": "Error message when profile update fails"
+  },
+  "community_post_permission": "發佈權限",
+  "@community_post_permission": {
+    "description": "Community post permissions setting option"
+  },
+  "community_story_comments": "限時動態留言",
+  "community_setting_close_label": "關閉社團",
+  "@community_setting_close_label": {
+    "description": "Label for close community setting"
+  },
+  "community_setting_close_description": "關閉社團會移除社團頁面，以及所有內容和留言。",
+  "@community_setting_close_description": {
+    "description": "Description for close community setting"
+  },
+  "community_post_permission_title_label": "誰可以在這個社團發佈貼文",
+  "@community_post_permission_title_label": {
+    "description": "label for post permissions page title"
+  },
+  "community_post_permission_description_label": "選擇誰可以提交貼文，以及貼文是否須經核准才會發佈。",
+  "@community_post_permission_description_label": {
+    "description": "label for post permissions page description"
+  },
+  "post_item_bottom_nonmember_label": "加入社團，即可與所有貼文互動",
+  "@post_item_bottom_nonmember_label": {
+    "description": "label for post item bottom text for non members"
+  },
+  "notification_turn_on_success": "已開啟通知",
+  "@notification_turn_on_success": {
+    "description": "success toast message for turning on notification"
+  },
+  "notification_turn_on_error": "無法開啟通知，請再試一次。",
+  "@notification_turn_on_error": {
+    "description": "error toast message for turning on notification"
+  },
+  "notification_turn_off_success": "已關閉通知",
+  "@notification_turn_off_success": {
+    "description": "success toast message for turning off notification"
+  },
+  "notification_turn_off_error": "無法關閉通知，請再試一次。",
+  "@notification_turn_off_error": {
+    "description": "error toast message for turning off notification"
+  },
+  "user_report_success": "已檢舉使用者。",
+  "@user_report_success": {
+    "description": "success toast message for reporting user"
+  },
+  "user_report_error": "無法檢舉使用者，請再試一次。",
+  "@user_report_error": {
+    "description": "error toast message for reporting user"
+  },
+  "user_unreport_success": "已取消檢舉使用者。",
+  "@user_unreport_success": {
+    "description": "success toast message for unreporting user"
+  },
+  "user_unreport_error": "無法取消檢舉使用者，請再試一次。",
+  "@user_unreport_error": {
+    "description": "error toast message for unreporting user"
+  },
+  "user_block_success": "已封鎖使用者。",
+  "@user_block_success": {
+    "description": "success toast message for blocking user"
+  },
+  "user_block_error": "無法封鎖使用者，請再試一次。",
+  "@user_block_error": {
+    "description": "error toast message for blocking user"
+  },
+  "user_unblock_success": "已解除封鎖使用者。",
+  "@user_unblock_success": {
+    "description": "success toast message for unblocking user"
+  },
+  "user_unblock_error": "無法解除封鎖使用者，請再試一次。",
+  "@user_unblock_error": {
+    "description": "error toast message for unblocking user"
+  },
+  "search_no_members_found": "找不到成員",
+  "@search_no_members_found": {
+    "description": "Message displayed when no members are found in search"
+  },
+  "moderator_promotion_title": "設為群組教練",
+  "@moderator_promotion_title": {
+    "description": "Title for moderator promotion confirmation dialog"
+  },
+  "moderator_promotion_description": "確定要將這位成員設為群組教練嗎？對方將可以使用所有群組教練功能。",
+  "@moderator_promotion_description": {
+    "description": "Description for moderator promotion confirmation dialog"
+  },
+  "moderator_promote_button": "設為教練",
+  "@moderator_promote_button": {
+    "description": "Button text for promoting to moderator"
+  },
+  "moderator_demotion_title": "移除教練身分",
+  "@moderator_demotion_title": {
+    "description": "Title for moderator demotion confirmation dialog"
+  },
+  "moderator_demotion_description": "確定要移除這位群組教練的教練身分嗎？對方將無法再使用群組教練功能。",
+  "@moderator_demotion_description": {
+    "description": "Description for moderator demotion confirmation dialog"
+  },
+  "moderator_demote_button": "移除",
+  "@moderator_demote_button": {
+    "description": "Button text for demoting moderator"
+  },
+  "member_removal_confirm_title": "確認移除",
+  "@member_removal_confirm_title": {
+    "description": "Title for member removal confirmation dialog"
+  },
+  "member_removal_confirm_description": "確定要將這位成員移出群組嗎？對方會知道自己已被移除。",
+  "@member_removal_confirm_description": {
+    "description": "Description for member removal confirmation dialog"
+  },
+  "member_remove_button": "移除",
+  "@member_remove_button": {
+    "description": "Button text for removing member"
+  },
+  "user_ban_confirm_title": "確認停權",
+  "@user_ban_confirm_title": {
+    "description": "Title for user ban confirmation dialog"
+  },
+  "user_ban_confirm_description": "確定要將這位使用者停權嗎？對方會被移出群組，且在解除停權前無法找到或重新加入這個群組。",
+  "@user_ban_confirm_description": {
+    "description": "Description for user ban confirmation dialog"
+  },
+  "user_ban_button": "停權",
+  "@user_ban_button": {
+    "description": "Button text for banning user"
+  },
+  "member_add_success": "已將成員加入這個社團。",
+  "@member_add_success": {
+    "description": "Success message when adding member to community"
+  },
+  "member_add_error": "無法新增成員，請再試一次。",
+  "@member_add_error": {
+    "description": "Error message when adding member fails"
+  },
+  "moderator_promote_success": "已設為社團教練。",
+  "@moderator_promote_success": {
+    "description": "Success message when promoting member to moderator"
+  },
+  "moderator_promote_error": "無法將成員設為社團教練，請再試一次。",
+  "@moderator_promote_error": {
+    "description": "Error message when promoting member fails"
+  },
+  "moderator_demote_success": "已移除教練身分。",
+  "@moderator_demote_success": {
+    "description": "Success message when demoting moderator to member"
+  },
+  "moderator_demote_error": "無法移除教練身分，請再試一次。",
+  "@moderator_demote_error": {
+    "description": "Error message when demoting moderator fails"
+  },
+  "member_remove_success": "已將成員移出這個社團。",
+  "@member_remove_success": {
+    "description": "Success message when removing member from community"
+  },
+  "member_remove_error": "無法移除成員，請再試一次。",
+  "@member_remove_error": {
+    "description": "Error message when removing member fails"
+  },
+  "user_follow_success": "已追蹤使用者。",
+  "@user_follow_success": {
+    "description": "Success message when following user"
+  },
+  "user_follow_error": "糟糕，發生錯誤。",
+  "@user_follow_error": {
+    "description": "Error message when following user fails"
+  },
+  "user_unfollow_success": "已取消追蹤使用者。",
+  "@user_unfollow_success": {
+    "description": "Success message when unfollowing user"
+  },
+  "user_unfollow_error": "糟糕，發生錯誤。",
+  "@user_unfollow_error": {
+    "description": "Error message when unfollowing user fails"
+  },
+  "post_target_selection_title": "發佈到",
+  "@post_target_selection_title": {
+    "description": "Title for post target selection page"
+  },
+  "user_feed_blocked_title": "你已封鎖這位使用者",
+  "@user_feed_blocked_title": {
+    "description": "Title for blocked user feed empty state"
+  },
+  "user_feed_blocked_description": "解除封鎖即可查看對方的貼文。",
+  "@user_feed_blocked_description": {
+    "description": "Description for blocked user feed empty state"
+  },
+  "user_feed_private_title": "這是私人帳號",
+  "@user_feed_private_title": {
+    "description": "Title for private user feed empty state"
+  },
+  "user_feed_private_description": "追蹤這位使用者，即可查看對方的貼文。",
+  "@user_feed_private_description": {
+    "description": "Description for private user feed empty state"
+  },
+  "timestamp_just_now": "剛剛",
+  "@timestamp_just_now": {
+    "description": "Timestamp text for content posted just now in social feeds"
+  },
+  "timestamp_now": "現在",
+  "@timestamp_now": {
+    "description": "Timestamp text for content posted just now in chat"
+  },
+  "chat_notification_turn_on": "開啟通知",
+  "@chat_notification_turn_on": {
+    "description": "Text for turning on chat notifications"
+  },
+  "chat_notification_turn_off": "關閉通知",
+  "@chat_notification_turn_off": {
+    "description": "Text for turning off chat notifications"
+  },
+  "chat_block_user_title": "要封鎖使用者嗎？",
+  "@chat_block_user_title": {
+    "description": "Title for blocking user confirmation dialog in chat"
+  },
+  "chat_block_user_description": "{displayName} 將無法傳送訊息給你，也不會收到被封鎖的通知。",
+  "@chat_block_user_description": {
+    "description": "Description for blocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_unblock_user_title": "要解除封鎖使用者嗎？",
+  "@chat_unblock_user_title": {
+    "description": "Title for unblocking user confirmation dialog in chat"
+  },
+  "chat_unblock_user_description": "{displayName} 將可以傳送訊息給你，也不會收到被解除封鎖的通知。",
+  "@chat_unblock_user_description": {
+    "description": "Description for unblocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_message_photo": "相片",
+  "@chat_message_photo": {
+    "description": "Text shown for photo messages in chat notifications"
+  },
+  "chat_message_video": "影片",
+  "@chat_message_video": {
+    "description": "Text shown for video messages in chat notifications"
+  },
+  "user_follow_request_new": "新的追蹤要求",
+  "@user_follow_request_new": {
+    "description": "Text for new follow requests notification"
+  },
+  "user_follow_request_approval": "有 {count} 個追蹤要求等待你核准",
+  "@user_follow_request_approval": {
+    "description": "Text showing number of requests needing approval",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unfollow": "取消追蹤",
+  "@user_unfollow": {
+    "description": "Button text for unfollowing a user"
+  },
+  "user_follow_unable_title": "無法追蹤這位使用者",
+  "@user_follow_unable_title": {
+    "description": "Title for dialog when unable to follow user"
+  },
+  "user_follow_unable_description": "糟糕！發生錯誤，請稍後再試。",
+  "@user_follow_unable_description": {
+    "description": "Description for dialog when unable to follow user"
+  },
+  "user_follow": "追蹤",
+  "@user_follow": {
+    "description": "Button text for following a user"
+  },
+  "user_follow_cancel": "取消要求",
+  "@user_follow_cancel": {
+    "description": "Button text for canceling follow request"
+  },
+  "user_following": "追蹤中",
+  "@user_following": {
+    "description": "Button text showing user is being followed"
+  },
+  "user_block_confirm_title": "要封鎖使用者嗎？",
+  "@user_block_confirm_title": {
+    "description": "Title for blocking user confirmation dialog"
+  },
+  "user_block_confirm_description": "{displayName} 將無法看到你建立的貼文和留言，也不會收到被封鎖的通知。",
+  "@user_block_confirm_description": {
+    "description": "Description for blocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_block_confirm_button": "封鎖",
+  "@user_block_confirm_button": {
+    "description": "Button text for confirming block action"
+  },
+  "user_unblock_confirm_title": "要解除封鎖使用者嗎？",
+  "@user_unblock_confirm_title": {
+    "description": "Title for unblocking user confirmation dialog"
+  },
+  "user_unblock_confirm_description": "{displayName} 將可以看到你建立的貼文和留言，也不會收到被解除封鎖的通知。",
+  "@user_unblock_confirm_description": {
+    "description": "Description for unblocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unblock_confirm_button": "解除封鎖",
+  "@user_unblock_confirm_button": {
+    "description": "Button text for confirming unblock action"
+  },
+  "user_unfollow_confirm_title": "要取消追蹤這位使用者嗎？",
+  "@user_unfollow_confirm_title": {
+    "description": "Title for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_description": "如果改變心意，你必須重新提出追蹤要求。",
+  "@user_unfollow_confirm_description": {
+    "description": "Description for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_button": "取消追蹤",
+  "@user_unfollow_confirm_button": {
+    "description": "Button text for confirming unfollow action"
+  },
+  "category_default_title": "類別",
+  "@category_default_title": {
+    "description": "Default title for category page when category name is not available"
+  },
+  "community_empty_state": "還沒有社團",
+  "@community_empty_state": {
+    "description": "Empty state message when there are no communities in the category"
+  },
+  "community_pending_requests_title": "待處理的請求",
+  "@community_pending_requests_title": {
+    "description": "Title for the pending requests page"
+  },
+  "community_pending_requests_empty_title": "沒有待處理的請求",
+  "@community_pending_requests_empty_title": {
+    "description": "Title for empty state when no pending requests are available"
+  },
+  "community_pending_requests_empty_description": "在社團設定中開啟貼文審核或加入審核，即可管理請求。",
+  "@community_pending_requests_empty_description": {
+    "description": "Description for empty state when no pending requests are available"
+  },
+  "community_join_requests_coming_soon": "加入請求功能即將推出",
+  "@community_join_requests_coming_soon": {
+    "description": "Placeholder text for join requests feature that is not yet implemented"
+  },
+  "community_pending_posts_warning": "拒絕待審核的貼文，會將該貼文從社團永久刪除。",
+  "@community_pending_posts_warning": {
+    "description": "Warning message for moderators about declining pending posts"
+  },
+  "community_pending_posts_empty": "沒有待審核的貼文",
+  "@community_pending_posts_empty": {
+    "description": "Empty state message when there are no pending posts"
+  },
+  "community_pending_post_accept": "核准",
+  "@community_pending_post_accept": {
+    "description": "Button text for accepting a pending post"
+  },
+  "community_pending_post_decline": "拒絕",
+  "@community_pending_post_decline": {
+    "description": "Button text for declining a pending post"
+  },
+  "community_pending_post_delete_success": "已刪除貼文。",
+  "@community_pending_post_delete_success": {
+    "description": "Success message when pending post is deleted"
+  },
+  "community_pending_post_delete_error": "無法刪除貼文，請再試一次。",
+  "@community_pending_post_delete_error": {
+    "description": "Error message when deleting pending post fails"
+  },
+  "community_pending_post_approve_success": "已核准貼文。",
+  "@community_pending_post_approve_success": {
+    "description": "Success message when pending post is approved"
+  },
+  "community_pending_post_approve_error": "無法核准貼文，另一位社團教練已審核過這則貼文。",
+  "@community_pending_post_approve_error": {
+    "description": "Error message when approving pending post fails"
+  },
+  "community_pending_post_decline_success": "已拒絕貼文。",
+  "@community_pending_post_decline_success": {
+    "description": "Success message when pending post is declined"
+  },
+  "community_pending_post_decline_error": "無法拒絕貼文，另一位社團教練已審核過這則貼文。",
+  "@community_pending_post_decline_error": {
+    "description": "Error message when declining pending post fails"
+  },
+  "poll_option_hint": "選項 {optionNumber}",
+  "@poll_option_hint": {
+    "description": "Hint text for poll option input field",
+    "placeholders": {
+      "optionNumber": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_add_option": "新增選項",
+  "@poll_add_option": {
+    "description": "Button text for adding a new poll option"
+  },
+  "poll_multiple_selection_title": "複選",
+  "@poll_multiple_selection_title": {
+    "description": "Title for multiple selection toggle"
+  },
+  "poll_multiple_selection_description": "讓參與者可以選擇多個選項。",
+  "@poll_multiple_selection_description": {
+    "description": "Description for multiple selection toggle"
+  },
+  "poll_ends_on": "結束時間：{endDate}",
+  "@poll_ends_on": {
+    "description": "Text showing when poll ends with formatted date",
+    "placeholders": {
+      "endDate": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_ends_on_label": "結束時間",
+  "@poll_ends_on_label": {
+    "description": "Label for poll end date"
+  },
+  "poll_select_date": "選擇日期",
+  "@poll_select_date": {
+    "description": "Placeholder text for date picker"
+  },
+  "poll_select_time": "選擇時間",
+  "@poll_select_time": {
+    "description": "Placeholder text for time picker"
+  },
+  "poll_duration_days": "{days, plural, =1{1 天} other{{days} 天}}",
+  "@poll_duration_days": {
+    "description": "Poll duration options with proper pluralization",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_time_hour": "時",
+  "@poll_time_hour": {
+    "description": "Label for hour in time picker"
+  },
+  "poll_time_minute": "分",
+  "@poll_time_minute": {
+    "description": "Label for minute in time picker"
+  },
+  "profile_edit_display_name": "顯示名稱",
+  "@profile_edit_display_name": {
+    "description": "Label for display name field in edit profile"
+  },
+  "profile_edit_about": "關於",
+  "@profile_edit_about": {
+    "description": "Label for about field in edit profile"
+  },
+  "profile_edit_unsupported_image_title": "不支援的圖片格式",
+  "@profile_edit_unsupported_image_title": {
+    "description": "Title for unsupported image type dialog"
+  },
+  "profile_edit_unsupported_image_description": "請上傳 PNG 或 JPG 圖片。",
+  "@profile_edit_unsupported_image_description": {
+    "description": "Description for unsupported image type dialog"
+  },
+  "profile_edit_inappropriate_image_title": "不當圖片",
+  "@profile_edit_inappropriate_image_title": {
+    "description": "Title for inappropriate image dialog"
+  },
+  "profile_edit_inappropriate_image_description": "請選擇其他圖片上傳。",
+  "@profile_edit_inappropriate_image_description": {
+    "description": "Description for inappropriate image dialog"
+  },
+  "profile_edit_unsaved_changes_title": "尚未儲存變更",
+  "@profile_edit_unsaved_changes_title": {
+    "description": "Title for unsaved changes confirmation dialog"
+  },
+  "profile_edit_unsaved_changes_description": "確定要捨棄變更嗎？離開這個頁面後，變更將會遺失。",
+  "@profile_edit_unsaved_changes_description": {
+    "description": "Description for unsaved changes confirmation dialog"
+  },
+  "chat_title": "聊天",
+  "@chat_title": {
+    "description": "Title for chat home page"
+  },
+  "chat_tab_all": "全部",
+  "@chat_tab_all": {
+    "description": "Tab label for all chats"
+  },
+  "chat_tab_direct": "私訊",
+  "@chat_tab_direct": {
+    "description": "Tab label for direct chats"
+  },
+  "chat_tab_groups": "群組",
+  "@chat_tab_groups": {
+    "description": "Tab label for group chats"
+  },
+  "chat_waiting_for_network": "正在等待網路連線…",
+  "@chat_waiting_for_network": {
+    "description": "Message shown when waiting for network connection"
+  },
+  "chat_direct_chat": "一對一聊天",
+  "@chat_direct_chat": {
+    "description": "Menu option for creating direct chat"
+  },
+  "chat_group_chat": "群組聊天",
+  "@chat_group_chat": {
+    "description": "Menu option for creating group chat"
+  },
+  "chat_archived": "已封存",
+  "@chat_archived": {
+    "description": "Menu option for archived chats"
+  },
+  "message_editing_message": "正在編輯訊息",
+  "@message_editing_message": {
+    "description": "Text shown when editing a message"
+  },
+  "message_replying_yourself": "自己",
+  "@message_replying_yourself": {
+    "description": "Text shown when replying to your own message"
+  },
+  "message_replied_message": "原始訊息",
+  "@message_replied_message": {
+    "description": "Title for replied message display"
+  },
+  "message_replying_to": "回覆 {displayName}",
+  "@message_replying_to": {
+    "description": "Text shown when replying to a message",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "message_media": "相片和影片",
+  "@message_media": {
+    "description": "Label for media button in message composer"
+  },
+  "chat_loading": "正在載入聊天…",
+  "@chat_loading": {
+    "description": "Loading message shown when chat is being initialized"
+  },
+  "chat_blocked_message": "你無法傳送訊息給這位使用者。",
+  "@chat_blocked_message": {
+    "description": "Message shown when user is blocked and cannot send messages"
+  },
+  "chat_notifications_disabled": "你已關閉這個聊天的通知",
+  "@chat_notifications_disabled": {
+    "description": "Message shown when chat notifications are disabled"
+  },
+  "chat_archive": "封存",
+  "@chat_archive": {
+    "description": "Action text for archiving a chat"
+  },
+  "chat_unarchive": "取消封存",
+  "@chat_unarchive": {
+    "description": "Action text for unarchiving a chat"
+  },
+  "chat_message_deleted": "這則訊息已刪除",
+  "@chat_message_deleted": {
+    "description": "Preview text for deleted messages"
+  },
+  "chat_message_no_preview": "這種訊息類型無法預覽",
+  "@chat_message_no_preview": {
+    "description": "Preview text for unsupported message types"
+  },
+  "chat_no_message_yet": "還沒有訊息",
+  "@chat_no_message_yet": {
+    "description": "Preview text when there are no messages in the chat"
+  },
+  "general_search_hint": "搜尋",
+  "@general_search_hint": {
+    "description": "Hint text for search input fields"
+  },
+  "chat_archived_empty_title": "沒有已封存的聊天",
+  "@chat_archived_empty_title": {
+    "description": "Empty state title for archived chats list"
+  },
+  "chat_archived_title": "已封存的聊天",
+  "@chat_archived_title": {
+    "description": "Title for archived chats page"
+  },
+  "toast_chat_archived": "已封存聊天。",
+  "@toast_chat_archived": {
+    "description": "Toast message when chat is archived successfully"
+  },
+  "toast_chat_unarchived": "已取消封存聊天。",
+  "@toast_chat_unarchived": {
+    "description": "Toast message when chat is unarchived successfully"
+  },
+  "toast_chat_archive_error": "無法封存聊天，請再試一次。",
+  "@toast_chat_archive_error": {
+    "description": "Toast message when chat archive fails"
+  },
+  "toast_chat_unarchive_error": "無法取消封存聊天，請再試一次。",
+  "@toast_chat_unarchive_error": {
+    "description": "Toast message when chat unarchive fails"
+  },
+  "chat_archive_limit_title": "封存的聊天太多",
+  "@chat_archive_limit_title": {
+    "description": "Dialog title when archive limit is reached"
+  },
+  "chat_archive_limit_message": "你最多只能封存 100 個聊天。",
+  "@chat_archive_limit_message": {
+    "description": "Dialog message when archive limit is reached"
+  },
+  "chat_empty_title": "還沒有對話",
+  "@chat_empty_title": {
+    "description": "Empty state title for chat list"
+  },
+  "chat_empty_description": "建立聊天，開始對話吧。",
+  "@chat_empty_description": {
+    "description": "Empty state description for chat list"
+  },
+  "chat_create_new": "建立新聊天",
+  "@chat_create_new": {
+    "description": "Button text to create a new chat"
+  },
+  "chat_group_profile_title": "群組資料",
+  "@chat_group_profile_title": {
+    "description": "Title for group profile page"
+  },
+  "chat_group_profile_error": "無法載入資料",
+  "@chat_group_profile_error": {
+    "description": "Error message when group profile fails to load"
+  },
+  "chat_group_name_hint": "輸入群組名稱",
+  "@chat_group_name_hint": {
+    "description": "Hint text for group name input field"
+  },
+  "chat_group_name_placeholder": "為你的群組命名",
+  "@chat_group_name_placeholder": {
+    "description": "Placeholder text for group name input"
+  },
+  "chat_member_permissions_title": "成員權限",
+  "@chat_member_permissions_title": {
+    "description": "Title for member permissions page"
+  },
+  "chat_member_label": "成員",
+  "@chat_member_label": {
+    "description": "Label for member section"
+  },
+  "chat_select_member_error": "請至少選擇一位使用者",
+  "@chat_select_member_error": {
+    "description": "Error message when no user is selected"
+  },
+  "message_report_details_hint": "提供更多關於這個問題的詳細資訊",
+  "@message_report_details_hint": {
+    "description": "Hint text for message report details input"
+  },
+  "chat_search_tab_chats": "聊天",
+  "@chat_search_tab_chats": {
+    "description": "Tab title for chats in search page"
+  },
+  "chat_search_tab_messages": "訊息",
+  "@chat_search_tab_messages": {
+    "description": "Tab title for messages in search page"
+  },
+  "search_minimum_chars": "請至少輸入 3 個字元\n開始搜尋",
+  "@search_minimum_chars": {
+    "description": "Hint text shown when search query is too short"
+  },
+  "permission_camera_title": "允許存取你的相機",
+  "@permission_camera_title": {
+    "description": "Title for camera permission dialog"
+  },
+  "permission_camera_detail": "這樣 App 就能用裝置的相機拍照和錄影。",
+  "@permission_camera_detail": {
+    "description": "Detail text for camera permission dialog"
+  },
+  "permission_microphone_title": "允許存取你的麥克風",
+  "@permission_microphone_title": {
+    "description": "Title for microphone permission dialog"
+  },
+  "permission_microphone_detail": "這樣 App 就能用裝置的麥克風為影片錄音。",
+  "@permission_microphone_detail": {
+    "description": "Detail text for microphone permission dialog"
+  },
+  "permission_open_settings": "開啟設定",
+  "@permission_open_settings": {
+    "description": "Button text to open app settings"
+  },
+  "general_copy": "複製",
+  "@general_copy": {
+    "description": "Label for copy action in menus"
+  },
+  "message_report": "檢舉",
+  "@message_report": {
+    "description": "Label for report message button"
+  },
+  "message_unreport": "取消檢舉",
+  "@message_unreport": {
+    "description": "Label for unreport message button"
+  },
+  "toast_message_copied": "已複製。",
+  "@toast_message_copied": {
+    "description": "Toast message when message text is copied"
+  },
+  "toast_message_reported": "已檢舉訊息。",
+  "@toast_message_reported": {
+    "description": "Toast message when message is successfully reported"
+  },
+  "toast_message_unreported": "已取消檢舉訊息。",
+  "@toast_message_unreported": {
+    "description": "Toast message when message is successfully unreported"
+  },
+  "toast_message_report_error": "無法檢舉訊息，請再試一次。",
+  "@toast_message_report_error": {
+    "description": "Toast message when reporting message fails"
+  },
+  "toast_message_unreport_error": "無法取消檢舉訊息，請再試一次。",
+  "@toast_message_unreport_error": {
+    "description": "Toast message when unreporting message fails"
+  },
+  "toast_message_delete_error": "無法刪除訊息。",
+  "@toast_message_delete_error": {
+    "description": "Toast message when deleting message fails"
+  },
+  "toast_permission_denied": "權限遭拒。",
+  "@toast_permission_denied": {
+    "description": "Toast message when permission is denied"
+  },
+  "toast_photo_saved": "已儲存相片。",
+  "@toast_photo_saved": {
+    "description": "Toast message when photo is successfully saved"
+  },
+  "toast_photo_save_error": "無法儲存圖片。",
+  "@toast_photo_save_error": {
+    "description": "Toast message when saving image fails"
+  },
+  "toast_video_saved": "已儲存影片。",
+  "@toast_video_saved": {
+    "description": "Toast message when video is successfully saved"
+  },
+  "toast_video_save_error": "無法儲存影片。",
+  "@toast_video_save_error": {
+    "description": "Toast message when saving video fails"
+  },
+  "message_delete_title": "要刪除這則訊息嗎？",
+  "@message_delete_title": {
+    "description": "Title for delete message confirmation dialog"
+  },
+  "message_delete_description": "這則訊息也會從其他人的裝置上移除。",
+  "@message_delete_description": {
+    "description": "Description for delete message confirmation dialog"
+  },
+  "chat_create_success": "已建立群組聊天。",
+  "@chat_create_success": {
+    "description": "Toast message when group chat is created successfully"
+  },
+  "chat_create_error": "無法建立群組",
+  "@chat_create_error": {
+    "description": "Error message when group creation fails"
+  },
+  "chat_create_error_retry": "無法建立群組聊天，請再試一次。",
+  "@chat_create_error_retry": {
+    "description": "Toast error message prompting user to retry group creation"
+  },
+  "chat_create_title": "新群組聊天",
+  "@chat_create_title": {
+    "description": "AppBar title for create group page"
+  },
+  "chat_create_button": "建立",
+  "@chat_create_button": {
+    "description": "Button text to create a new group chat"
+  },
+  "chat_group_name_label": "群組聊天名稱",
+  "@chat_group_name_label": {
+    "description": "Label for group name input field"
+  },
+  "chat_group_name_optional": "（選填）",
+  "@chat_group_name_optional": {
+    "description": "Text indicating group name is optional"
+  },
+  "chat_group_name_required": "（必填）",
+  "@chat_group_name_required": {
+    "description": "Text indicating group name is required"
+  },
+  "chat_privacy_public": "公開",
+  "@chat_privacy_public": {
+    "description": "Label for public privacy option"
+  },
+  "chat_privacy_public_desc": "任何人都能透過搜尋找到這個群組並加入對話。",
+  "@chat_privacy_public_desc": {
+    "description": "Description for public group privacy setting"
+  },
+  "chat_privacy_private": "私人",
+  "@chat_privacy_private": {
+    "description": "Label for private privacy option"
+  },
+  "chat_privacy_private_desc": "群組聊天不會出現在搜尋結果中，只有受群組教練邀請才能加入。",
+  "@chat_privacy_private_desc": {
+    "description": "Description for private group privacy setting"
+  },
+  "chat_privacy_warning": "請為群組選擇正確的可見度，之後將無法變更。",
+  "@chat_privacy_warning": {
+    "description": "Warning message about privacy setting being permanent"
+  },
+  "chat_select_member_title": "新群組聊天",
+  "@chat_select_member_title": {
+    "description": "AppBar title for select member page when creating group"
+  },
+  "general_next": "下一步",
+  "@general_next": {
+    "description": "Button text to proceed to next step"
+  },
+  "settings_group_settings": "群組設定",
+  "@settings_group_settings": {
+    "description": "AppBar title fallback for group settings page"
+  },
+  "settings_group_settings_section": "群組設定",
+  "@settings_group_settings_section": {
+    "description": "Section title for group settings"
+  },
+  "settings_group_profile": "群組資料",
+  "@settings_group_profile": {
+    "description": "Menu item for group profile settings"
+  },
+  "settings_group_notifications": "群組通知",
+  "@settings_group_notifications": {
+    "description": "Menu item for group notification settings"
+  },
+  "settings_member_permissions": "成員權限",
+  "@settings_member_permissions": {
+    "description": "Menu item for member permission settings"
+  },
+  "settings_all_members": "所有成員",
+  "@settings_all_members": {
+    "description": "Menu item for viewing all members"
+  },
+  "settings_banned_users": "已停權的使用者",
+  "@settings_banned_users": {
+    "description": "Menu item for viewing banned users"
+  },
+  "banned_users_empty_state": "這裡還沒有任何內容",
+  "@banned_users_empty_state": {
+    "description": "Empty state message when no users are banned"
+  },
+  "user_unban_confirm_title": "確認解除停權",
+  "@user_unban_confirm_title": {
+    "description": "Title for unban user confirmation dialog"
+  },
+  "user_unban_confirm_description": "確定要解除這位使用者的停權嗎？對方將可以重新加入群組。",
+  "@user_unban_confirm_description": {
+    "description": "Description for unban user confirmation dialog"
+  },
+  "user_unban_button": "解除停權",
+  "@user_unban_button": {
+    "description": "Button text for unban action"
+  },
+  "toast_user_unbanned": "已解除使用者停權。",
+  "@toast_user_unbanned": {
+    "description": "Toast message shown when a user is successfully unbanned"
+  },
+  "toast_user_unban_error": "無法解除使用者停權，請再試一次。",
+  "@toast_user_unban_error": {
+    "description": "Toast message shown when unbanning a user fails"
+  },
+  "settings_your_preferences": "你的偏好設定",
+  "@settings_your_preferences": {
+    "description": "Section title for user's personal preferences"
+  },
+  "general_notifications_lowercase": "通知",
+  "@general_notifications_lowercase": {
+    "description": "Lowercase notifications label"
+  },
+  "chat_leave_group": "退出群組",
+  "@chat_leave_group": {
+    "description": "Button text to leave a group"
+  },
+  "chat_leave_group_title": "退出群組",
+  "@chat_leave_group_title": {
+    "description": "Dialog title for leaving a group"
+  },
+  "chat_leave_group_confirm": "退出這個群組後，你將無法再看到新動態，也無法參與這個群組。",
+  "@chat_leave_group_confirm": {
+    "description": "Confirmation message for leaving a group"
+  },
+  "chat_leave_group_last_mod_title": "你是最後一位群組教練",
+  "@chat_leave_group_last_mod_title": {
+    "description": "Dialog title when user is the last moderator"
+  },
+  "chat_leave_group_last_mod_message": "退出前，你必須先將另一位成員設為群組教練。",
+  "@chat_leave_group_last_mod_message": {
+    "description": "Message explaining moderator promotion requirement"
+  },
+  "chat_promote_member": "指派群組教練",
+  "@chat_promote_member": {
+    "description": "Button text to promote a member to moderator"
+  },
+  "notification_default_mode": "預設模式",
+  "@notification_default_mode": {
+    "description": "Label for default notification mode"
+  },
+  "notification_default_mode_desc": "這個群組的成員預設會收到通知，但可以自行關閉。",
+  "@notification_default_mode_desc": {
+    "description": "Description for default notification mode"
+  },
+  "notification_silent_mode": "靜音模式",
+  "@notification_silent_mode": {
+    "description": "Label for silent notification mode"
+  },
+  "notification_silent_mode_desc": "這個群組的所有人都不會收到通知，成員也無法開啟通知。",
+  "@notification_silent_mode_desc": {
+    "description": "Description for silent notification mode"
+  },
+  "notification_subscribe_mode": "訂閱模式",
+  "@notification_subscribe_mode": {
+    "description": "Label for subscribe notification mode"
+  },
+  "notification_subscribe_mode_desc": "所有成員都可以接收通知，但需要自行開啟。每位成員的通知預設為關閉。",
+  "@notification_subscribe_mode_desc": {
+    "description": "Description for subscribe notification mode"
+  },
+  "notification_preference_title": "通知偏好設定",
+  "@notification_preference_title": {
+    "description": "Title for notification preference page"
+  },
+  "notification_allow_notifications": "允許通知",
+  "@notification_allow_notifications": {
+    "description": "Label for allow notifications toggle"
+  },
+  "notification_allow_notifications_desc": "開啟後，你可以收到這個群組的推播通知。",
+  "@notification_allow_notifications_desc": {
+    "description": "Description for allow notifications toggle"
+  },
+  "notification_disabled_by_moderator": "群組教練已關閉群組通知。",
+  "@notification_disabled_by_moderator": {
+    "description": "Message shown when notifications are disabled by moderator"
+  },
+  "notification_enabled_toast": "已開啟通知",
+  "@notification_enabled_toast": {
+    "description": "Toast message when notifications are enabled"
+  },
+  "notification_disabled_toast": "已關閉通知",
+  "@notification_disabled_toast": {
+    "description": "Toast message when notifications are disabled"
+  },
+  "settings_messaging": "傳送訊息",
+  "@settings_messaging": {
+    "description": "Section title for messaging permissions"
+  },
+  "settings_everyone_desc": "所有成員都能直接發佈貼文，不需審核。社團教練可以事後移除貼文。",
+  "@settings_everyone_desc": {
+    "description": "Description for everyone messaging permission"
+  },
+  "settings_everyone_with_approval": "所有人：貼文須經核准",
+  "@settings_everyone_with_approval": {
+    "description": "Label for everyone  with approval permission option"
+  },
+  "settings_everyone_with_approval_desc": "所有成員都能提交貼文，但須經社團教練核准，社群才看得到。",
+  "@settings_everyone_with_approval_desc": {
+    "description": "Description for everyone with approval messaging permission"
+  },
+  "settings_only_moderators_desc": "只有社團教練可以發佈貼文。成員可以留言和回應。",
+  "@settings_only_moderators_desc": {
+    "description": "Description for moderators-only messaging permission"
+  },
+  "toast_group_chat_left": "已退出群組聊天。",
+  "@toast_group_chat_left": {
+    "description": "Success toast when leaving a group"
+  },
+  "toast_group_chat_left_error": "無法退出群組聊天，請再試一次。",
+  "@toast_group_chat_left_error": {
+    "description": "Error toast when failing to leave a group"
+  },
+  "toast_group_profile_updated": "已更新群組資料。",
+  "@toast_group_profile_updated": {
+    "description": "Success toast when group profile is updated"
+  },
+  "toast_group_profile_error": "無法更新群組資料，請再試一次。",
+  "@toast_group_profile_error": {
+    "description": "Error toast when failing to update group profile"
+  },
+  "toast_group_notification_updated": "已更新群組通知。",
+  "@toast_group_notification_updated": {
+    "description": "Success toast when group notifications are updated"
+  },
+  "toast_group_notification_error": "無法更新群組通知，請再試一次。",
+  "@toast_group_notification_error": {
+    "description": "Error toast when failing to update group notifications"
+  },
+  "toast_member_permissions_updated": "已更新成員權限。",
+  "@toast_member_permissions_updated": {
+    "description": "Success toast when member permissions are updated"
+  },
+  "toast_member_permissions_error": "無法更新成員權限，請再試一次。",
+  "@toast_member_permissions_error": {
+    "description": "Error toast when failing to update member permissions"
+  },
+  "toast_member_list_updated": "已更新成員名單。",
+  "@toast_member_list_updated": {
+    "description": "Success toast when member list is updated"
+  },
+  "toast_member_list_error": "無法更新成員名單，請再試一次。",
+  "@toast_member_list_error": {
+    "description": "Error toast when failing to update member list"
+  },
+  "toast_banned_users_updated": "已更新停權名單。",
+  "@toast_banned_users_updated": {
+    "description": "Success toast when banned users list is updated"
+  },
+  "toast_banned_users_error": "無法更新停權名單，請再試一次。",
+  "@toast_banned_users_error": {
+    "description": "Error toast when failing to update banned users"
+  },
+  "toast_members_added": "已新增成員",
+  "@toast_members_added": {
+    "description": "Success toast when multiple members are added"
+  },
+  "toast_member_added": "已新增成員。",
+  "@toast_member_added": {
+    "description": "Success toast when a single member is added"
+  },
+  "toast_members_add_error": "無法新增成員，請再試一次。",
+  "@toast_members_add_error": {
+    "description": "Error toast when failing to add multiple members"
+  },
+  "toast_member_add_error": "無法新增成員，請再試一次。",
+  "@toast_member_add_error": {
+    "description": "Error toast when failing to add a single member"
+  },
+  "toast_member_removed": "已移除成員。",
+  "@toast_member_removed": {
+    "description": "Success toast when a member is removed"
+  },
+  "toast_member_remove_error": "無法移除成員，請再試一次。",
+  "@toast_member_remove_error": {
+    "description": "Error toast when failing to remove a member"
+  },
+  "toast_member_promoted": "已設為群組教練。",
+  "@toast_member_promoted": {
+    "description": "Success toast when a member is promoted to moderator"
+  },
+  "toast_member_promote_error": "無法將成員設為群組教練，請再試一次。",
+  "@toast_member_promote_error": {
+    "description": "Error toast when failing to promote a member"
+  },
+  "toast_member_demoted": "已移除教練身分。",
+  "@toast_member_demoted": {
+    "description": "Success toast when a moderator is demoted"
+  },
+  "toast_member_demote_error": "無法移除教練身分，請再試一次。",
+  "@toast_member_demote_error": {
+    "description": "Error toast when failing to demote a member"
+  },
+  "toast_user_banned": "已將使用者停權。",
+  "@toast_user_banned": {
+    "description": "Success toast when a user is banned"
+  },
+  "toast_user_ban_error": "無法將使用者停權，請再試一次。",
+  "@toast_user_ban_error": {
+    "description": "Error toast when failing to ban a user"
+  },
+  "toast_user_reported": "已檢舉使用者。",
+  "@toast_user_reported": {
+    "description": "Success toast when a user is reported"
+  },
+  "toast_user_unreported": "已取消檢舉使用者。",
+  "@toast_user_unreported": {
+    "description": "Success toast when a user report is removed"
+  },
+  "toast_user_report_error": "無法檢舉或取消檢舉使用者，請再試一次。",
+  "@toast_user_report_error": {
+    "description": "Error toast when failing to report or unreport a user"
+  },
+  "toast_user_muted": "已將使用者禁言。",
+  "@toast_user_muted": {
+    "description": "Success toast when a user is muted"
+  },
+  "toast_user_mute_error": "無法將使用者禁言，請再試一次。",
+  "@toast_user_mute_error": {
+    "description": "Error toast when failing to mute a user"
+  },
+  "toast_user_unmuted": "已解除使用者禁言。",
+  "@toast_user_unmuted": {
+    "description": "Success toast when a user is unmuted"
+  },
+  "toast_user_unmute_error": "無法解除使用者禁言，請再試一次。",
+  "@toast_user_unmute_error": {
+    "description": "Error toast when failing to unmute a user"
+  },
+  "user_list_add": "新增",
+  "@user_list_add": {
+    "description": "Label for add user button in user list"
+  },
+  "user_list_you": "你",
+  "@user_list_you": {
+    "description": "Label indicating current user in user list"
+  },
+  "user_list_you_suffix": "（你）",
+  "@user_list_you_suffix": {
+    "description": "Suffix appended to display name for current user"
+  },
+  "chat_new_conversation": "新對話",
+  "@chat_new_conversation": {
+    "description": "Title for creating a new conversation"
+  },
+  "search_minimum_characters": "請至少輸入 3 個字元\n開始搜尋",
+  "@search_minimum_characters": {
+    "description": "Message displayed when user needs to type more characters to search"
+  },
+  "message_sending": "傳送中…",
+  "@message_sending": {
+    "description": "Status text shown when a message is being sent"
+  },
+  "message_not_sent": "你的訊息未傳送",
+  "@message_not_sent": {
+    "description": "Error message shown when a message failed to send"
+  },
+  "message_resend": "重新傳送",
+  "@message_resend": {
+    "description": "Action to resend a failed message"
+  },
+  "general_error_title": "錯誤",
+  "@general_error_title": {
+    "description": "Generic error title"
+  },
+  "general_error_message": "發生錯誤",
+  "@general_error_message": {
+    "description": "Generic error message"
+  },
+  "chat_message_video_sent": "傳送了影片",
+  "@chat_message_video_sent": {
+    "description": "Preview text for video message"
+  },
+  "chat_message_photo_sent": "傳送了相片",
+  "@chat_message_photo_sent": {
+    "description": "Preview text for photo message"
+  },
+  "chat_message_no_content": "沒有訊息內容",
+  "@chat_message_no_content": {
+    "description": "Message when there is no content"
+  },
+  "chat_archived_label": "已封存",
+  "@chat_archived_label": {
+    "description": "Label for archived chat badge"
+  },
+  "chat_add_member": "新增成員",
+  "@chat_add_member": {
+    "description": "Title and button text for adding members to a group chat"
+  },
+  "chat_promote_moderator": "設為群組教練",
+  "@chat_promote_moderator": {
+    "description": "Action to promote a group chat member to moderator"
+  },
+  "chat_demote_moderator": "移除教練身分",
+  "@chat_demote_moderator": {
+    "description": "Action to demote a moderator from moderator role"
+  },
+  "chat_mute_user": "禁言使用者",
+  "@chat_mute_user": {
+    "description": "Action to mute a user in group chat"
+  },
+  "chat_unmute_user": "解除禁言",
+  "@chat_unmute_user": {
+    "description": "Action to unmute a user in group chat"
+  },
+  "chat_ban_user": "停權使用者",
+  "@chat_ban_user": {
+    "description": "Action to ban a user from group chat"
+  },
+  "chat_unban_user": "解除停權",
+  "@chat_unban_user": {
+    "description": "Action to unban a user from group chat"
+  },
+  "chat_remove_member": "移出群組",
+  "@chat_remove_member": {
+    "description": "Action to remove a member from group chat"
+  },
+  "reaction_tap_to_remove": "點一下即可移除回應",
+  "@reaction_tap_to_remove": {
+    "description": "Hint text shown to user on their own reaction to indicate they can tap to remove it"
+  },
+  "image_load_error": "無法載入圖片，請再試一次。",
+  "@image_load_error": {
+    "description": "Error message shown when an image fails to load"
+  }
+}

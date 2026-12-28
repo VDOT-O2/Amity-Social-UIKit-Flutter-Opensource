@@ -276,11 +276,10 @@ class CommunitySettingPage extends NewBasePage {
 
                           ConfirmationDialog().show(
                             context: context,
-                            title: 'Close community?',
-                            detailText:
-                                'All members will be removed from the community. All posts, messages, reactions, and media shared in community will be deleted. This cannot be undone.',
-                            leftButtonText: 'Cancel',
-                            rightButtonText: 'Close',
+                            title: context.l10n.community_close_confirm_title,
+                            detailText: context.l10n.community_close_confirm_description,
+                            leftButtonText: context.l10n.general_cancel,
+                            rightButtonText: context.l10n.general_close,
                             onConfirm: () {
                               final communityVm = Provider.of<CommunityVM>(context, listen: false);
                               communityVm.deleteCommunity(community.communityId!, callback: (bool isSuccess) {

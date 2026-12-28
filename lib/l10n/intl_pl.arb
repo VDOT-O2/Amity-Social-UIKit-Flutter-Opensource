@@ -345,6 +345,14 @@
   "@community_close_description": {
     "description": "Confirmation message for closing a group"
   },
+  "community_close_confirm_title": "Zamknąć grupę?",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "Wszyscy członkowie zostaną usunięci z grupy. Wszystkie posty, wiadomości, reakcje i multimedia udostępnione w grupie zostaną usunięte. Nie można tego cofnąć.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
   "community_join": "Dołącz",
   "@community_join": {
     "description": "Label for join group button"
@@ -412,6 +420,18 @@
   "community_private_description": "Tylko osoby zaproszone przez trenerów grupy mogą do niej dołączyć, przeglądać jej posty i je wyszukiwać.",
   "@community_private_description": {
     "description": "Description for private community type"
+  },
+  "community_public_group": "Grupa publiczna",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "Grupa prywatna",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "Grupa treningowa",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
   },
   "community_about": "Opis",
   "@community_about": {

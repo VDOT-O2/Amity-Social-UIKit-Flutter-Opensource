@@ -1,0 +1,2250 @@
+{
+  "@@locale": "el",
+  "community_title": "Κοινότητα",
+  "@community_title": {
+    "description": "Title for the homepage"
+  },
+  "tab_newsfeed": "Ροή",
+  "@tab_newsfeed": {
+    "description": "Label for the newsfeed tab in the main navigation"
+  },
+  "tab_explore": "Εξερεύνηση",
+  "@tab_explore": {
+    "description": "Label for the explore tab in the main navigation"
+  },
+  "tab_my_communities": "Οι ομάδες μου",
+  "@tab_my_communities": {
+    "description": "Label for the my communities tab in the main navigation"
+  },
+  "global_search_hint": "Αναζήτηση ομάδων και χρηστών",
+  "@global_search_hint": {
+    "description": "Hint text for the search communities and users field on the homepage"
+  },
+  "search_my_community_hint": "Αναζήτηση στις ομάδες μου",
+  "@search_my_community_hint": {
+    "description": "Hint text for searching my communities"
+  },
+  "search_no_results": "Δεν βρέθηκαν αποτελέσματα",
+  "@search_no_results": {
+    "description": "Message displayed when no search results are found"
+  },
+  "title_communities": "Ομάδες",
+  "@title_communities": {
+    "description": "Title for the communities section"
+  },
+  "title_users": "Χρήστες",
+  "@title_users": {
+    "description": "Title for the users section"
+  },
+  "general_cancel": "Ακύρωση",
+  "@general_cancel": {
+    "description": "Label for the cancel button"
+  },
+  "general_ok": "OK",
+  "@general_ok": {
+    "description": "Label for the OK button"
+  },
+  "general_confirm": "Επιβεβαίωση",
+  "@general_confirm": {
+    "description": "Label for the confirm button"
+  },
+  "general_featured": "Προβεβλημένη",
+  "@general_featured": {
+    "description": "Label for the featured posts"
+  },
+  "profile_followers": "Ακόλουθοι",
+  "@profile_followers": {
+    "description": "Label for followers count"
+  },
+  "profile_following": "Ακολουθεί",
+  "@profile_following": {
+    "description": "Label for following count"
+  },
+  "profile_posts": "Αναρτήσεις",
+  "@profile_posts": {
+    "description": "Label for user posts"
+  },
+  "post_create": "Δημιουργία ανάρτησης",
+  "@post_create": {
+    "description": "Label for create post button"
+  },
+  "post_edit": "Επεξεργασία ανάρτησης",
+  "@post_edit": {
+    "description": "Label for edit post button"
+  },
+  "post_create_hint": "Τι νέα έχετε;",
+  "@post_create_hint": {
+    "description": "Hint text for post creation input field"
+  },
+  "post_delete": "Διαγραφή ανάρτησης",
+  "@post_delete": {
+    "description": "Label for delete post button"
+  },
+  "post_delete_description": "Η ανάρτηση θα διαγραφεί οριστικά.",
+  "@post_delete_description": {
+    "description": "Confirmation message for deleting a post"
+  },
+  "post_delete_confirmation": "Διαγραφή ανάρτησης;",
+  "@post_delete_confirmation": {
+    "description": "Confirmation title for deleting a post"
+  },
+  "post_delete_confirmation_description": "Θέλετε να διαγράψετε την ανάρτησή σας;",
+  "@post_delete_confirmation_description": {
+    "description": "Confirmation description for deleting a post"
+  },
+  "post_report": "Αναφορά ανάρτησης",
+  "@post_report": {
+    "description": "Label for report post button"
+  },
+  "post_unreport": "Ακύρωση αναφοράς",
+  "@post_unreport": {
+    "description": "Label for unreport post button"
+  },
+  "post_like": "Μου αρέσει",
+  "@post_like": {
+    "description": "Label for like action"
+  },
+  "post_comment": "Σχόλιο",
+  "@post_comment": {
+    "description": "Label for comment action"
+  },
+  "post_share": "Κοινοποίηση",
+  "@post_share": {
+    "description": "Label for share action"
+  },
+  "post_discard": "Απόρριψη ανάρτησης;",
+  "@post_discard": {
+    "description": "Label for discard button"
+  },
+  "post_discard_description": "Η ανάρτηση θα διαγραφεί οριστικά. Αυτή η ενέργεια δεν αναιρείται.",
+  "@post_discard_description": {
+    "description": "Description for discard button"
+  },
+  "post_write_comment": "Γράψτε ένα σχόλιο…",
+  "@post_write_comment": {
+    "description": "Placeholder for comment input"
+  },
+  "poll_duration": "Διάρκεια δημοσκόπησης",
+  "@poll_duration": {
+    "description": "Label for poll duration"
+  },
+  "poll_duration_hint": "Μπορείτε πάντα να κλείσετε τη δημοσκόπηση πριν λήξει.",
+  "@poll_duration_hint": {
+    "description": "Hint text for poll duration select field"
+  },
+  "poll_custom_edn_date": "Προσαρμοσμένη ημερομηνία λήξης",
+  "@poll_custom_edn_date": {
+    "description": "Label for custom end date"
+  },
+  "poll_close": "Κλείσιμο δημοσκόπησης",
+  "@poll_close": {
+    "description": "Label for close poll button"
+  },
+  "poll_close_description": "Αυτή η δημοσκόπηση έκλεισε. Δεν μπορείτε πλέον να ψηφίσετε.",
+  "@poll_close_description": {
+    "description": "Description for closed poll"
+  },
+  "poll_vote": "Ψηφίστε",
+  "@poll_vote": {
+    "description": "Label for vote button"
+  },
+  "poll_results": "Προβολή αποτελεσμάτων",
+  "@poll_results": {
+    "description": "Label for poll results"
+  },
+  "poll_back_to_vote": "Επιστροφή στην ψηφοφορία",
+  "@poll_back_to_vote": {
+    "description": "Label for back to vote button"
+  },
+  "poll_vote_count": "{count, plural, =1{1 ψήφος} other{{count} ψήφοι}}",
+  "@poll_vote_count": {
+    "description": "Plural form for poll vote count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_total_votes": "{count, plural, =0{Καμία ψήφος} =1{Ψήφισε 1 άτομο} other{Ψήφισαν {count}{plusSign} άτομα}}",
+  "@poll_total_votes": {
+    "description": "Plural form for poll total votes",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "plusSign": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_see_more_options": "{count, plural, =1{Προβολή 1 ακόμη επιλογής} other{Προβολή {count} ακόμη επιλογών}}",
+  "@poll_see_more_options": {
+    "description": "Plural form for poll see more options",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_see_full_results": "Προβολή όλων των αποτελεσμάτων",
+  "@poll_see_full_results": {
+    "description": "Label for see full results button"
+  },
+  "poll_voted": "Ψηφίσατε",
+  "@poll_voted": {
+    "description": "Label for voted poll"
+  },
+  "poll_and_you": " και εσείς",
+  "@poll_and_you": {
+    "description": "Suffix for voted poll and you"
+  },
+  "poll_remaining_time": "ακόμη",
+  "@poll_remaining_time": {
+    "description": "Label for remaining time in poll"
+  },
+  "poll_vote_error": "Η ψήφος σας δεν καταχωρίστηκε. Δοκιμάστε ξανά.",
+  "@poll_vote_error": {
+    "description": "Error message when voting fails"
+  },
+  "poll_ended": "Έληξε",
+  "@poll_ended": {
+    "description": "Label for ended poll"
+  },
+  "poll_single_choice": "Διαλέξτε μία επιλογή",
+  "@poll_single_choice": {
+    "description": "Label for single choice poll"
+  },
+  "poll_multiple_choice": "Διαλέξτε μία ή περισσότερες επιλογές",
+  "@poll_multiple_choice": {
+    "description": "Label for multiple choice poll"
+  },
+  "poll_options_description": "Η δημοσκόπηση πρέπει να έχει τουλάχιστον {minOptions} επιλογές.",
+  "@poll_options_description": {
+    "description": "Description for poll options",
+    "placeholders": {
+      "minOptions": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_question": "Ερώτηση δημοσκόπησης",
+  "@poll_question": {
+    "description": "Label for poll question"
+  },
+  "poll_question_hint": "Ποια είναι η ερώτησή σας;",
+  "@poll_question_hint": {
+    "description": "Hint text for poll question input"
+  },
+  "comment_create_hint": "Γράψτε ένα σχόλιο…",
+  "@comment_create_hint": {
+    "description": "Hint text for comment input"
+  },
+  "comment_reply": "Απάντηση",
+  "@comment_reply": {
+    "description": "Label for reply button"
+  },
+  "comment_reply_to": "Απάντηση σε ",
+  "@comment_reply_to": {
+    "description": "Label for reply to comment"
+  },
+  "comment_view_reply_count": "{count, plural, =1{Προβολή 1 απάντησης} other{Προβολή {count} απαντήσεων}}",
+  "@comment_view_reply_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "comment_report": "Αναφορά σχολίου",
+  "@comment_report": {
+    "description": "Label for report comment button"
+  },
+  "comment_unreport": "Ακύρωση αναφοράς",
+  "@comment_unreport": {
+    "description": "Label for unreport comment button"
+  },
+  "comment_reply_report": "Αναφορά απάντησης",
+  "@comment_reply_report": {
+    "description": "Label for report reply button"
+  },
+  "comment_reply_unreport": "Ακύρωση αναφοράς",
+  "@comment_reply_unreport": {
+    "description": "Label for unreport reply button"
+  },
+  "comment_edit": "Επεξεργασία σχολίου",
+  "@comment_edit": {
+    "description": "Label for edit comment button"
+  },
+  "comment_reply_edit": "Επεξεργασία απάντησης",
+  "@comment_reply_edit": {
+    "description": "Label for edit reply button"
+  },
+  "comment_delete": "Διαγραφή σχολίου",
+  "@comment_delete": {
+    "description": "Label for delete comment button"
+  },
+  "comment_reply_delete": "Διαγραφή απάντησης",
+  "@comment_reply_delete": {
+    "description": "Label for delete reply button"
+  },
+  "comment_delete_description": "Αυτό το περιεχόμενο ({content}) θα διαγραφεί οριστικά.",
+  "@comment_delete_description": {
+    "description": "Confirmation message for deleting a comment",
+    "placeholders": {
+      "content": {
+        "type": "String"
+      }
+    }
+  },
+  "comment_create_error_ban_word": "Το σχόλιό σας περιέχει ακατάλληλη λέξη. Ελέγξτε το και αφαιρέστε τη.",
+  "@comment_create_error_ban_word": {
+    "description": "Toast message for comment creation with banned word"
+  },
+  "comment_create_error_story_deleted": "Αυτή η ιστορία δεν είναι πλέον διαθέσιμη",
+  "@comment_create_error_story_deleted": {
+    "description": "Toast message for comment creation"
+  },
+  "community_create_success_message": "Η ομάδα δημιουργήθηκε.",
+  "@community_create_success_message": {
+    "description": "Toast message for group creation success"
+  },
+  "community_create_error_message": "Η δημιουργία της ομάδας απέτυχε. Δοκιμάστε ξανά.",
+  "@community_create_error_message": {
+    "description": "Toast message for group creation failure"
+  },
+  "community_update_success_message": "Η ομάδα ενημερώθηκε.",
+  "@community_update_success_message": {
+    "description": "Toast message for group update success"
+  },
+  "community_update_error_message": "Η αποθήκευση του προφίλ της ομάδας απέτυχε. Δοκιμάστε ξανά.",
+  "@community_update_error_message": {
+    "description": "Toast message for group update failure"
+  },
+  "community_leave_success_message": "Αποχωρήσατε από την ομάδα.",
+  "@community_leave_success_message": {
+    "description": "Toast message for group leave success"
+  },
+  "community_leave_error_message": "Η αποχώρηση από την ομάδα απέτυχε.",
+  "@community_leave_error_message": {
+    "description": "Toast message for group leave error"
+  },
+  "community_close_success_message": "Η ομάδα έκλεισε.",
+  "@community_close_success_message": {
+    "description": "Toast message for group close success"
+  },
+  "community_close_error_message": "Το κλείσιμο της ομάδας απέτυχε.",
+  "@community_close_error_message": {
+    "description": "Toast message for group close error"
+  },
+  "community_close": "Κλείσιμο ομάδας;",
+  "@community_close": {
+    "description": "Label for close button"
+  },
+  "community_close_description": "Αν κλείσετε την ομάδα, θα αφαιρεθεί ολόκληρη η σελίδα της, μαζί με όλο το περιεχόμενο και τα σχόλιά της.",
+  "@community_close_description": {
+    "description": "Confirmation message for closing a group"
+  },
+  "community_close_confirm_title": "Κλείσιμο ομάδας;",
+  "@community_close_confirm_title": {
+    "description": "Title of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_close_confirm_description": "Όλα τα μέλη θα αφαιρεθούν από την ομάδα. Όλες οι αναρτήσεις, τα μηνύματα, οι αντιδράσεις και τα πολυμέσα που κοινοποιήθηκαν στην ομάδα θα διαγραφούν. Αυτή η ενέργεια δεν αναιρείται.",
+  "@community_close_confirm_description": {
+    "description": "Message of the confirmation dialog for closing a group (older settings page)"
+  },
+  "community_join": "Συμμετοχή",
+  "@community_join": {
+    "description": "Label for join group button"
+  },
+  "community_joined": "Μέλος",
+  "@community_joined": {
+    "description": "Label for joined group status"
+  },
+  "community_recommended_for_you": "Προτάσεις για εσάς",
+  "@community_recommended_for_you": {
+    "description": "Section title for recommended communities"
+  },
+  "community_trending_now": "Δημοφιλείς τώρα",
+  "@community_trending_now": {
+    "description": "Section title for trending communities"
+  },
+  "community_placeholder_members": "1,2K μέλη",
+  "@community_placeholder_members": {
+    "description": "Placeholder text for community members count in recommended communities"
+  },
+  "community_leave": "Αποχώρηση από την ομάδα",
+  "@community_leave": {
+    "description": "Label for leave group button"
+  },
+  "community_leave_description": "Αν αποχωρήσετε, δεν θα μπορείτε πλέον να δημοσιεύετε και να αλληλεπιδράτε σε αυτή την ομάδα.",
+  "@community_leave_description": {
+    "description": "Confirmation message for leaving a community"
+  },
+  "community_create": "Δημιουργία ομάδας",
+  "@community_create": {
+    "description": "Label for create community button"
+  },
+  "community_name": "Όνομα ομάδας",
+  "@community_name": {
+    "description": "Label for community name"
+  },
+  "community_name_hint": "Δώστε όνομα στην ομάδα σας",
+  "@community_name_hint": {
+    "description": "Hint text for community name input"
+  },
+  "community_description_hint": "Εισαγάγετε περιγραφή",
+  "@community_description_hint": {
+    "description": "Hint text for community description input"
+  },
+  "community_edit": "Επεξεργασία ομάδας",
+  "@community_edit": {
+    "description": "Label for edit community button"
+  },
+  "community_members": "Μέλη",
+  "@community_members": {
+    "description": "Label for community members"
+  },
+  "community_private": "Ιδιωτική",
+  "@community_private": {
+    "description": "Label for private community type"
+  },
+  "community_public": "Δημόσια",
+  "@community_public": {
+    "description": "Label for public community type"
+  },
+  "community_public_description": "Όλοι μπορούν να γίνουν μέλη, να βλέπουν και να αναζητούν τις αναρτήσεις αυτής της ομάδας.",
+  "@community_public_description": {
+    "description": "Description for public community type"
+  },
+  "community_private_description": "Μόνο όσοι προσκληθούν από τους προπονητές της ομάδας μπορούν να γίνουν μέλη, να βλέπουν και να αναζητούν τις αναρτήσεις της.",
+  "@community_private_description": {
+    "description": "Description for private community type"
+  },
+  "community_public_group": "Δημόσια ομάδα",
+  "@community_public_group": {
+    "description": "Label under a public group's name, in the group list and on the group page"
+  },
+  "community_private_group": "Ιδιωτική ομάδα",
+  "@community_private_group": {
+    "description": "Label under a private group's name in the group list"
+  },
+  "community_coach_group": "Ομάδα προπόνησης",
+  "@community_coach_group": {
+    "description": "Label on the page of a private group run by a coach"
+  },
+  "community_about": "Σχετικά",
+  "@community_about": {
+    "description": "Label for community about section"
+  },
+  "categories_title": "Κατηγορίες",
+  "@categories_title": {
+    "description": "Title for categories section"
+  },
+  "category_hint": "Επιλέξτε κατηγορία",
+  "@category_hint": {
+    "description": "Hint text for category select field"
+  },
+  "category_select_title": "Επιλογή κατηγορίας",
+  "@category_select_title": {
+    "description": "Title for category selection page"
+  },
+  "category_add": "Προσθήκη κατηγορίας",
+  "@category_add": {
+    "description": "Label for add category button"
+  },
+  "community_pending_posts": "Εκκρεμείς αναρτήσεις",
+  "@community_pending_posts": {
+    "description": "Label for pending posts section"
+  },
+  "commnuity_pending_post_reviewing": "Οι αναρτήσεις σας αναμένουν έγκριση",
+  "@commnuity_pending_post_reviewing": {
+    "description": "Label for reviewing pending post"
+  },
+  "commnuity_pending_post_count": "{count, plural, =1{{count} ανάρτηση χρειάζεται έγκριση} other{{count} αναρτήσεις χρειάζονται έγκριση}}",
+  "@commnuity_pending_post_count": {
+    "description": "Plural form for pending post count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_title": "{count, plural, =1{Εκκρεμές αίτημα} other{Εκκρεμή αιτήματα}}",
+  "@community_pending_request_title": {
+    "description": "Title for pending request/requests",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_pending_request_message": "{displayCount} {count, plural, =1{ανάρτηση χρειάζεται} other{αναρτήσεις χρειάζονται}} έγκριση",
+  "@community_pending_request_message": {
+    "description": "Message for pending request showing count and plural forms",
+    "placeholders": {
+      "displayCount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_basic_info": "Βασικές πληροφορίες",
+  "@community_basic_info": {
+    "description": "Label for basic info section"
+  },
+  "community_discard_confirmation": "Έξοδος χωρίς ολοκλήρωση;",
+  "@community_discard_confirmation": {
+    "description": "Label for discard changes confirmation"
+  },
+  "community_discard_description": "Η πρόοδός σας δεν θα αποθηκευτεί και η ομάδα σας δεν θα δημιουργηθεί.",
+  "@community_discard_description": {
+    "description": "Description for discard changes confirmation"
+  },
+  "message_send": "Αποστολή",
+  "@message_send": {
+    "description": "Label for send message button"
+  },
+  "message_typing": "πληκτρολογεί…",
+  "@message_typing": {
+    "description": "Label for typing indicator"
+  },
+  "message_placeholder": "Γράψτε ένα μήνυμα…",
+  "@message_placeholder": {
+    "description": "Placeholder for message input"
+  },
+  "message_deleted": "Αυτό το μήνυμα διαγράφηκε",
+  "@message_deleted": {
+    "description": "Text shown for deleted messages"
+  },
+  "message_failed_to_send": "Η αποστολή του μηνύματος απέτυχε.",
+  "@message_failed_to_send": {
+    "description": "Error message when message fails to send"
+  },
+  "message_reply_you_to_yourself": "Απαντήσατε στον εαυτό σας",
+  "@message_reply_you_to_yourself": {
+    "description": "Reply text when user replies to their own message"
+  },
+  "message_reply_to_you": "Σας απάντησε",
+  "@message_reply_to_you": {
+    "description": "Reply text when someone replies to your message"
+  },
+  "message_reply_you": "Απαντήσατε",
+  "@message_reply_you": {
+    "description": "Reply text when you reply to someone else"
+  },
+  "message_reply_to_themself": "Απάντησε σε δικό του/της μήνυμα",
+  "@message_reply_to_themself": {
+    "description": "Reply text when someone replies to their own message"
+  },
+  "message_reply_you_to_deleted": "Απαντήσατε σε μήνυμα που διαγράφηκε",
+  "@message_reply_you_to_deleted": {
+    "description": "Reply text when you replied to a now-deleted message"
+  },
+  "message_reply_to_deleted": "Απάντησε σε μήνυμα που διαγράφηκε",
+  "@message_reply_to_deleted": {
+    "description": "Reply text when someone replied to a deleted message"
+  },
+  "message_unknown_user": "Χωρίς όνομα",
+  "@message_unknown_user": {
+    "description": "Fallback text for unknown user display name"
+  },
+  "settings_title": "Ρυθμίσεις",
+  "@settings_title": {
+    "description": "Title for settings screen"
+  },
+  "settings_notifications": "Ειδοποιήσεις",
+  "@settings_notifications": {
+    "description": "Label for notifications settings"
+  },
+  "settings_new_posts": "Νέες αναρτήσεις",
+  "@settings_new_posts": {
+    "description": "Label for new posts settings"
+  },
+  "settings_new_posts_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος δημοσιεύει νέα ανάρτηση σε αυτή την ομάδα.",
+  "@settings_new_posts_description": {
+    "description": "Description for new posts settings"
+  },
+  "settings_react_posts": "Αντιδράσεις σε αναρτήσεις",
+  "@settings_react_posts": {
+    "description": "Label for react to posts settings"
+  },
+  "settings_react_posts_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος αντιδρά στις αναρτήσεις σας σε αυτή την ομάδα.",
+  "@settings_react_posts_description": {
+    "description": "Description for react to posts settings"
+  },
+  "settings_react_comments": "Αντιδράσεις σε σχόλια",
+  "@settings_react_comments": {
+    "description": "Label for react to comments settings"
+  },
+  "settings_react_comments_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος κάνει «Μου αρέσει» στο σχόλιό σας σε αυτή την ομάδα.",
+  "@settings_react_comments_description": {
+    "description": "Description for react to comments settings"
+  },
+  "settings_new_comments": "Νέα σχόλια",
+  "@settings_new_comments": {
+    "description": "Label for new comments settings"
+  },
+  "settings_new_comments_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος σχολιάζει την ανάρτησή σας σε αυτή την ομάδα.",
+  "@settings_new_comments_description": {
+    "description": "Description for new comments settings"
+  },
+  "settings_new_replies": "Απαντήσεις",
+  "@settings_new_replies": {
+    "description": "Label for new replies settings"
+  },
+  "settings_new_replies_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος απαντά στα σχόλιά σας σε αυτή την ομάδα.",
+  "@settings_new_replies_description": {
+    "description": "Description for new replies settings"
+  },
+  "settings_allow_stories_comments": "Να επιτρέπονται σχόλια στις ιστορίες της ομάδας",
+  "@settings_allow_stories_comments": {
+    "description": "Label for allow comments on stories settings"
+  },
+  "settings_allow_stories_comments_description": "Ενεργοποιήστε για να δέχεστε σχόλια στις ιστορίες αυτής της ομάδας.",
+  "@settings_allow_stories_comments_description": {
+    "description": "Description for allow comments on stories settings"
+  },
+  "settings_new_stories": "Νέες ιστορίες",
+  "@settings_new_stories": {
+    "description": "Label for new stories settings"
+  },
+  "settings_new_stories_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος δημιουργεί νέα ιστορία σε αυτή την ομάδα.",
+  "@settings_new_stories_description": {
+    "description": "Description for new stories settings"
+  },
+  "settings_story_reactions": "Αντιδράσεις σε ιστορίες",
+  "@settings_story_reactions": {
+    "description": "Label for story reactions settings"
+  },
+  "settings_story_reactions_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος αντιδρά στην ιστορία σας σε αυτή την ομάδα.",
+  "@settings_story_reactions_description": {
+    "description": "Description for story reactions settings"
+  },
+  "settings_story_comments": "Σχόλια σε ιστορίες",
+  "@settings_story_comments": {
+    "description": "Label for story comments settings"
+  },
+  "settings_story_comments_description": "Λαμβάνετε ειδοποιήσεις όταν κάποιος σχολιάζει την ιστορία σας σε αυτή την ομάδα.",
+  "@settings_story_comments_description": {
+    "description": "Description for story comments settings"
+  },
+  "settings_everyone": "Όλα τα μέλη – οι αναρτήσεις δημοσιεύονται αμέσως",
+  "@settings_everyone": {
+    "description": "Label for everyone permission option"
+  },
+  "settings_only_moderators": "Μόνο προπονητές",
+  "@settings_only_moderators": {
+    "description": "Label for moderators-only permission option"
+  },
+  "settings_only_admins": "Μόνο προπονητές ομάδας",
+  "@settings_only_admins": {
+    "description": "Label for only admins can post setting"
+  },
+  "settings_privacy": "Ορατότητα",
+  "@settings_privacy": {
+    "description": "Label for privacy settings"
+  },
+  "settings_permissions": "Δικαιώματα ομάδας",
+  "@settings_permissions": {
+    "description": "Label for permissions settings"
+  },
+  "settings_language": "Γλώσσα",
+  "@settings_language": {
+    "description": "Label for language settings"
+  },
+  "settings_leave_confirmation": "Έξοδος χωρίς ολοκλήρωση;",
+  "@settings_leave_confirmation": {
+    "description": "Label for confirmation settings"
+  },
+  "settings_leave_description": "Οι αλλαγές σας μπορεί να μην αποθηκευτούν.",
+  "@settings_leave_description": {
+    "description": "Description for confirmation settings"
+  },
+  "settings_privacy_confirmation": "Αλλαγή ορατότητας ομάδας;",
+  "@settings_privacy_confirmation": {
+    "description": "Label for privacy confirmation settings"
+  },
+  "settings_privacy_description": "Αυτή η ομάδα έχει αναρτήσεις που προβάλλονται σε όλους. Αν η ομάδα γίνει από δημόσια ιδιωτική, αυτές οι αναρτήσεις δεν θα προβάλλονται πλέον.",
+  "@settings_privacy_description": {
+    "description": "Description for privacy confirmation settings"
+  },
+  "general_add": "Προσθήκη",
+  "@general_add": {
+    "description": "Label for add button"
+  },
+  "general_loading": "Φόρτωση…",
+  "@general_loading": {
+    "description": "Label for loading states"
+  },
+  "general_leave": "Αποχώρηση",
+  "@general_leave": {
+    "description": "Label for leave button"
+  },
+  "general_error": "Ωχ, κάτι πήγε στραβά",
+  "@general_error": {
+    "description": "Generic error message"
+  },
+  "general_edited": "Επεξεργάστηκε",
+  "@general_edited": {
+    "description": "Label for edited content"
+  },
+  "general_edited_suffix": " (επεξεργάστηκε)",
+  "@general_edited_suffix": {
+    "description": "Suffix for edited post"
+  },
+  "general_keep_editing": "Συνέχεια επεξεργασίας",
+  "@general_keep_editing": {
+    "description": "Label for keep editing button"
+  },
+  "general_discard": "Απόρριψη",
+  "@general_discard": {
+    "description": "Label for discard button"
+  },
+  "general_moderator": "Προπονητής",
+  "@general_moderator": {
+    "description": "Label for moderator role"
+  },
+  "general_save": "Αποθήκευση",
+  "@general_save": {
+    "description": "Button text to save changes"
+  },
+  "general_delete": "Διαγραφή",
+  "@general_delete": {
+    "description": "Label for delete button"
+  },
+  "general_edit": "Επεξεργασία",
+  "@general_edit": {
+    "description": "Label for edit button"
+  },
+  "general_close": "Κλείσιμο",
+  "@general_close": {
+    "description": "Label for close button"
+  },
+  "general_done": "Τέλος",
+  "@general_done": {
+    "description": "Label for done button"
+  },
+  "general_post": "Δημοσίευση",
+  "@general_post": {
+    "description": "Label for post button"
+  },
+  "general_comments": "Σχόλια",
+  "@general_comments": {
+    "description": "Label for comments button"
+  },
+  "general_story": "Ιστορία",
+  "@general_story": {
+    "description": "Label for story button"
+  },
+  "general_stories": "Ιστορίες",
+  "@general_stories": {
+    "description": "Label for stories button"
+  },
+  "general_poll": "Δημοσκόπηση",
+  "@general_poll": {
+    "description": "Label for poll button"
+  },
+  "general_optional": "Προαιρετικό",
+  "@general_optional": {
+    "description": "Label for optional fields"
+  },
+  "general_on": "Ναι",
+  "@general_on": {
+    "description": "Label indicating a setting is enabled"
+  },
+  "general_off": "Όχι",
+  "@general_off": {
+    "description": "Label indicating a setting is disabled"
+  },
+  "settings_allow_notification": "Να επιτρέπονται οι ειδοποιήσεις",
+  "@settings_allow_notification": {
+    "description": "Label for allow notification toggle"
+  },
+  "settings_allow_notification_description": "Ενεργοποιήστε για να λαμβάνετε ειδοποιήσεις push από αυτή την ομάδα.",
+  "@settings_allow_notification_description": {
+    "description": "Description for allow notification setting"
+  },
+  "general_reported": "– στάλθηκε αναφορά",
+  "@general_reported": {
+    "description": "Label for reported content"
+  },
+  "general_unreported": "– η αναφορά ακυρώθηκε",
+  "@general_unreported": {
+    "description": "Label for unreported content"
+  },
+  "general_see_more": "...Περισσότερα",
+  "@general_see_more": {
+    "description": "Label for see more button"
+  },
+  "general_camera": "Κάμερα",
+  "@general_camera": {
+    "description": "Label for camera option in media picker"
+  },
+  "general_photo": "Φωτογραφία",
+  "@general_photo": {
+    "description": "Label for photo/gallery option in media picker"
+  },
+  "general_video": "Βίντεο",
+  "@general_video": {
+    "description": "Label for video button"
+  },
+  "general_posting": "Δημοσίευση…",
+  "@general_posting": {
+    "description": "Label for posting states"
+  },
+  "general_my_timeline": "Το προφίλ μου",
+  "@general_my_timeline": {
+    "description": "Label for my timeline button"
+  },
+  "general_options": "Επιλογές",
+  "@general_options": {
+    "description": "Label for options button"
+  },
+  "general_go_back": "Πίσω",
+  "@general_go_back": {
+    "description": "Label for go back button"
+  },
+  "post_unavailable_title": "Κάτι πήγε στραβά",
+  "@post_unavailable_title": {
+    "description": "Title for post unavailable error page"
+  },
+  "post_unavailable_description": "Το περιεχόμενο που αναζητάτε δεν είναι διαθέσιμο.",
+  "@post_unavailable_description": {
+    "description": "Description for post unavailable error page"
+  },
+  "comment_deleted_message": "Αυτό το σχόλιο διαγράφηκε",
+  "@comment_deleted_message": {
+    "description": "Message shown for deleted comments"
+  },
+  "comment_reply_deleted_message": "Αυτή η απάντηση διαγράφηκε",
+  "@comment_reply_deleted_message": {
+    "description": "Message shown for deleted reply comments"
+  },
+  "post_edit_globally_featured": "Επεξεργασία προβεβλημένης ανάρτησης;",
+  "@post_edit_globally_featured": {
+    "description": "Title for globally featured post"
+  },
+  "post_edit_globally_featured_description": "Η ανάρτηση που επεξεργάζεστε προβάλλεται σε όλους. Αν την επεξεργαστείτε, θα χρειαστεί νέα έγκριση και δεν θα προβάλλεται πλέον.",
+  "@post_edit_globally_featured_description": {
+    "description": "Description for globally featured post"
+  },
+  "post_like_count": "{count, plural, =1{1 «Μου αρέσει»} other{{count} «Μου αρέσει»}}",
+  "@post_like_count": {
+    "description": "Plural form for post like count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_comment_count": "{count, plural, =1{1 σχόλιο} other{{count} σχόλια}}",
+  "@post_comment_count": {
+    "description": "Plural form for post comment count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "post_reported": "Η αναφορά στάλθηκε.",
+  "@post_reported": {
+    "description": "Label for reported post"
+  },
+  "post_unreported": "Η αναφορά ακυρώθηκε.",
+  "@post_unreported": {
+    "description": "Label for unreported post"
+  },
+  "profile_followers_count": "{count, plural, =0{Κανένας ακόλουθος} =1{1 ακόλουθος} other{{count} ακόλουθοι}}",
+  "@profile_followers_count": {
+    "description": "Plural form for profile followers count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "community_members_count": "{count, plural, =0{Κανένα μέλος} =1{1 μέλος} other{{count} μέλη}}",
+  "@community_members_count": {
+    "description": "Plural form for community members count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_posts_count": "{count, plural, =1{ανάρτηση} other{αναρτήσεις}}",
+  "@profile_posts_count": {
+    "description": "Plural form for user posts count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profile_members_count": "{count, plural, =1{μέλος} other{μέλη}}",
+  "@profile_members_count": {
+    "description": "Plural form for member count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "user_block": "Αποκλεισμός χρήστη",
+  "@user_block": {
+    "description": "Community story comments setting option"
+  },
+  "user_unblock": "Άρση αποκλεισμού",
+  "@user_unblock": {
+    "description": "Label for unblock user button"
+  },
+  "error_delete_post": "Η διαγραφή της ανάρτησης απέτυχε. Δοκιμάστε ξανά.",
+  "@error_delete_post": {
+    "description": "Error message when deleting a post fails"
+  },
+  "error_leave_community": "Δεν είναι δυνατή η αποχώρηση από την ομάδα",
+  "@error_leave_community": {
+    "description": "Error message title when leaving a community fails"
+  },
+  "error_leave_community_description": "Η ομάδα δεν έχει άλλον προπονητή. Για να αποχωρήσετε, αναθέστε σε άλλο μέλος τον ρόλο του προπονητή.",
+  "@error_leave_community_description": {
+    "description": "Error message description when leaving a community fails"
+  },
+  "error_close_community": "Δεν είναι δυνατό το κλείσιμο της ομάδας",
+  "@error_close_community": {
+    "description": "Error message title when closing a community fails"
+  },
+  "error_close_community_description": "Κάτι πήγε στραβά. Δοκιμάστε ξανά αργότερα.",
+  "@error_close_community_description": {
+    "description": "Error message description when closing a community fails"
+  },
+  "error_max_upload_reached": "Συμπληρώθηκε το όριο μεταφόρτωσης",
+  "@error_max_upload_reached": {
+    "description": "Error message when maximum upload limit is reached"
+  },
+  "error_max_upload_image_reached_description": "Φτάσατε το όριο των {maxUploads} εικόνων. Όσες εικόνες προσθέσετε επιπλέον δεν θα αποθηκευτούν.",
+  "@error_max_upload_image_reached_description": {
+    "description": "Error message description when maximum upload images limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_upload_videos_reached_description": "Φτάσατε το όριο των {maxUploads} βίντεο. Όσα βίντεο προσθέσετε επιπλέον δεν θα αποθηκευτούν.",
+  "@error_max_upload_videos_reached_description": {
+    "description": "Error message description when maximum upload videos limit is reached",
+    "placeholders": {
+      "maxUploads": {
+        "type": "int"
+      }
+    }
+  },
+  "error_edit_post": "Η επεξεργασία της ανάρτησης απέτυχε. Δοκιμάστε ξανά.",
+  "@error_edit_post": {
+    "description": "Error message when editing a post fails"
+  },
+  "error_create_post": "Η δημιουργία της ανάρτησης απέτυχε. Δοκιμάστε ξανά.",
+  "@error_create_post": {
+    "description": "Error message when creating a post fails"
+  },
+  "error_post_ban_word_found": "Η ανάρτησή σας δεν δημοσιεύτηκε, επειδή περιέχει λέξη που δεν επιτρέπεται.",
+  "@error_post_ban_word_found": {
+    "description": "Error message when post contains a banned word"
+  },
+  "error_post_link_not_allowed": "Η ανάρτησή σας δεν δημοσιεύτηκε, επειδή περιέχει σύνδεσμο που δεν επιτρέπεται.",
+  "@error_post_link_not_allowed": {
+    "description": "Error message when post contains a disallowed link"
+  },
+  "error_max_poll_characters": "Η ερώτηση της δημοσκόπησης δεν μπορεί να ξεπερνά τους {maxQuestionLength} χαρακτήρες.",
+  "@error_max_poll_characters": {
+    "description": "Error message when poll question exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_max_poll_option_characters": "Μια επιλογή της δημοσκόπησης δεν μπορεί να ξεπερνά τους {maxQuestionLength} χαρακτήρες.",
+  "@error_max_poll_option_characters": {
+    "description": "Error message when poll option exceeds maximum characters",
+    "placeholders": {
+      "maxQuestionLength": {
+        "type": "int"
+      }
+    }
+  },
+  "error_create_poll": "Η δημιουργία της δημοσκόπησης απέτυχε. Δοκιμάστε ξανά.",
+  "@error_create_poll": {
+    "description": "Error message when creating a poll fails"
+  },
+  "error_poll_end_time_must_be_future": "Η λήξη της δημοσκόπησης πρέπει να είναι στο μέλλον. Επιλέξτε έγκυρη ημερομηνία και ώρα.",
+  "@error_poll_end_time_must_be_future": {
+    "description": "Error message when user selects a poll end time that is in the past or current moment"
+  },
+  "error_message_too_long_title": "Δεν είναι δυνατή η αποστολή του μηνύματος",
+  "@error_message_too_long_title": {
+    "description": "Title for error dialog when message exceeds character limit"
+  },
+  "error_message_too_long_description": "Το μήνυμά σας είναι πολύ μεγάλο. Συντομεύστε το και δοκιμάστε ξανά.",
+  "@error_message_too_long_description": {
+    "description": "Description for error dialog when message exceeds character limit"
+  },
+  "user_profile_unknown_name": "Χωρίς όνομα",
+  "@user_profile_unknown_name": {
+    "description": "Fallback display name for users with no display name"
+  },
+  "user_profile_deleted_name": "Διαγραμμένος λογαριασμός",
+  "@user_profile_deleted_name": {
+    "description": "Display name for deleted users"
+  },
+  "community_all_members": "Όλα τα μέλη",
+  "@community_all_members": {
+    "description": "Tab label for all members in community membership page"
+  },
+  "community_moderators": "Προπονητές",
+  "@community_moderators": {
+    "description": "Tab label for moderators in community membership page"
+  },
+  "community_search_member_hint": "Αναζήτηση μέλους",
+  "@community_search_member_hint": {
+    "description": "Hint text for member search field"
+  },
+  "community_promote_moderator": "Ανάθεση ρόλου προπονητή",
+  "@community_promote_moderator": {
+    "description": "Action to promote a member to moderator role"
+  },
+  "community_demote_member": "Αφαίρεση ρόλου προπονητή",
+  "@community_demote_member": {
+    "description": "Action to demote a moderator to member role"
+  },
+  "community_remove_member": "Αφαίρεση από την ομάδα",
+  "@community_remove_member": {
+    "description": "Action to remove a member from the community"
+  },
+  "user_report": "Αναφορά χρήστη",
+  "@user_report": {
+    "description": "Action to report a user"
+  },
+  "user_unreport": "Ακύρωση αναφοράς",
+  "@user_unreport": {
+    "description": "Action to unreport a user"
+  },
+  "feed_no_videos": "Δεν υπάρχουν ακόμη βίντεο",
+  "@feed_no_videos": {
+    "description": "Empty state message when there are no videos in the feed"
+  },
+  "feed_no_photos": "Δεν υπάρχουν ακόμη φωτογραφίες",
+  "@feed_no_photos": {
+    "description": "Empty state message when there are no photos in the feed"
+  },
+  "feed_no_pinned_posts": "Δεν υπάρχουν ακόμη καρφιτσωμένες αναρτήσεις",
+  "@feed_no_pinned_posts": {
+    "description": "Empty state message when there are no pinned posts in the community"
+  },
+  "feed_no_posts": "Δεν υπάρχουν ακόμη αναρτήσεις",
+  "@feed_no_posts": {
+    "description": "Empty state message when there are no posts in the community feed"
+  },
+  "member_add": "Προσθήκη μέλους",
+  "@member_add": {
+    "description": "Button text and title for adding members"
+  },
+  "search_user_hint": "Αναζήτηση χρήστη",
+  "@search_user_hint": {
+    "description": "Hint text for searching users"
+  },
+  "profile_edit": "Επεξεργασία προφίλ",
+  "@profile_edit": {
+    "description": "Button text for editing user profile"
+  },
+  "profile_update_success": "Το προφίλ σας ενημερώθηκε.",
+  "@profile_update_success": {
+    "description": "Success message when profile is updated"
+  },
+  "profile_update_failed": "Η αποθήκευση του προφίλ σας απέτυχε. Δοκιμάστε ξανά.",
+  "@profile_update_failed": {
+    "description": "Error message when profile update fails"
+  },
+  "community_post_permission": "Δικαίωμα ανάρτησης",
+  "@community_post_permission": {
+    "description": "Community post permissions setting option"
+  },
+  "community_story_comments": "Σχόλια σε ιστορίες",
+  "community_setting_close_label": "Κλείσιμο ομάδας",
+  "@community_setting_close_label": {
+    "description": "Label for close community setting"
+  },
+  "community_setting_close_description": "Αν κλείσετε την ομάδα, θα αφαιρεθούν η σελίδα της και όλο το περιεχόμενο και τα σχόλιά της.",
+  "@community_setting_close_description": {
+    "description": "Description for close community setting"
+  },
+  "community_post_permission_title_label": "Ποιος μπορεί να δημοσιεύει σε αυτή την ομάδα",
+  "@community_post_permission_title_label": {
+    "description": "label for post permissions page title"
+  },
+  "community_post_permission_description_label": "Επιλέξτε ποιος μπορεί να υποβάλλει αναρτήσεις και αν χρειάζονται έγκριση πριν δημοσιευτούν.",
+  "@community_post_permission_description_label": {
+    "description": "label for post permissions page description"
+  },
+  "post_item_bottom_nonmember_label": "Γίνετε μέλος της ομάδας για να αλληλεπιδράτε με όλες τις αναρτήσεις",
+  "@post_item_bottom_nonmember_label": {
+    "description": "label for post item bottom text for non members"
+  },
+  "notification_turn_on_success": "Οι ειδοποιήσεις ενεργοποιήθηκαν",
+  "@notification_turn_on_success": {
+    "description": "success toast message for turning on notification"
+  },
+  "notification_turn_on_error": "Η ενεργοποίηση των ειδοποιήσεων απέτυχε. Δοκιμάστε ξανά.",
+  "@notification_turn_on_error": {
+    "description": "error toast message for turning on notification"
+  },
+  "notification_turn_off_success": "Οι ειδοποιήσεις απενεργοποιήθηκαν",
+  "@notification_turn_off_success": {
+    "description": "success toast message for turning off notification"
+  },
+  "notification_turn_off_error": "Η απενεργοποίηση των ειδοποιήσεων απέτυχε. Δοκιμάστε ξανά.",
+  "@notification_turn_off_error": {
+    "description": "error toast message for turning off notification"
+  },
+  "user_report_success": "Η αναφορά στάλθηκε.",
+  "@user_report_success": {
+    "description": "success toast message for reporting user"
+  },
+  "user_report_error": "Η αποστολή της αναφοράς απέτυχε. Δοκιμάστε ξανά.",
+  "@user_report_error": {
+    "description": "error toast message for reporting user"
+  },
+  "user_unreport_success": "Η αναφορά ακυρώθηκε.",
+  "@user_unreport_success": {
+    "description": "success toast message for unreporting user"
+  },
+  "user_unreport_error": "Η ακύρωση της αναφοράς απέτυχε. Δοκιμάστε ξανά.",
+  "@user_unreport_error": {
+    "description": "error toast message for unreporting user"
+  },
+  "user_block_success": "Ο αποκλεισμός ολοκληρώθηκε.",
+  "@user_block_success": {
+    "description": "success toast message for blocking user"
+  },
+  "user_block_error": "Ο αποκλεισμός απέτυχε. Δοκιμάστε ξανά.",
+  "@user_block_error": {
+    "description": "error toast message for blocking user"
+  },
+  "user_unblock_success": "Ο αποκλεισμός άρθηκε.",
+  "@user_unblock_success": {
+    "description": "success toast message for unblocking user"
+  },
+  "user_unblock_error": "Η άρση του αποκλεισμού απέτυχε. Δοκιμάστε ξανά.",
+  "@user_unblock_error": {
+    "description": "error toast message for unblocking user"
+  },
+  "search_no_members_found": "Δεν βρέθηκαν μέλη",
+  "@search_no_members_found": {
+    "description": "Message displayed when no members are found in search"
+  },
+  "moderator_promotion_title": "Ανάθεση ρόλου προπονητή",
+  "@moderator_promotion_title": {
+    "description": "Title for moderator promotion confirmation dialog"
+  },
+  "moderator_promotion_description": "Θέλετε σίγουρα να αναθέσετε σε αυτό το μέλος τον ρόλο του προπονητή ομάδας; Θα αποκτήσει πρόσβαση σε όλες τις λειτουργίες των προπονητών.",
+  "@moderator_promotion_description": {
+    "description": "Description for moderator promotion confirmation dialog"
+  },
+  "moderator_promote_button": "Ανάθεση",
+  "@moderator_promote_button": {
+    "description": "Button text for promoting to moderator"
+  },
+  "moderator_demotion_title": "Αφαίρεση ρόλου προπονητή",
+  "@moderator_demotion_title": {
+    "description": "Title for moderator demotion confirmation dialog"
+  },
+  "moderator_demotion_description": "Θέλετε σίγουρα να αφαιρέσετε τον ρόλο του προπονητή από αυτό το μέλος; Θα χάσει την πρόσβαση σε όλες τις λειτουργίες των προπονητών.",
+  "@moderator_demotion_description": {
+    "description": "Description for moderator demotion confirmation dialog"
+  },
+  "moderator_demote_button": "Αφαίρεση",
+  "@moderator_demote_button": {
+    "description": "Button text for demoting moderator"
+  },
+  "member_removal_confirm_title": "Επιβεβαίωση αφαίρεσης",
+  "@member_removal_confirm_title": {
+    "description": "Title for member removal confirmation dialog"
+  },
+  "member_removal_confirm_description": "Θέλετε σίγουρα να αφαιρέσετε αυτό το μέλος από την ομάδα; Θα ενημερωθεί ότι αφαιρέθηκε.",
+  "@member_removal_confirm_description": {
+    "description": "Description for member removal confirmation dialog"
+  },
+  "member_remove_button": "Αφαίρεση",
+  "@member_remove_button": {
+    "description": "Button text for removing member"
+  },
+  "user_ban_confirm_title": "Επιβεβαίωση αποβολής",
+  "@user_ban_confirm_title": {
+    "description": "Title for user ban confirmation dialog"
+  },
+  "user_ban_confirm_description": "Θέλετε σίγουρα να αποβάλετε αυτό το άτομο; Θα αφαιρεθεί από την ομάδα και δεν θα μπορεί να τη βρει ούτε να ξαναγίνει μέλος, εκτός αν γίνει άρση της αποβολής.",
+  "@user_ban_confirm_description": {
+    "description": "Description for user ban confirmation dialog"
+  },
+  "user_ban_button": "Αποβολή",
+  "@user_ban_button": {
+    "description": "Button text for banning user"
+  },
+  "member_add_success": "Το μέλος προστέθηκε στην ομάδα.",
+  "@member_add_success": {
+    "description": "Success message when adding member to community"
+  },
+  "member_add_error": "Η προσθήκη του μέλους απέτυχε. Δοκιμάστε ξανά.",
+  "@member_add_error": {
+    "description": "Error message when adding member fails"
+  },
+  "moderator_promote_success": "Ο ρόλος του προπονητή ανατέθηκε.",
+  "@moderator_promote_success": {
+    "description": "Success message when promoting member to moderator"
+  },
+  "moderator_promote_error": "Η ανάθεση του ρόλου του προπονητή απέτυχε. Δοκιμάστε ξανά.",
+  "@moderator_promote_error": {
+    "description": "Error message when promoting member fails"
+  },
+  "moderator_demote_success": "Ο ρόλος του προπονητή αφαιρέθηκε.",
+  "@moderator_demote_success": {
+    "description": "Success message when demoting moderator to member"
+  },
+  "moderator_demote_error": "Η αφαίρεση του ρόλου του προπονητή απέτυχε. Δοκιμάστε ξανά.",
+  "@moderator_demote_error": {
+    "description": "Error message when demoting moderator fails"
+  },
+  "member_remove_success": "Το μέλος αφαιρέθηκε από την ομάδα.",
+  "@member_remove_success": {
+    "description": "Success message when removing member from community"
+  },
+  "member_remove_error": "Η αφαίρεση του μέλους απέτυχε. Δοκιμάστε ξανά.",
+  "@member_remove_error": {
+    "description": "Error message when removing member fails"
+  },
+  "user_follow_success": "Ακολουθείτε πλέον αυτό το άτομο.",
+  "@user_follow_success": {
+    "description": "Success message when following user"
+  },
+  "user_follow_error": "Ωχ, κάτι πήγε στραβά.",
+  "@user_follow_error": {
+    "description": "Error message when following user fails"
+  },
+  "user_unfollow_success": "Δεν ακολουθείτε πλέον αυτό το άτομο.",
+  "@user_unfollow_success": {
+    "description": "Success message when unfollowing user"
+  },
+  "user_unfollow_error": "Ωχ, κάτι πήγε στραβά.",
+  "@user_unfollow_error": {
+    "description": "Error message when unfollowing user fails"
+  },
+  "post_target_selection_title": "Δημοσίευση σε",
+  "@post_target_selection_title": {
+    "description": "Title for post target selection page"
+  },
+  "user_feed_blocked_title": "Έχετε αποκλείσει αυτό το άτομο",
+  "@user_feed_blocked_title": {
+    "description": "Title for blocked user feed empty state"
+  },
+  "user_feed_blocked_description": "Άρετε τον αποκλεισμό για να βλέπετε τις αναρτήσεις του.",
+  "@user_feed_blocked_description": {
+    "description": "Description for blocked user feed empty state"
+  },
+  "user_feed_private_title": "Αυτός ο λογαριασμός είναι ιδιωτικός",
+  "@user_feed_private_title": {
+    "description": "Title for private user feed empty state"
+  },
+  "user_feed_private_description": "Ακολουθήστε αυτό το άτομο για να βλέπετε τις αναρτήσεις του.",
+  "@user_feed_private_description": {
+    "description": "Description for private user feed empty state"
+  },
+  "timestamp_just_now": "Μόλις τώρα",
+  "@timestamp_just_now": {
+    "description": "Timestamp text for content posted just now in social feeds"
+  },
+  "timestamp_now": "τώρα",
+  "@timestamp_now": {
+    "description": "Timestamp text for content posted just now in chat"
+  },
+  "chat_notification_turn_on": "Ενεργοποίηση ειδοποιήσεων",
+  "@chat_notification_turn_on": {
+    "description": "Text for turning on chat notifications"
+  },
+  "chat_notification_turn_off": "Απενεργοποίηση ειδοποιήσεων",
+  "@chat_notification_turn_off": {
+    "description": "Text for turning off chat notifications"
+  },
+  "chat_block_user_title": "Αποκλεισμός χρήστη;",
+  "@chat_block_user_title": {
+    "description": "Title for blocking user confirmation dialog in chat"
+  },
+  "chat_block_user_description": "{displayName} δεν θα μπορεί να σας στέλνει μηνύματα. Δεν θα λάβει ειδοποίηση για τον αποκλεισμό.",
+  "@chat_block_user_description": {
+    "description": "Description for blocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_unblock_user_title": "Άρση αποκλεισμού;",
+  "@chat_unblock_user_title": {
+    "description": "Title for unblocking user confirmation dialog in chat"
+  },
+  "chat_unblock_user_description": "{displayName} θα μπορεί πλέον να σας στέλνει μηνύματα. Δεν θα λάβει ειδοποίηση για την άρση του αποκλεισμού.",
+  "@chat_unblock_user_description": {
+    "description": "Description for unblocking user confirmation dialog in chat",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_message_photo": "Φωτογραφία",
+  "@chat_message_photo": {
+    "description": "Text shown for photo messages in chat notifications"
+  },
+  "chat_message_video": "Βίντεο",
+  "@chat_message_video": {
+    "description": "Text shown for video messages in chat notifications"
+  },
+  "user_follow_request_new": "Νέα αιτήματα ακολούθησης",
+  "@user_follow_request_new": {
+    "description": "Text for new follow requests notification"
+  },
+  "user_follow_request_approval": "Αιτήματα προς έγκριση: {count}",
+  "@user_follow_request_approval": {
+    "description": "Text showing number of requests needing approval",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unfollow": "Διακοπή ακολούθησης",
+  "@user_unfollow": {
+    "description": "Button text for unfollowing a user"
+  },
+  "user_follow_unable_title": "Δεν είναι δυνατή η ακολούθηση αυτού του ατόμου",
+  "@user_follow_unable_title": {
+    "description": "Title for dialog when unable to follow user"
+  },
+  "user_follow_unable_description": "Ωχ, κάτι πήγε στραβά. Δοκιμάστε ξανά αργότερα.",
+  "@user_follow_unable_description": {
+    "description": "Description for dialog when unable to follow user"
+  },
+  "user_follow": "Ακολούθηση",
+  "@user_follow": {
+    "description": "Button text for following a user"
+  },
+  "user_follow_cancel": "Ακύρωση αιτήματος",
+  "@user_follow_cancel": {
+    "description": "Button text for canceling follow request"
+  },
+  "user_following": "Ακολουθείτε",
+  "@user_following": {
+    "description": "Button text showing user is being followed"
+  },
+  "user_block_confirm_title": "Αποκλεισμός χρήστη;",
+  "@user_block_confirm_title": {
+    "description": "Title for blocking user confirmation dialog"
+  },
+  "user_block_confirm_description": "{displayName} δεν θα μπορεί να βλέπει τις αναρτήσεις και τα σχόλια που έχετε δημιουργήσει. Δεν θα λάβει ειδοποίηση για τον αποκλεισμό.",
+  "@user_block_confirm_description": {
+    "description": "Description for blocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_block_confirm_button": "Αποκλεισμός",
+  "@user_block_confirm_button": {
+    "description": "Button text for confirming block action"
+  },
+  "user_unblock_confirm_title": "Άρση αποκλεισμού;",
+  "@user_unblock_confirm_title": {
+    "description": "Title for unblocking user confirmation dialog"
+  },
+  "user_unblock_confirm_description": "{displayName} θα μπορεί πλέον να βλέπει τις αναρτήσεις και τα σχόλια που έχετε δημιουργήσει. Δεν θα λάβει ειδοποίηση για την άρση του αποκλεισμού.",
+  "@user_unblock_confirm_description": {
+    "description": "Description for unblocking user confirmation dialog",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "user_unblock_confirm_button": "Άρση αποκλεισμού",
+  "@user_unblock_confirm_button": {
+    "description": "Button text for confirming unblock action"
+  },
+  "user_unfollow_confirm_title": "Διακοπή ακολούθησης;",
+  "@user_unfollow_confirm_title": {
+    "description": "Title for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_description": "Αν αλλάξετε γνώμη, θα πρέπει να στείλετε ξανά αίτημα ακολούθησης.",
+  "@user_unfollow_confirm_description": {
+    "description": "Description for unfollowing user confirmation dialog"
+  },
+  "user_unfollow_confirm_button": "Διακοπή ακολούθησης",
+  "@user_unfollow_confirm_button": {
+    "description": "Button text for confirming unfollow action"
+  },
+  "category_default_title": "Κατηγορία",
+  "@category_default_title": {
+    "description": "Default title for category page when category name is not available"
+  },
+  "community_empty_state": "Δεν υπάρχουν ακόμη ομάδες",
+  "@community_empty_state": {
+    "description": "Empty state message when there are no communities in the category"
+  },
+  "community_pending_requests_title": "Εκκρεμή αιτήματα",
+  "@community_pending_requests_title": {
+    "description": "Title for the pending requests page"
+  },
+  "community_pending_requests_empty_title": "Δεν υπάρχουν εκκρεμή αιτήματα",
+  "@community_pending_requests_empty_title": {
+    "description": "Title for empty state when no pending requests are available"
+  },
+  "community_pending_requests_empty_description": "Για να διαχειρίζεστε αιτήματα, ενεργοποιήστε την έγκριση αναρτήσεων ή συμμετοχής στις ρυθμίσεις της ομάδας.",
+  "@community_pending_requests_empty_description": {
+    "description": "Description for empty state when no pending requests are available"
+  },
+  "community_join_requests_coming_soon": "Τα αιτήματα συμμετοχής έρχονται σύντομα",
+  "@community_join_requests_coming_soon": {
+    "description": "Placeholder text for join requests feature that is not yet implemented"
+  },
+  "community_pending_posts_warning": "Αν απορρίψετε μια εκκρεμή ανάρτηση, θα διαγραφεί οριστικά από την ομάδα.",
+  "@community_pending_posts_warning": {
+    "description": "Warning message for moderators about declining pending posts"
+  },
+  "community_pending_posts_empty": "Δεν υπάρχουν εκκρεμείς αναρτήσεις",
+  "@community_pending_posts_empty": {
+    "description": "Empty state message when there are no pending posts"
+  },
+  "community_pending_post_accept": "Έγκριση",
+  "@community_pending_post_accept": {
+    "description": "Button text for accepting a pending post"
+  },
+  "community_pending_post_decline": "Απόρριψη",
+  "@community_pending_post_decline": {
+    "description": "Button text for declining a pending post"
+  },
+  "community_pending_post_delete_success": "Η ανάρτηση διαγράφηκε.",
+  "@community_pending_post_delete_success": {
+    "description": "Success message when pending post is deleted"
+  },
+  "community_pending_post_delete_error": "Η διαγραφή της ανάρτησης απέτυχε. Δοκιμάστε ξανά.",
+  "@community_pending_post_delete_error": {
+    "description": "Error message when deleting pending post fails"
+  },
+  "community_pending_post_approve_success": "Η ανάρτηση εγκρίθηκε.",
+  "@community_pending_post_approve_success": {
+    "description": "Success message when pending post is approved"
+  },
+  "community_pending_post_approve_error": "Η έγκριση της ανάρτησης απέτυχε. Την έχουν ήδη ελέγξει οι προπονητές της ομάδας.",
+  "@community_pending_post_approve_error": {
+    "description": "Error message when approving pending post fails"
+  },
+  "community_pending_post_decline_success": "Η ανάρτηση απορρίφθηκε.",
+  "@community_pending_post_decline_success": {
+    "description": "Success message when pending post is declined"
+  },
+  "community_pending_post_decline_error": "Η απόρριψη της ανάρτησης απέτυχε. Την έχουν ήδη ελέγξει οι προπονητές της ομάδας.",
+  "@community_pending_post_decline_error": {
+    "description": "Error message when declining pending post fails"
+  },
+  "poll_option_hint": "Επιλογή {optionNumber}",
+  "@poll_option_hint": {
+    "description": "Hint text for poll option input field",
+    "placeholders": {
+      "optionNumber": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_add_option": "Προσθήκη επιλογής",
+  "@poll_add_option": {
+    "description": "Button text for adding a new poll option"
+  },
+  "poll_multiple_selection_title": "Πολλαπλή επιλογή",
+  "@poll_multiple_selection_title": {
+    "description": "Title for multiple selection toggle"
+  },
+  "poll_multiple_selection_description": "Οι συμμετέχοντες μπορούν να ψηφίσουν περισσότερες από μία επιλογές.",
+  "@poll_multiple_selection_description": {
+    "description": "Description for multiple selection toggle"
+  },
+  "poll_ends_on": "Λήξη: {endDate}",
+  "@poll_ends_on": {
+    "description": "Text showing when poll ends with formatted date",
+    "placeholders": {
+      "endDate": {
+        "type": "String"
+      }
+    }
+  },
+  "poll_ends_on_label": "Λήξη",
+  "@poll_ends_on_label": {
+    "description": "Label for poll end date"
+  },
+  "poll_select_date": "Επιλογή ημερομηνίας",
+  "@poll_select_date": {
+    "description": "Placeholder text for date picker"
+  },
+  "poll_select_time": "Επιλογή ώρας",
+  "@poll_select_time": {
+    "description": "Placeholder text for time picker"
+  },
+  "poll_duration_days": "{days, plural, =1{1 ημέρα} other{{days} ημέρες}}",
+  "@poll_duration_days": {
+    "description": "Poll duration options with proper pluralization",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "poll_time_hour": "Ώρα",
+  "@poll_time_hour": {
+    "description": "Label for hour in time picker"
+  },
+  "poll_time_minute": "Λεπτό",
+  "@poll_time_minute": {
+    "description": "Label for minute in time picker"
+  },
+  "profile_edit_display_name": "Εμφανιζόμενο όνομα",
+  "@profile_edit_display_name": {
+    "description": "Label for display name field in edit profile"
+  },
+  "profile_edit_about": "Σχετικά",
+  "@profile_edit_about": {
+    "description": "Label for about field in edit profile"
+  },
+  "profile_edit_unsupported_image_title": "Μη υποστηριζόμενος τύπος εικόνας",
+  "@profile_edit_unsupported_image_title": {
+    "description": "Title for unsupported image type dialog"
+  },
+  "profile_edit_unsupported_image_description": "Μεταφορτώστε μια εικόνα PNG ή JPG.",
+  "@profile_edit_unsupported_image_description": {
+    "description": "Description for unsupported image type dialog"
+  },
+  "profile_edit_inappropriate_image_title": "Ακατάλληλη εικόνα",
+  "@profile_edit_inappropriate_image_title": {
+    "description": "Title for inappropriate image dialog"
+  },
+  "profile_edit_inappropriate_image_description": "Επιλέξτε άλλη εικόνα για μεταφόρτωση.",
+  "@profile_edit_inappropriate_image_description": {
+    "description": "Description for inappropriate image dialog"
+  },
+  "profile_edit_unsaved_changes_title": "Μη αποθηκευμένες αλλαγές",
+  "@profile_edit_unsaved_changes_title": {
+    "description": "Title for unsaved changes confirmation dialog"
+  },
+  "profile_edit_unsaved_changes_description": "Θέλετε σίγουρα να απορρίψετε τις αλλαγές; Θα χαθούν όταν φύγετε από αυτή τη σελίδα.",
+  "@profile_edit_unsaved_changes_description": {
+    "description": "Description for unsaved changes confirmation dialog"
+  },
+  "chat_title": "Συνομιλίες",
+  "@chat_title": {
+    "description": "Title for chat home page"
+  },
+  "chat_tab_all": "Όλες",
+  "@chat_tab_all": {
+    "description": "Tab label for all chats"
+  },
+  "chat_tab_direct": "Προσωπικές",
+  "@chat_tab_direct": {
+    "description": "Tab label for direct chats"
+  },
+  "chat_tab_groups": "Ομάδες",
+  "@chat_tab_groups": {
+    "description": "Tab label for group chats"
+  },
+  "chat_waiting_for_network": "Αναμονή για σύνδεση…",
+  "@chat_waiting_for_network": {
+    "description": "Message shown when waiting for network connection"
+  },
+  "chat_direct_chat": "Προσωπική συνομιλία",
+  "@chat_direct_chat": {
+    "description": "Menu option for creating direct chat"
+  },
+  "chat_group_chat": "Ομαδική συνομιλία",
+  "@chat_group_chat": {
+    "description": "Menu option for creating group chat"
+  },
+  "chat_archived": "Αρχειοθετημένες",
+  "@chat_archived": {
+    "description": "Menu option for archived chats"
+  },
+  "message_editing_message": "Επεξεργασία μηνύματος",
+  "@message_editing_message": {
+    "description": "Text shown when editing a message"
+  },
+  "message_replying_yourself": "εσάς",
+  "@message_replying_yourself": {
+    "description": "Text shown when replying to your own message"
+  },
+  "message_replied_message": "Αρχικό μήνυμα",
+  "@message_replied_message": {
+    "description": "Title for replied message display"
+  },
+  "message_replying_to": "Απάντηση σε {displayName}",
+  "@message_replying_to": {
+    "description": "Text shown when replying to a message",
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      }
+    }
+  },
+  "message_media": "Πολυμέσα",
+  "@message_media": {
+    "description": "Label for media button in message composer"
+  },
+  "chat_loading": "Φόρτωση συνομιλίας…",
+  "@chat_loading": {
+    "description": "Loading message shown when chat is being initialized"
+  },
+  "chat_blocked_message": "Δεν μπορείτε να στείλετε μηνύματα σε αυτό το άτομο.",
+  "@chat_blocked_message": {
+    "description": "Message shown when user is blocked and cannot send messages"
+  },
+  "chat_notifications_disabled": "Έχετε απενεργοποιήσει τις ειδοποιήσεις αυτής της συνομιλίας",
+  "@chat_notifications_disabled": {
+    "description": "Message shown when chat notifications are disabled"
+  },
+  "chat_archive": "Αρχειοθέτηση",
+  "@chat_archive": {
+    "description": "Action text for archiving a chat"
+  },
+  "chat_unarchive": "Αναίρεση αρχειοθέτησης",
+  "@chat_unarchive": {
+    "description": "Action text for unarchiving a chat"
+  },
+  "chat_message_deleted": "Αυτό το μήνυμα διαγράφηκε",
+  "@chat_message_deleted": {
+    "description": "Preview text for deleted messages"
+  },
+  "chat_message_no_preview": "Δεν υπάρχει προεπισκόπηση για αυτόν τον τύπο μηνύματος",
+  "@chat_message_no_preview": {
+    "description": "Preview text for unsupported message types"
+  },
+  "chat_no_message_yet": "Δεν υπάρχουν ακόμη μηνύματα",
+  "@chat_no_message_yet": {
+    "description": "Preview text when there are no messages in the chat"
+  },
+  "general_search_hint": "Αναζήτηση",
+  "@general_search_hint": {
+    "description": "Hint text for search input fields"
+  },
+  "chat_archived_empty_title": "Δεν υπάρχουν αρχειοθετημένες συνομιλίες",
+  "@chat_archived_empty_title": {
+    "description": "Empty state title for archived chats list"
+  },
+  "chat_archived_title": "Αρχειοθετημένες συνομιλίες",
+  "@chat_archived_title": {
+    "description": "Title for archived chats page"
+  },
+  "toast_chat_archived": "Η συνομιλία αρχειοθετήθηκε.",
+  "@toast_chat_archived": {
+    "description": "Toast message when chat is archived successfully"
+  },
+  "toast_chat_unarchived": "Η αρχειοθέτηση της συνομιλίας αναιρέθηκε.",
+  "@toast_chat_unarchived": {
+    "description": "Toast message when chat is unarchived successfully"
+  },
+  "toast_chat_archive_error": "Η αρχειοθέτηση της συνομιλίας απέτυχε. Δοκιμάστε ξανά",
+  "@toast_chat_archive_error": {
+    "description": "Toast message when chat archive fails"
+  },
+  "toast_chat_unarchive_error": "Η αναίρεση της αρχειοθέτησης απέτυχε. Δοκιμάστε ξανά",
+  "@toast_chat_unarchive_error": {
+    "description": "Toast message when chat unarchive fails"
+  },
+  "chat_archive_limit_title": "Πάρα πολλές αρχειοθετημένες συνομιλίες",
+  "@chat_archive_limit_title": {
+    "description": "Dialog title when archive limit is reached"
+  },
+  "chat_archive_limit_message": "Μπορείτε να αρχειοθετήσετε έως 100 συνομιλίες.",
+  "@chat_archive_limit_message": {
+    "description": "Dialog message when archive limit is reached"
+  },
+  "chat_empty_title": "Δεν υπάρχουν ακόμη συνομιλίες",
+  "@chat_empty_title": {
+    "description": "Empty state title for chat list"
+  },
+  "chat_empty_description": "Δημιουργήστε μια συνομιλία για να ξεκινήσετε.",
+  "@chat_empty_description": {
+    "description": "Empty state description for chat list"
+  },
+  "chat_create_new": "Νέα συνομιλία",
+  "@chat_create_new": {
+    "description": "Button text to create a new chat"
+  },
+  "chat_group_profile_title": "Προφίλ ομάδας",
+  "@chat_group_profile_title": {
+    "description": "Title for group profile page"
+  },
+  "chat_group_profile_error": "Σφάλμα κατά τη φόρτωση του προφίλ",
+  "@chat_group_profile_error": {
+    "description": "Error message when group profile fails to load"
+  },
+  "chat_group_name_hint": "Εισαγάγετε όνομα ομάδας",
+  "@chat_group_name_hint": {
+    "description": "Hint text for group name input field"
+  },
+  "chat_group_name_placeholder": "Δώστε όνομα στην ομάδα σας",
+  "@chat_group_name_placeholder": {
+    "description": "Placeholder text for group name input"
+  },
+  "chat_member_permissions_title": "Δικαιώματα μελών",
+  "@chat_member_permissions_title": {
+    "description": "Title for member permissions page"
+  },
+  "chat_member_label": "Μέλος",
+  "@chat_member_label": {
+    "description": "Label for member section"
+  },
+  "chat_select_member_error": "Επιλέξτε τουλάχιστον ένα άτομο",
+  "@chat_select_member_error": {
+    "description": "Error message when no user is selected"
+  },
+  "message_report_details_hint": "Δώστε περισσότερες λεπτομέρειες για το πρόβλημα",
+  "@message_report_details_hint": {
+    "description": "Hint text for message report details input"
+  },
+  "chat_search_tab_chats": "Συνομιλίες",
+  "@chat_search_tab_chats": {
+    "description": "Tab title for chats in search page"
+  },
+  "chat_search_tab_messages": "Μηνύματα",
+  "@chat_search_tab_messages": {
+    "description": "Tab title for messages in search page"
+  },
+  "search_minimum_chars": "Πληκτρολογήστε τουλάχιστον\n3 γράμματα για αναζήτηση",
+  "@search_minimum_chars": {
+    "description": "Hint text shown when search query is too short"
+  },
+  "permission_camera_title": "Επιτρέψτε την πρόσβαση στην κάμερα",
+  "@permission_camera_title": {
+    "description": "Title for camera permission dialog"
+  },
+  "permission_camera_detail": "Έτσι η εφαρμογή μπορεί να τραβά φωτογραφίες και να καταγράφει βίντεο με την κάμερα της συσκευής σας.",
+  "@permission_camera_detail": {
+    "description": "Detail text for camera permission dialog"
+  },
+  "permission_microphone_title": "Επιτρέψτε την πρόσβαση στο μικρόφωνο",
+  "@permission_microphone_title": {
+    "description": "Title for microphone permission dialog"
+  },
+  "permission_microphone_detail": "Έτσι η εφαρμογή μπορεί να καταγράφει ήχο για βίντεο με το μικρόφωνο της συσκευής σας.",
+  "@permission_microphone_detail": {
+    "description": "Detail text for microphone permission dialog"
+  },
+  "permission_open_settings": "Άνοιγμα ρυθμίσεων",
+  "@permission_open_settings": {
+    "description": "Button text to open app settings"
+  },
+  "general_copy": "Αντιγραφή",
+  "@general_copy": {
+    "description": "Label for copy action in menus"
+  },
+  "message_report": "Αναφορά",
+  "@message_report": {
+    "description": "Label for report message button"
+  },
+  "message_unreport": "Ακύρωση αναφοράς",
+  "@message_unreport": {
+    "description": "Label for unreport message button"
+  },
+  "toast_message_copied": "Αντιγράφηκε.",
+  "@toast_message_copied": {
+    "description": "Toast message when message text is copied"
+  },
+  "toast_message_reported": "Η αναφορά του μηνύματος στάλθηκε.",
+  "@toast_message_reported": {
+    "description": "Toast message when message is successfully reported"
+  },
+  "toast_message_unreported": "Η αναφορά του μηνύματος ακυρώθηκε.",
+  "@toast_message_unreported": {
+    "description": "Toast message when message is successfully unreported"
+  },
+  "toast_message_report_error": "Η αναφορά του μηνύματος απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_message_report_error": {
+    "description": "Toast message when reporting message fails"
+  },
+  "toast_message_unreport_error": "Η ακύρωση της αναφοράς απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_message_unreport_error": {
+    "description": "Toast message when unreporting message fails"
+  },
+  "toast_message_delete_error": "Η διαγραφή του μηνύματος απέτυχε.",
+  "@toast_message_delete_error": {
+    "description": "Toast message when deleting message fails"
+  },
+  "toast_permission_denied": "Δεν δόθηκε άδεια.",
+  "@toast_permission_denied": {
+    "description": "Toast message when permission is denied"
+  },
+  "toast_photo_saved": "Η φωτογραφία αποθηκεύτηκε.",
+  "@toast_photo_saved": {
+    "description": "Toast message when photo is successfully saved"
+  },
+  "toast_photo_save_error": "Η αποθήκευση της εικόνας απέτυχε.",
+  "@toast_photo_save_error": {
+    "description": "Toast message when saving image fails"
+  },
+  "toast_video_saved": "Το βίντεο αποθηκεύτηκε.",
+  "@toast_video_saved": {
+    "description": "Toast message when video is successfully saved"
+  },
+  "toast_video_save_error": "Η αποθήκευση του βίντεο απέτυχε.",
+  "@toast_video_save_error": {
+    "description": "Toast message when saving video fails"
+  },
+  "message_delete_title": "Διαγραφή μηνύματος;",
+  "@message_delete_title": {
+    "description": "Title for delete message confirmation dialog"
+  },
+  "message_delete_description": "Το μήνυμα θα αφαιρεθεί και από τις συσκευές των άλλων συμμετεχόντων.",
+  "@message_delete_description": {
+    "description": "Description for delete message confirmation dialog"
+  },
+  "chat_create_success": "Η ομαδική συνομιλία δημιουργήθηκε.",
+  "@chat_create_success": {
+    "description": "Toast message when group chat is created successfully"
+  },
+  "chat_create_error": "Η δημιουργία της ομαδικής συνομιλίας απέτυχε",
+  "@chat_create_error": {
+    "description": "Error message when group creation fails"
+  },
+  "chat_create_error_retry": "Η δημιουργία της ομαδικής συνομιλίας απέτυχε. Δοκιμάστε ξανά.",
+  "@chat_create_error_retry": {
+    "description": "Toast error message prompting user to retry group creation"
+  },
+  "chat_create_title": "Νέα ομαδική συνομιλία",
+  "@chat_create_title": {
+    "description": "AppBar title for create group page"
+  },
+  "chat_create_button": "Δημιουργία",
+  "@chat_create_button": {
+    "description": "Button text to create a new group chat"
+  },
+  "chat_group_name_label": "Όνομα ομαδικής συνομιλίας",
+  "@chat_group_name_label": {
+    "description": "Label for group name input field"
+  },
+  "chat_group_name_optional": "(Προαιρετικό)",
+  "@chat_group_name_optional": {
+    "description": "Text indicating group name is optional"
+  },
+  "chat_group_name_required": "(Υποχρεωτικό)",
+  "@chat_group_name_required": {
+    "description": "Text indicating group name is required"
+  },
+  "chat_privacy_public": "Δημόσια",
+  "@chat_privacy_public": {
+    "description": "Label for public privacy option"
+  },
+  "chat_privacy_public_desc": "Όλοι μπορούν να βρουν την ομάδα μέσω αναζήτησης και να συμμετάσχουν στη συζήτηση.",
+  "@chat_privacy_public_desc": {
+    "description": "Description for public group privacy setting"
+  },
+  "chat_privacy_private": "Ιδιωτική",
+  "@chat_privacy_private": {
+    "description": "Label for private privacy option"
+  },
+  "chat_privacy_private_desc": "Η ομαδική συνομιλία δεν εμφανίζεται στην αναζήτηση και είναι προσβάσιμη μόνο με πρόσκληση από τους προπονητές της ομάδας.",
+  "@chat_privacy_private_desc": {
+    "description": "Description for private group privacy setting"
+  },
+  "chat_privacy_warning": "Βεβαιωθείτε ότι επιλέξατε τη σωστή ορατότητα για την ομάδα σας, γιατί δεν μπορεί να αλλάξει αργότερα.",
+  "@chat_privacy_warning": {
+    "description": "Warning message about privacy setting being permanent"
+  },
+  "chat_select_member_title": "Νέα ομαδική συνομιλία",
+  "@chat_select_member_title": {
+    "description": "AppBar title for select member page when creating group"
+  },
+  "general_next": "Επόμενο",
+  "@general_next": {
+    "description": "Button text to proceed to next step"
+  },
+  "settings_group_settings": "Ρυθμίσεις ομάδας",
+  "@settings_group_settings": {
+    "description": "AppBar title fallback for group settings page"
+  },
+  "settings_group_settings_section": "Ρυθμίσεις ομάδας",
+  "@settings_group_settings_section": {
+    "description": "Section title for group settings"
+  },
+  "settings_group_profile": "Προφίλ ομάδας",
+  "@settings_group_profile": {
+    "description": "Menu item for group profile settings"
+  },
+  "settings_group_notifications": "Ειδοποιήσεις ομάδας",
+  "@settings_group_notifications": {
+    "description": "Menu item for group notification settings"
+  },
+  "settings_member_permissions": "Δικαιώματα μελών",
+  "@settings_member_permissions": {
+    "description": "Menu item for member permission settings"
+  },
+  "settings_all_members": "Όλα τα μέλη",
+  "@settings_all_members": {
+    "description": "Menu item for viewing all members"
+  },
+  "settings_banned_users": "Αποβληθέντα μέλη",
+  "@settings_banned_users": {
+    "description": "Menu item for viewing banned users"
+  },
+  "banned_users_empty_state": "Δεν υπάρχει τίποτα εδώ ακόμη",
+  "@banned_users_empty_state": {
+    "description": "Empty state message when no users are banned"
+  },
+  "user_unban_confirm_title": "Επιβεβαίωση άρσης αποβολής",
+  "@user_unban_confirm_title": {
+    "description": "Title for unban user confirmation dialog"
+  },
+  "user_unban_confirm_description": "Θέλετε σίγουρα να άρετε την αποβολή αυτού του ατόμου; Θα μπορεί να ξαναγίνει μέλος της ομάδας.",
+  "@user_unban_confirm_description": {
+    "description": "Description for unban user confirmation dialog"
+  },
+  "user_unban_button": "Άρση αποβολής",
+  "@user_unban_button": {
+    "description": "Button text for unban action"
+  },
+  "toast_user_unbanned": "Η αποβολή άρθηκε.",
+  "@toast_user_unbanned": {
+    "description": "Toast message shown when a user is successfully unbanned"
+  },
+  "toast_user_unban_error": "Η άρση της αποβολής απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_user_unban_error": {
+    "description": "Toast message shown when unbanning a user fails"
+  },
+  "settings_your_preferences": "Οι προτιμήσεις σας",
+  "@settings_your_preferences": {
+    "description": "Section title for user's personal preferences"
+  },
+  "general_notifications_lowercase": "ειδοποιήσεις",
+  "@general_notifications_lowercase": {
+    "description": "Lowercase notifications label"
+  },
+  "chat_leave_group": "Αποχώρηση από την ομάδα",
+  "@chat_leave_group": {
+    "description": "Button text to leave a group"
+  },
+  "chat_leave_group_title": "Αποχώρηση από την ομάδα",
+  "@chat_leave_group_title": {
+    "description": "Dialog title for leaving a group"
+  },
+  "chat_leave_group_confirm": "Αν αποχωρήσετε από αυτή την ομάδα, δεν θα βλέπετε πλέον νέα δραστηριότητα και δεν θα συμμετέχετε σε αυτή.",
+  "@chat_leave_group_confirm": {
+    "description": "Confirmation message for leaving a group"
+  },
+  "chat_leave_group_last_mod_title": "Δεν υπάρχει άλλος προπονητής",
+  "@chat_leave_group_last_mod_title": {
+    "description": "Dialog title when user is the last moderator"
+  },
+  "chat_leave_group_last_mod_message": "Πριν αποχωρήσετε, αναθέστε σε άλλο μέλος τον ρόλο του προπονητή.",
+  "@chat_leave_group_last_mod_message": {
+    "description": "Message explaining moderator promotion requirement"
+  },
+  "chat_promote_member": "Ανάθεση ρόλου προπονητή",
+  "@chat_promote_member": {
+    "description": "Button text to promote a member to moderator"
+  },
+  "notification_default_mode": "Προεπιλεγμένη λειτουργία",
+  "@notification_default_mode": {
+    "description": "Label for default notification mode"
+  },
+  "notification_default_mode_desc": "Από προεπιλογή, τα μέλη αυτής της συνομιλίας λαμβάνουν ειδοποιήσεις, αλλά μπορούν να τις απενεργοποιήσουν.",
+  "@notification_default_mode_desc": {
+    "description": "Description for default notification mode"
+  },
+  "notification_silent_mode": "Αθόρυβη λειτουργία",
+  "@notification_silent_mode": {
+    "description": "Label for silent notification mode"
+  },
+  "notification_silent_mode_desc": "Κανείς δεν λαμβάνει ειδοποιήσεις σε αυτή τη συνομιλία. Τα μέλη δεν μπορούν να τις ενεργοποιήσουν.",
+  "@notification_silent_mode_desc": {
+    "description": "Description for silent notification mode"
+  },
+  "notification_subscribe_mode": "Λειτουργία εγγραφής",
+  "@notification_subscribe_mode": {
+    "description": "Label for subscribe notification mode"
+  },
+  "notification_subscribe_mode_desc": "Όλα τα μέλη μπορούν να λαμβάνουν ειδοποιήσεις, αλλά πρέπει να τις ενεργοποιήσουν. Από προεπιλογή, οι ειδοποιήσεις είναι απενεργοποιημένες για κάθε μέλος.",
+  "@notification_subscribe_mode_desc": {
+    "description": "Description for subscribe notification mode"
+  },
+  "notification_preference_title": "Προτιμήσεις ειδοποιήσεων",
+  "@notification_preference_title": {
+    "description": "Title for notification preference page"
+  },
+  "notification_allow_notifications": "Να επιτρέπονται οι ειδοποιήσεις",
+  "@notification_allow_notifications": {
+    "description": "Label for allow notifications toggle"
+  },
+  "notification_allow_notifications_desc": "Ενεργοποιήστε για να λαμβάνετε ειδοποιήσεις push από αυτή την ομάδα.",
+  "@notification_allow_notifications_desc": {
+    "description": "Description for allow notifications toggle"
+  },
+  "notification_disabled_by_moderator": "Οι ειδοποιήσεις της ομάδας απενεργοποιήθηκαν από τους προπονητές της ομάδας.",
+  "@notification_disabled_by_moderator": {
+    "description": "Message shown when notifications are disabled by moderator"
+  },
+  "notification_enabled_toast": "Οι ειδοποιήσεις ενεργοποιήθηκαν",
+  "@notification_enabled_toast": {
+    "description": "Toast message when notifications are enabled"
+  },
+  "notification_disabled_toast": "Οι ειδοποιήσεις απενεργοποιήθηκαν",
+  "@notification_disabled_toast": {
+    "description": "Toast message when notifications are disabled"
+  },
+  "settings_messaging": "Μηνύματα",
+  "@settings_messaging": {
+    "description": "Section title for messaging permissions"
+  },
+  "settings_everyone_desc": "Κάθε μέλος μπορεί να δημοσιεύει χωρίς έγκριση. Οι προπονητές της ομάδας μπορούν να αφαιρούν αναρτήσεις εκ των υστέρων.",
+  "@settings_everyone_desc": {
+    "description": "Description for everyone messaging permission"
+  },
+  "settings_everyone_with_approval": "Όλα τα μέλη – οι αναρτήσεις χρειάζονται έγκριση",
+  "@settings_everyone_with_approval": {
+    "description": "Label for everyone  with approval permission option"
+  },
+  "settings_everyone_with_approval_desc": "Κάθε μέλος μπορεί να υποβάλει ανάρτηση, αλλά πρέπει να την εγκρίνει ένας προπονητής της ομάδας πριν εμφανιστεί σε όλα τα μέλη.",
+  "@settings_everyone_with_approval_desc": {
+    "description": "Description for everyone with approval messaging permission"
+  },
+  "settings_only_moderators_desc": "Μόνο οι προπονητές της ομάδας μπορούν να δημιουργούν αναρτήσεις. Τα μέλη μπορούν να σχολιάζουν και να αντιδρούν.",
+  "@settings_only_moderators_desc": {
+    "description": "Description for moderators-only messaging permission"
+  },
+  "toast_group_chat_left": "Αποχωρήσατε από την ομαδική συνομιλία.",
+  "@toast_group_chat_left": {
+    "description": "Success toast when leaving a group"
+  },
+  "toast_group_chat_left_error": "Η αποχώρηση από την ομαδική συνομιλία απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_group_chat_left_error": {
+    "description": "Error toast when failing to leave a group"
+  },
+  "toast_group_profile_updated": "Το προφίλ της ομάδας ενημερώθηκε.",
+  "@toast_group_profile_updated": {
+    "description": "Success toast when group profile is updated"
+  },
+  "toast_group_profile_error": "Η ενημέρωση του προφίλ της ομάδας απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_group_profile_error": {
+    "description": "Error toast when failing to update group profile"
+  },
+  "toast_group_notification_updated": "Οι ειδοποιήσεις της ομάδας ενημερώθηκαν.",
+  "@toast_group_notification_updated": {
+    "description": "Success toast when group notifications are updated"
+  },
+  "toast_group_notification_error": "Η ενημέρωση των ειδοποιήσεων της ομάδας απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_group_notification_error": {
+    "description": "Error toast when failing to update group notifications"
+  },
+  "toast_member_permissions_updated": "Τα δικαιώματα των μελών ενημερώθηκαν.",
+  "@toast_member_permissions_updated": {
+    "description": "Success toast when member permissions are updated"
+  },
+  "toast_member_permissions_error": "Η ενημέρωση των δικαιωμάτων των μελών απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_member_permissions_error": {
+    "description": "Error toast when failing to update member permissions"
+  },
+  "toast_member_list_updated": "Η λίστα μελών ενημερώθηκε.",
+  "@toast_member_list_updated": {
+    "description": "Success toast when member list is updated"
+  },
+  "toast_member_list_error": "Η ενημέρωση της λίστας μελών απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_member_list_error": {
+    "description": "Error toast when failing to update member list"
+  },
+  "toast_banned_users_updated": "Η λίστα αποβολών ενημερώθηκε.",
+  "@toast_banned_users_updated": {
+    "description": "Success toast when banned users list is updated"
+  },
+  "toast_banned_users_error": "Η ενημέρωση της λίστας αποβολών απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_banned_users_error": {
+    "description": "Error toast when failing to update banned users"
+  },
+  "toast_members_added": "Τα μέλη προστέθηκαν",
+  "@toast_members_added": {
+    "description": "Success toast when multiple members are added"
+  },
+  "toast_member_added": "Το μέλος προστέθηκε.",
+  "@toast_member_added": {
+    "description": "Success toast when a single member is added"
+  },
+  "toast_members_add_error": "Η προσθήκη των μελών απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_members_add_error": {
+    "description": "Error toast when failing to add multiple members"
+  },
+  "toast_member_add_error": "Η προσθήκη του μέλους απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_member_add_error": {
+    "description": "Error toast when failing to add a single member"
+  },
+  "toast_member_removed": "Το μέλος αφαιρέθηκε.",
+  "@toast_member_removed": {
+    "description": "Success toast when a member is removed"
+  },
+  "toast_member_remove_error": "Η αφαίρεση του μέλους απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_member_remove_error": {
+    "description": "Error toast when failing to remove a member"
+  },
+  "toast_member_promoted": "Ο ρόλος του προπονητή ανατέθηκε.",
+  "@toast_member_promoted": {
+    "description": "Success toast when a member is promoted to moderator"
+  },
+  "toast_member_promote_error": "Η ανάθεση του ρόλου του προπονητή απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_member_promote_error": {
+    "description": "Error toast when failing to promote a member"
+  },
+  "toast_member_demoted": "Ο ρόλος του προπονητή αφαιρέθηκε.",
+  "@toast_member_demoted": {
+    "description": "Success toast when a moderator is demoted"
+  },
+  "toast_member_demote_error": "Η αφαίρεση του ρόλου του προπονητή απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_member_demote_error": {
+    "description": "Error toast when failing to demote a member"
+  },
+  "toast_user_banned": "Η αποβολή ολοκληρώθηκε.",
+  "@toast_user_banned": {
+    "description": "Success toast when a user is banned"
+  },
+  "toast_user_ban_error": "Η αποβολή απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_user_ban_error": {
+    "description": "Error toast when failing to ban a user"
+  },
+  "toast_user_reported": "Η αναφορά στάλθηκε.",
+  "@toast_user_reported": {
+    "description": "Success toast when a user is reported"
+  },
+  "toast_user_unreported": "Η αναφορά ακυρώθηκε.",
+  "@toast_user_unreported": {
+    "description": "Success toast when a user report is removed"
+  },
+  "toast_user_report_error": "Η ενημέρωση της αναφοράς απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_user_report_error": {
+    "description": "Error toast when failing to report or unreport a user"
+  },
+  "toast_user_muted": "Η σίγαση ενεργοποιήθηκε.",
+  "@toast_user_muted": {
+    "description": "Success toast when a user is muted"
+  },
+  "toast_user_mute_error": "Η σίγαση απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_user_mute_error": {
+    "description": "Error toast when failing to mute a user"
+  },
+  "toast_user_unmuted": "Η σίγαση καταργήθηκε.",
+  "@toast_user_unmuted": {
+    "description": "Success toast when a user is unmuted"
+  },
+  "toast_user_unmute_error": "Η κατάργηση της σίγασης απέτυχε. Δοκιμάστε ξανά.",
+  "@toast_user_unmute_error": {
+    "description": "Error toast when failing to unmute a user"
+  },
+  "user_list_add": "Προσθήκη",
+  "@user_list_add": {
+    "description": "Label for add user button in user list"
+  },
+  "user_list_you": "Εσείς",
+  "@user_list_you": {
+    "description": "Label indicating current user in user list"
+  },
+  "user_list_you_suffix": " (εσείς)",
+  "@user_list_you_suffix": {
+    "description": "Suffix appended to display name for current user"
+  },
+  "chat_new_conversation": "Νέα συνομιλία",
+  "@chat_new_conversation": {
+    "description": "Title for creating a new conversation"
+  },
+  "search_minimum_characters": "Πληκτρολογήστε τουλάχιστον\n3 γράμματα για αναζήτηση",
+  "@search_minimum_characters": {
+    "description": "Message displayed when user needs to type more characters to search"
+  },
+  "message_sending": "Αποστολή…",
+  "@message_sending": {
+    "description": "Status text shown when a message is being sent"
+  },
+  "message_not_sent": "Το μήνυμά σας δεν στάλθηκε",
+  "@message_not_sent": {
+    "description": "Error message shown when a message failed to send"
+  },
+  "message_resend": "Αποστολή ξανά",
+  "@message_resend": {
+    "description": "Action to resend a failed message"
+  },
+  "general_error_title": "Σφάλμα",
+  "@general_error_title": {
+    "description": "Generic error title"
+  },
+  "general_error_message": "Παρουσιάστηκε σφάλμα",
+  "@general_error_message": {
+    "description": "Generic error message"
+  },
+  "chat_message_video_sent": "Έστειλε ένα βίντεο",
+  "@chat_message_video_sent": {
+    "description": "Preview text for video message"
+  },
+  "chat_message_photo_sent": "Έστειλε μια φωτογραφία",
+  "@chat_message_photo_sent": {
+    "description": "Preview text for photo message"
+  },
+  "chat_message_no_content": "Χωρίς περιεχόμενο μηνύματος",
+  "@chat_message_no_content": {
+    "description": "Message when there is no content"
+  },
+  "chat_archived_label": "Αρχειοθετημένη",
+  "@chat_archived_label": {
+    "description": "Label for archived chat badge"
+  },
+  "chat_add_member": "Προσθήκη μέλους",
+  "@chat_add_member": {
+    "description": "Title and button text for adding members to a group chat"
+  },
+  "chat_promote_moderator": "Ανάθεση ρόλου προπονητή",
+  "@chat_promote_moderator": {
+    "description": "Action to promote a group chat member to moderator"
+  },
+  "chat_demote_moderator": "Αφαίρεση ρόλου προπονητή",
+  "@chat_demote_moderator": {
+    "description": "Action to demote a moderator from moderator role"
+  },
+  "chat_mute_user": "Σίγαση χρήστη",
+  "@chat_mute_user": {
+    "description": "Action to mute a user in group chat"
+  },
+  "chat_unmute_user": "Κατάργηση σίγασης",
+  "@chat_unmute_user": {
+    "description": "Action to unmute a user in group chat"
+  },
+  "chat_ban_user": "Αποβολή χρήστη",
+  "@chat_ban_user": {
+    "description": "Action to ban a user from group chat"
+  },
+  "chat_unban_user": "Άρση αποβολής",
+  "@chat_unban_user": {
+    "description": "Action to unban a user from group chat"
+  },
+  "chat_remove_member": "Αφαίρεση από την ομάδα",
+  "@chat_remove_member": {
+    "description": "Action to remove a member from group chat"
+  },
+  "reaction_tap_to_remove": "Πατήστε για να αφαιρέσετε την αντίδραση",
+  "@reaction_tap_to_remove": {
+    "description": "Hint text shown to user on their own reaction to indicate they can tap to remove it"
+  },
+  "image_load_error": "Η φόρτωση της εικόνας απέτυχε. Δοκιμάστε ξανά.",
+  "@image_load_error": {
+    "description": "Error message shown when an image fails to load"
+  }
+}

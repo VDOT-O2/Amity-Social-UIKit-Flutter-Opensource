@@ -5,11 +5,20 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_ar.dart';
 import 'app_localizations_de.dart';
+import 'app_localizations_el.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
+import 'app_localizations_fr.dart';
+import 'app_localizations_id.dart';
+import 'app_localizations_it.dart';
+import 'app_localizations_ja.dart';
 import 'app_localizations_pl.dart';
 import 'app_localizations_pt.dart';
+import 'app_localizations_sv.dart';
+import 'app_localizations_th.dart';
+import 'app_localizations_zh.dart';
 
 // ignore_for_file: type=lint
 
@@ -66,7 +75,7 @@ import 'app_localizations_pt.dart';
 /// property.
 abstract class AppLocalizations {
   AppLocalizations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -89,24 +98,33 @@ abstract class AppLocalizations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+    delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+  ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('ar'),
     Locale('de'),
+    Locale('el'),
     Locale('en'),
     Locale('es'),
     Locale('es', 'CL'),
     Locale('es', 'CO'),
     Locale('es', 'MX'),
     Locale('es', 'PE'),
+    Locale('fr'),
+    Locale('id'),
+    Locale('it'),
+    Locale('ja'),
     Locale('pl'),
     Locale('pt'),
     Locale('pt', 'BR'),
+    Locale('sv'),
+    Locale('th'),
+    Locale('zh')
   ];
 
   /// Title for the homepage
@@ -577,6 +595,18 @@ abstract class AppLocalizations {
   /// **'Deleting this group will remove the entire page, including all of its content and comments.'**
   String get community_close_description;
 
+  /// Title of the confirmation dialog for closing a group (older settings page)
+  ///
+  /// In en, this message translates to:
+  /// **'Close community?'**
+  String get community_close_confirm_title;
+
+  /// Message of the confirmation dialog for closing a group (older settings page)
+  ///
+  /// In en, this message translates to:
+  /// **'All members will be removed from the community. All posts, messages, reactions, and media shared in community will be deleted. This cannot be undone.'**
+  String get community_close_confirm_description;
+
   /// Label for join group button
   ///
   /// In en, this message translates to:
@@ -678,6 +708,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Only members invited by the moderators can join, view, and search the posts in this group.'**
   String get community_private_description;
+
+  /// Label under a public group's name, in the group list and on the group page
+  ///
+  /// In en, this message translates to:
+  /// **'Public Group'**
+  String get community_public_group;
+
+  /// Label under a private group's name in the group list
+  ///
+  /// In en, this message translates to:
+  /// **'Private Group'**
+  String get community_private_group;
+
+  /// Label on the page of a private group run by a coach
+  ///
+  /// In en, this message translates to:
+  /// **'Coach Group'**
+  String get community_coach_group;
 
   /// Label for community about section
   ///
@@ -3246,8 +3294,22 @@ class _AppLocalizationsDelegate
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['de', 'en', 'es', 'pl', 'pt'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+        'ar',
+        'de',
+        'el',
+        'en',
+        'es',
+        'fr',
+        'id',
+        'it',
+        'ja',
+        'pl',
+        'pt',
+        'sv',
+        'th',
+        'zh'
+      ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -3282,22 +3344,39 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
 
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
     case 'de':
       return AppLocalizationsDe();
+    case 'el':
+      return AppLocalizationsEl();
     case 'en':
       return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
+    case 'fr':
+      return AppLocalizationsFr();
+    case 'id':
+      return AppLocalizationsId();
+    case 'it':
+      return AppLocalizationsIt();
+    case 'ja':
+      return AppLocalizationsJa();
     case 'pl':
       return AppLocalizationsPl();
     case 'pt':
       return AppLocalizationsPt();
+    case 'sv':
+      return AppLocalizationsSv();
+    case 'th':
+      return AppLocalizationsTh();
+    case 'zh':
+      return AppLocalizationsZh();
   }
 
   throw FlutterError(
-    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
-    'an issue with the localizations generation tool. Please file an issue '
-    'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.',
-  );
+      'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+      'an issue with the localizations generation tool. Please file an issue '
+      'on GitHub with a reproducible sample app and the gen-l10n configuration '
+      'that was used.');
 }

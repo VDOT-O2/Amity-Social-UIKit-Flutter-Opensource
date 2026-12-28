@@ -98,7 +98,7 @@ class AmityCommunityInfoView extends BaseElement {
           ),
         ],
         Text(
-          isPublic ? 'Public Group' : 'Coach Group',
+          isPublic ? context.l10n.community_public_group : context.l10n.community_coach_group,
           style: TextStyle(
             color: theme.textSecondary,
             fontSize: 13,
